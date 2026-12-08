@@ -33,13 +33,17 @@ def check(kind, items):
             errors.append(f"{where}: شناسه‌ی imdb نادرست است")
         if not ids:
             errors.append(f"{where}: هیچ شناسه‌ای ندارد")
+        required = ["imdb", "tvdb"] + (["mal", "anilist"] if kind == "anime" else [])
+        missing = [s for s in required if s not in ids]
+        if missing:  # some titles are not listed everywhere, so only warn
+            print(f"هشدار: {where}: بدون {', '.join(missing)}", file=sys.stderr)
         if kind == "anime":
-            if "mal" not in ids:
-                errors.append(f"{where}: شناسه‌ی mal ندارد")
             if x.get("format") not in FORMATS:
                 errors.append(f"{where}: format نامعتبر")
         for source, value in ids.items():
-            # tmdb ids repeat between movies and TV, so keys are per file
+            # anime seasons share imdb/tvdb/tmdb ids; only mal/anilist are unique there
+            if kind == "anime" and source not in ("mal", "anilist"):
+                continue
             if (source, value) in seen:
                 errors.append(f"{where}: مورد تکراری ({source} {value})")
             seen.add((source, value))
@@ -55,11 +59,15 @@ def row(kind, x):
     links = []
     if "imdb" in ids:
         links.append(f"[IMDb](https://www.imdb.com/title/{ids['imdb']}/)")
+    is_movie = kind == "movies" or x.get("format") == "movie"
+    if "tvdb" in ids:
+        links.append(f"[TVDB](https://thetvdb.com/dereferrer/{'movie' if is_movie else 'series'}/{ids['tvdb']})")
     if "tmdb" in ids:
-        is_movie = kind == "movies" or x.get("format") == "movie"
         links.append(f"[TMDB](https://www.themoviedb.org/{'movie' if is_movie else 'tv'}/{ids['tmdb']})")
     if "mal" in ids:
         links.append(f"[MAL](https://myanimelist.net/anime/{ids['mal']})")
+    if "anilist" in ids:
+        links.append(f"[AniList](https://anilist.co/anime/{ids['anilist']})")
     status = STATUS[x["status"]]
     p = x.get("progress")
     if p:
