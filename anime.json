@@ -711,5 +711,333 @@
         }
       }
     ]
+  },
+  {
+    "title_original": "鬼滅の刃",
+    "title_en": "Demon Slayer: Kimetsu no Yaiba",
+    "title_fa": "شیطان‌کش",
+    "year": 2019,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Fantasy",
+      "Horror",
+      "Supernatural",
+      "Thriller"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt9335498",
+      "tvdb": 348545,
+      "tmdb": 85937
+    },
+    "format": "series",
+    "seasons": [
+      {
+        "number": 1,
+        "format": "tv",
+        "title_en": "Demon Slayer: Kimetsu no Yaiba",
+        "year": 2019,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 38000,
+          "anilist": 101922
+        }
+      },
+      {
+        "number": null,
+        "format": "movie",
+        "title_en": "Demon Slayer: Mugen Train",
+        "year": 2020,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "imdb": "tt11032374",
+          "tmdb": 635302,
+          "mal": 40456,
+          "anilist": 112151
+        }
+      },
+      {
+        "number": 3,
+        "format": "tv",
+        "title_en": "Demon Slayer: Entertainment District Arc",
+        "year": 2022,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 47778,
+          "anilist": 142329
+        }
+      },
+      {
+        "number": 4,
+        "format": "tv",
+        "title_en": "Demon Slayer: Swordsmith Village Arc",
+        "year": 2023,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 51019,
+          "anilist": 145139
+        }
+      },
+      {
+        "number": 5,
+        "format": "tv",
+        "title_en": "Demon Slayer: Hashira Training Arc",
+        "year": 2024,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 55701,
+          "anilist": 166240
+        }
+      },
+      {
+        "number": null,
+        "format": "movie",
+        "title_en": "Demon Slayer: Infinity Castle",
+        "year": 2025,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "imdb": "tt32820897",
+          "tmdb": 1311031,
+          "mal": 59192,
+          "anilist": 178788
+        }
+      }
+    ]
+  },
+  {
+    "title_original": "寄生獣 セイの格率",
+    "title_en": "Parasyte: The Maxim",
+    "title_fa": null,
+    "year": 2014,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Action",
+      "Drama",
+      "Horror",
+      "Psychological",
+      "Romance",
+      "Sci-Fi",
+      "Slice of Life",
+      "Suspense",
+      "Thriller"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt3358020",
+      "tvdb": 279831,
+      "tmdb": 61459
+    },
+    "format": "series",
+    "seasons": [
+      {
+        "number": 1,
+        "format": "tv",
+        "title_en": "Parasyte: The Maxim",
+        "year": 2014,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 22535,
+          "anilist": 20623
+        }
+      }
+    ]
+  },
+  {
+    "title_original": "君の名は。",
+    "title_en": "Your Name.",
+    "title_fa": null,
+    "year": 2016,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance",
+      "Slice of Life",
+      "Supernatural"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt5311514",
+      "tmdb": 372058,
+      "mal": 32281,
+      "anilist": 21519
+    },
+    "format": "movie"
+  },
+  {
+    "title_original": "聲の形",
+    "title_en": "A Silent Voice",
+    "title_fa": null,
+    "year": 2016,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Drama",
+      "Psychological",
+      "Romance",
+      "Slice of Life"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt5323662",
+      "tmdb": 378064,
+      "mal": 28851,
+      "anilist": 20954
+    },
+    "format": "movie"
+  },
+  {
+    "title_original": "もののけ姫",
+    "title_en": "Princess Mononoke",
+    "title_fa": "پرنسس مونونوکه",
+    "year": 1997,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0119698",
+      "tmdb": 128,
+      "mal": 164,
+      "anilist": 164
+    },
+    "format": "movie"
+  },
+  {
+    "title_original": "ハウルの動く城",
+    "title_en": "Howl's Moving Castle",
+    "title_fa": "قلعه متحرک هاول",
+    "year": 2004,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0347149",
+      "tmdb": 4935,
+      "mal": 431,
+      "anilist": 431
+    },
+    "format": "movie"
+  },
+  {
+    "title_original": "天空の城ラピュタ",
+    "title_en": "Castle in the Sky",
+    "title_fa": "لاپوتا، قلعه‌ای در آسمان",
+    "year": 1986,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Fantasy",
+      "Romance",
+      "Sci-Fi"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0092067",
+      "tmdb": 10515,
+      "mal": 513,
+      "anilist": 513
+    },
+    "format": "movie"
+  },
+  {
+    "title_original": "千と千尋の神隠し",
+    "title_en": "Spirited Away",
+    "title_fa": "شهر اشباح",
+    "year": 2001,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Romance",
+      "Supernatural"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0245429",
+      "tmdb": 129,
+      "mal": 199,
+      "anilist": 199
+    },
+    "format": "movie"
   }
 ]

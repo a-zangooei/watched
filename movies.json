@@ -20,5 +20,461 @@
       "imdb": "tt12593682",
       "tmdb": 718930
     }
+  },
+  {
+    "title_original": "기생충",
+    "title_en": "Parasite",
+    "title_fa": null,
+    "year": 2019,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Thriller"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt6751668",
+      "tmdb": 496243
+    }
+  },
+  {
+    "title_original": "The Shawshank Redemption",
+    "title_en": "The Shawshank Redemption",
+    "title_fa": "رستگاری در شاوشنک",
+    "year": 1994,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Drama"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0111161",
+      "tmdb": 278
+    }
+  },
+  {
+    "title_original": "Batman Begins",
+    "title_en": "Batman Begins",
+    "title_fa": null,
+    "year": 2005,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0372784",
+      "tmdb": 272
+    }
+  },
+  {
+    "title_original": "The Dark Knight",
+    "title_en": "The Dark Knight",
+    "title_fa": null,
+    "year": 2008,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0468569",
+      "tmdb": 155
+    }
+  },
+  {
+    "title_original": "The Dark Knight Rises",
+    "title_en": "The Dark Knight Rises",
+    "title_fa": null,
+    "year": 2012,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt1345836",
+      "tmdb": 49026
+    }
+  },
+  {
+    "title_original": "The Lord of the Rings: The Fellowship of the Ring",
+    "title_en": "The Lord of the Rings: The Fellowship of the Ring",
+    "title_fa": null,
+    "year": 2001,
+    "country": [
+      "NZ",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0120737",
+      "tmdb": 120
+    }
+  },
+  {
+    "title_original": "The Lord of the Rings: The Two Towers",
+    "title_en": "The Lord of the Rings: The Two Towers",
+    "title_fa": null,
+    "year": 2002,
+    "country": [
+      "NZ",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0167261",
+      "tmdb": 121
+    }
+  },
+  {
+    "title_original": "The Lord of the Rings: The Return of the King",
+    "title_en": "The Lord of the Rings: The Return of the King",
+    "title_fa": null,
+    "year": 2003,
+    "country": [
+      "NZ",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0167260",
+      "tmdb": 122
+    }
+  },
+  {
+    "title_original": "Harry Potter and the Philosopher's Stone",
+    "title_en": "Harry Potter and the Sorcerer's Stone",
+    "title_fa": null,
+    "year": 2001,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0241527",
+      "tmdb": 671
+    }
+  },
+  {
+    "title_original": "Harry Potter and the Chamber of Secrets",
+    "title_en": "Harry Potter and the Chamber of Secrets",
+    "title_fa": null,
+    "year": 2002,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0295297",
+      "tmdb": 672
+    }
+  },
+  {
+    "title_original": "Harry Potter and the Prisoner of Azkaban",
+    "title_en": "Harry Potter and the Prisoner of Azkaban",
+    "title_fa": null,
+    "year": 2004,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0304141",
+      "tmdb": 673
+    }
+  },
+  {
+    "title_original": "Harry Potter and the Goblet of Fire",
+    "title_en": "Harry Potter and the Goblet of Fire",
+    "title_fa": null,
+    "year": 2005,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0330373",
+      "tmdb": 674
+    }
+  },
+  {
+    "title_original": "Harry Potter and the Order of the Phoenix",
+    "title_en": "Harry Potter and the Order of the Phoenix",
+    "title_fa": null,
+    "year": 2007,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0373889",
+      "tmdb": 675
+    }
+  },
+  {
+    "title_original": "Harry Potter and the Half-Blood Prince",
+    "title_en": "Harry Potter and the Half-Blood Prince",
+    "title_fa": null,
+    "year": 2009,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0417741",
+      "tmdb": 767
+    }
+  },
+  {
+    "title_original": "Harry Potter and the Deathly Hallows: Part 1",
+    "title_en": "Harry Potter and the Deathly Hallows: Part 1",
+    "title_fa": null,
+    "year": 2010,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0926084",
+      "tmdb": 12444
+    }
+  },
+  {
+    "title_original": "Harry Potter and the Deathly Hallows: Part 2",
+    "title_en": "Harry Potter and the Deathly Hallows: Part 2",
+    "title_fa": null,
+    "year": 2011,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt1201607",
+      "tmdb": 12445
+    }
+  },
+  {
+    "title_original": "Fantastic Beasts and Where to Find Them",
+    "title_en": "Fantastic Beasts and Where to Find Them",
+    "title_fa": null,
+    "year": 2016,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt3183660",
+      "tmdb": 259316
+    }
+  },
+  {
+    "title_original": "Fantastic Beasts: The Crimes of Grindelwald",
+    "title_en": "Fantastic Beasts: The Crimes of Grindelwald",
+    "title_fa": null,
+    "year": 2018,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt4123430",
+      "tmdb": 338952
+    }
+  },
+  {
+    "title_original": "Fantastic Beasts: The Secrets of Dumbledore",
+    "title_en": "Fantastic Beasts: The Secrets of Dumbledore",
+    "title_fa": null,
+    "year": 2022,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt4123432",
+      "tmdb": 338953
+    }
+  },
+  {
+    "title_original": "Joker",
+    "title_en": "Joker",
+    "title_fa": null,
+    "year": 2019,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt7286456",
+      "tmdb": 475557
+    }
   }
 ]

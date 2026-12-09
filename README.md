@@ -2,22 +2,48 @@
 
 # فهرست دیده‌شده‌ها
 
-فیلم‌ها: 1 · سریال‌ها: 0 · انیمه و دانگوا: 11
+فیلم‌ها: 21 · سریال‌ها: 4 · انیمه و دانگوا: 19
 
 ## فیلم‌ها
 
 | عنوان | فارسی | سال | کشور | ژانر | امتیاز | وضعیت | پیوند | یادداشت |
 |---|---|---|---|---|---|---|---|---|
+| Batman Begins |  | 2005 | GB, US | Action, Crime, Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0372784/) · [TMDB](https://www.themoviedb.org/movie/272) |  |
 | Bullet Train |  | 2022 | US | Action, Comedy, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt12593682/) · [TMDB](https://www.themoviedb.org/movie/718930) |  |
+| Fantastic Beasts and Where to Find Them |  | 2016 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt3183660/) · [TMDB](https://www.themoviedb.org/movie/259316) |  |
+| Fantastic Beasts: The Crimes of Grindelwald |  | 2018 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt4123430/) · [TMDB](https://www.themoviedb.org/movie/338952) |  |
+| Fantastic Beasts: The Secrets of Dumbledore |  | 2022 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt4123432/) · [TMDB](https://www.themoviedb.org/movie/338953) |  |
+| Harry Potter and the Chamber of Secrets |  | 2002 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0295297/) · [TMDB](https://www.themoviedb.org/movie/672) |  |
+| Harry Potter and the Deathly Hallows: Part 1 |  | 2010 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0926084/) · [TMDB](https://www.themoviedb.org/movie/12444) |  |
+| Harry Potter and the Deathly Hallows: Part 2 |  | 2011 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt1201607/) · [TMDB](https://www.themoviedb.org/movie/12445) |  |
+| Harry Potter and the Goblet of Fire |  | 2005 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0330373/) · [TMDB](https://www.themoviedb.org/movie/674) |  |
+| Harry Potter and the Half-Blood Prince |  | 2009 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0417741/) · [TMDB](https://www.themoviedb.org/movie/767) |  |
+| Harry Potter and the Order of the Phoenix |  | 2007 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0373889/) · [TMDB](https://www.themoviedb.org/movie/675) |  |
+| Harry Potter and the Prisoner of Azkaban |  | 2004 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0304141/) · [TMDB](https://www.themoviedb.org/movie/673) |  |
+| Harry Potter and the Sorcerer's Stone (Harry Potter and the Philosopher's Stone) |  | 2001 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0241527/) · [TMDB](https://www.themoviedb.org/movie/671) |  |
+| Joker |  | 2019 | US | Crime, Drama, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt7286456/) · [TMDB](https://www.themoviedb.org/movie/475557) |  |
+| Parasite (기생충) |  | 2019 | KR | Comedy, Drama, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt6751668/) · [TMDB](https://www.themoviedb.org/movie/496243) |  |
+| The Dark Knight |  | 2008 | GB, US | Action, Crime, Drama, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0468569/) · [TMDB](https://www.themoviedb.org/movie/155) |  |
+| The Dark Knight Rises |  | 2012 | GB, US | Action, Crime, Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt1345836/) · [TMDB](https://www.themoviedb.org/movie/49026) |  |
+| The Lord of the Rings: The Fellowship of the Ring |  | 2001 | NZ, US | Adventure, Drama, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0120737/) · [TMDB](https://www.themoviedb.org/movie/120) |  |
+| The Lord of the Rings: The Return of the King |  | 2003 | NZ, US | Adventure, Drama, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0167260/) · [TMDB](https://www.themoviedb.org/movie/122) |  |
+| The Lord of the Rings: The Two Towers |  | 2002 | NZ, US | Adventure, Drama, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0167261/) · [TMDB](https://www.themoviedb.org/movie/121) |  |
+| The Shawshank Redemption | رستگاری در شاوشنک | 1994 | US | Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0111161/) · [TMDB](https://www.themoviedb.org/movie/278) |  |
 
 ## سریال‌ها
 
-هنوز چیزی ثبت نشده.
+| عنوان | فارسی | سال | کشور | ژانر | امتیاز | وضعیت | پیوند | یادداشت |
+|---|---|---|---|---|---|---|---|---|
+| Alice in Borderland (今際の国のアリス) |  | 2020 | JP | Action, Drama, Mystery, Sci-Fi |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt10795658/) · [TMDB](https://www.themoviedb.org/tv/110316) |  |
+| Lost in Space |  | 2018 | US | Adventure, Drama, Sci-Fi |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt5232792/) · [TMDB](https://www.themoviedb.org/tv/75758) |  |
+| Pantheon |  | 2022 | US | Animation, Drama, Sci-Fi |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt11680642/) · [TMDB](https://www.themoviedb.org/tv/195339) |  |
+| Stranger Things |  | 2016 | US | Drama, Fantasy, Horror |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt4574334/) · [TMDB](https://www.themoviedb.org/tv/66732) |  |
 
 ## انیمه و دانگوا
 
 | عنوان | فارسی | سال | کشور | ژانر | امتیاز | وضعیت | پیوند | یادداشت |
 |---|---|---|---|---|---|---|---|---|
+| A Silent Voice (聲の形) |  | 2016 | JP | Drama, Psychological, Romance, Slice of Life |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt5323662/) · [TMDB](https://www.themoviedb.org/movie/378064) · [MAL](https://myanimelist.net/anime/28851) · [AniList](https://anilist.co/anime/20954) |  |
 | Attack on Titan (進撃の巨人) |  | 2013 | JP | Action, Adventure, Drama, Fantasy, Horror, Mystery, Psychological, Suspense, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt2560140/) · [TVDB](https://thetvdb.com/dereferrer/series/267440) · [TMDB](https://www.themoviedb.org/tv/1429) |  |
 | ↳ فصل 1: Attack on Titan |  | 2013 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/16498) · [AniList](https://anilist.co/anime/16498) |  |
 | ↳ OVA: Attack on Titan OVA |  | 2013 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/18397) · [AniList](https://anilist.co/anime/18397) |  |
@@ -29,17 +55,29 @@
 | ↳ فصل 4: Attack on Titan: The Final Season |  | 2021 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/40028) · [AniList](https://anilist.co/anime/110277) |  |
 | ↳ فصل 4: Attack on Titan: The Final Season Part 2 |  | 2022 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/48583) · [AniList](https://anilist.co/anime/131681) |  |
 | ↳ فصل 4: Attack on Titan: The Final Season - The Final Chapters |  | 2023 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/51535) · [AniList](https://anilist.co/anime/146984) |  |
+| Castle in the Sky (天空の城ラピュタ) | لاپوتا، قلعه‌ای در آسمان | 1986 | JP | Action, Adventure, Comedy, Drama, Fantasy, Romance, Sci-Fi |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0092067/) · [TMDB](https://www.themoviedb.org/movie/10515) · [MAL](https://myanimelist.net/anime/513) · [AniList](https://anilist.co/anime/513) |  |
 | Death Note (DEATH NOTE) |  | 2006 | JP | Drama, Fantasy, Horror, Mystery, Psychological, Supernatural, Suspense, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0877057/) · [TVDB](https://thetvdb.com/dereferrer/series/79481) · [TMDB](https://www.themoviedb.org/tv/13916) |  |
 | ↳ فصل 1: Death Note |  | 2006 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/1535) · [AniList](https://anilist.co/anime/1535) |  |
+| Demon Slayer: Kimetsu no Yaiba (鬼滅の刃) | شیطان‌کش | 2019 | JP | Action, Adventure, Comedy, Drama, Fantasy, Horror, Supernatural, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt9335498/) · [TVDB](https://thetvdb.com/dereferrer/series/348545) · [TMDB](https://www.themoviedb.org/tv/85937) |  |
+| ↳ فصل 1: Demon Slayer: Kimetsu no Yaiba |  | 2019 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/38000) · [AniList](https://anilist.co/anime/101922) |  |
+| ↳ MOVIE: Demon Slayer: Mugen Train |  | 2020 |  |  |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt11032374/) · [TMDB](https://www.themoviedb.org/movie/635302) · [MAL](https://myanimelist.net/anime/40456) · [AniList](https://anilist.co/anime/112151) |  |
+| ↳ فصل 3: Demon Slayer: Entertainment District Arc |  | 2022 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/47778) · [AniList](https://anilist.co/anime/142329) |  |
+| ↳ فصل 4: Demon Slayer: Swordsmith Village Arc |  | 2023 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/51019) · [AniList](https://anilist.co/anime/145139) |  |
+| ↳ فصل 5: Demon Slayer: Hashira Training Arc |  | 2024 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/55701) · [AniList](https://anilist.co/anime/166240) |  |
+| ↳ MOVIE: Demon Slayer: Infinity Castle |  | 2025 |  |  |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt32820897/) · [TMDB](https://www.themoviedb.org/movie/1311031) · [MAL](https://myanimelist.net/anime/59192) · [AniList](https://anilist.co/anime/178788) |  |
 | Frieren: Beyond Journey's End (葬送のフリーレン) |  | 2023 | JP | Adventure, Comedy, Drama, Fantasy, Psychological, Slice of Life |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt22248376/) · [TVDB](https://thetvdb.com/dereferrer/series/424536) · [TMDB](https://www.themoviedb.org/tv/209867) |  |
 | ↳ فصل 1: Frieren: Beyond Journey's End |  | 2023 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/52991) · [AniList](https://anilist.co/anime/154587) |  |
 | ↳ فصل 2: Frieren: Beyond Journey's End Season 2 |  | 2026 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/59978) · [AniList](https://anilist.co/anime/182255) |  |
 | Fullmetal Alchemist: Brotherhood (鋼の錬金術師 FULLMETAL ALCHEMIST) | کیمیاگر تمام‌فلزی: برادری | 2009 | JP | Action, Adventure, Comedy, Drama, Fantasy, Horror, Mystery, Sci-Fi, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt1355642/) · [TVDB](https://thetvdb.com/dereferrer/series/85249) · [TMDB](https://www.themoviedb.org/tv/31911) |  |
 | ↳ فصل 1: Fullmetal Alchemist: Brotherhood |  | 2009 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/5114) · [AniList](https://anilist.co/anime/5114) |  |
+| Howl's Moving Castle (ハウルの動く城) | قلعه متحرک هاول | 2004 | JP | Adventure, Comedy, Drama, Fantasy, Romance |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0347149/) · [TMDB](https://www.themoviedb.org/movie/4935) · [MAL](https://myanimelist.net/anime/431) · [AniList](https://anilist.co/anime/431) |  |
 | Lord of Mysteries (诡秘之主) |  | 2025 | CN | Action, Adventure, Drama, Fantasy, Horror, Mystery, Supernatural, Suspense, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt28618556/) · [TVDB](https://thetvdb.com/dereferrer/series/464419) · [TMDB](https://www.themoviedb.org/tv/232230) |  |
 | ↳ فصل 1: Lord of Mysteries |  | 2025 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/49818) · [AniList](https://anilist.co/anime/137667) |  |
 | Monster (MONSTER) |  | 2004 | JP | Drama, Horror, Mystery, Psychological, Suspense, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0434706/) · [TVDB](https://thetvdb.com/dereferrer/series/74599) · [TMDB](https://www.themoviedb.org/tv/30981) |  |
 | ↳ فصل 1: Monster |  | 2004 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/19) · [AniList](https://anilist.co/anime/19) |  |
+| Parasyte: The Maxim (寄生獣 セイの格率) |  | 2014 | JP | Action, Drama, Horror, Psychological, Romance, Sci-Fi, Slice of Life, Suspense, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt3358020/) · [TVDB](https://thetvdb.com/dereferrer/series/279831) · [TMDB](https://www.themoviedb.org/tv/61459) |  |
+| ↳ فصل 1: Parasyte: The Maxim |  | 2014 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/22535) · [AniList](https://anilist.co/anime/20623) |  |
+| Princess Mononoke (もののけ姫) | پرنسس مونونوکه | 1997 | JP | Action, Adventure, Drama, Fantasy, Romance |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0119698/) · [TMDB](https://www.themoviedb.org/movie/128) · [MAL](https://myanimelist.net/anime/164) · [AniList](https://anilist.co/anime/164) |  |
 | Re:ZERO -Starting Life in Another World- (Re:ゼロから始める異世界生活) |  | 2016 | JP | Action, Adventure, Drama, Fantasy, Horror, Mystery, Psychological, Romance, Suspense, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt5607616/) · [TVDB](https://thetvdb.com/dereferrer/series/305089) · [TMDB](https://www.themoviedb.org/tv/65942) |  |
 | ↳ فصل 1: Re:ZERO -Starting Life in Another World- |  | 2016 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/31240) · [AniList](https://anilist.co/anime/21355) |  |
 | ↳ فصل 2: Re:ZERO Season 2 |  | 2020 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/39587) · [AniList](https://anilist.co/anime/108632) |  |
@@ -51,10 +89,12 @@
 | Solo Leveling (俺だけレベルアップな件) |  | 2024 | JP | Action, Adventure, Drama, Fantasy, Psychological |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt21209876/) · [TVDB](https://thetvdb.com/dereferrer/series/389597) · [TMDB](https://www.themoviedb.org/tv/127532) |  |
 | ↳ فصل 1: Solo Leveling |  | 2024 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/52299) · [AniList](https://anilist.co/anime/151807) |  |
 | ↳ فصل 2: Solo Leveling Season 2: Arise from the Shadow |  | 2025 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/58567) · [AniList](https://anilist.co/anime/176496) |  |
+| Spirited Away (千と千尋の神隠し) | شهر اشباح | 2001 | JP | Adventure, Drama, Fantasy, Romance, Supernatural |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0245429/) · [TMDB](https://www.themoviedb.org/movie/129) · [MAL](https://myanimelist.net/anime/199) · [AniList](https://anilist.co/anime/199) |  |
 | The Promised Neverland (約束のネバーランド) | ناکجاآباد موعود | 2019 | JP | Action, Adventure, Drama, Fantasy, Horror, Mystery, Psychological, Sci-Fi, Slice of Life, Supernatural, Suspense, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt8788458/) · [TVDB](https://thetvdb.com/dereferrer/series/348002) · [TMDB](https://www.themoviedb.org/tv/83097) |  |
 | ↳ فصل 1: The Promised Neverland |  | 2019 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/37779) · [AniList](https://anilist.co/anime/101759) |  |
 | ↳ فصل 2: The Promised Neverland Season 2 |  | 2021 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/39617) · [AniList](https://anilist.co/anime/108725) |  |
 | Vinland Saga (ヴィンランド・サガ) |  | 2019 | JP | Action, Adventure, Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt10233448/) · [TVDB](https://thetvdb.com/dereferrer/series/359274) · [TMDB](https://www.themoviedb.org/tv/88803) |  |
 | ↳ فصل 1: Vinland Saga |  | 2019 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/37521) · [AniList](https://anilist.co/anime/101348) |  |
+| Your Name. (君の名は。) |  | 2016 | JP | Comedy, Drama, Romance, Slice of Life, Supernatural |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt5311514/) · [TMDB](https://www.themoviedb.org/movie/372058) · [MAL](https://myanimelist.net/anime/32281) · [AniList](https://anilist.co/anime/21519) |  |
 
 </div>
