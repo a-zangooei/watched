@@ -2,7 +2,7 @@
 
 # فهرست دیده‌شده‌ها
 
-فیلم‌ها: 21 · سریال‌ها: 4 · انیمه و دانگوا: 19
+فیلم‌ها: 24 · سریال‌ها: 4 · انیمه و دانگوا: 19
 
 ## فیلم‌ها
 
@@ -25,6 +25,9 @@
 | Parasite (기생충) |  | 2019 | KR | Comedy, Drama, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt6751668/) · [TMDB](https://www.themoviedb.org/movie/496243) |  |
 | The Dark Knight |  | 2008 | GB, US | Action, Crime, Drama, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0468569/) · [TMDB](https://www.themoviedb.org/movie/155) |  |
 | The Dark Knight Rises |  | 2012 | GB, US | Action, Crime, Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt1345836/) · [TMDB](https://www.themoviedb.org/movie/49026) |  |
+| The Hobbit: An Unexpected Journey |  | 2012 | NZ, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0903624/) · [TMDB](https://www.themoviedb.org/movie/49051) |  |
+| The Hobbit: The Battle of the Five Armies |  | 2014 | NZ, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt2310332/) · [TMDB](https://www.themoviedb.org/movie/122917) |  |
+| The Hobbit: The Desolation of Smaug |  | 2013 | NZ, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt1170358/) · [TMDB](https://www.themoviedb.org/movie/57158) |  |
 | The Lord of the Rings: The Fellowship of the Ring |  | 2001 | NZ, US | Adventure, Drama, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0120737/) · [TMDB](https://www.themoviedb.org/movie/120) |  |
 | The Lord of the Rings: The Return of the King |  | 2003 | NZ, US | Adventure, Drama, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0167260/) · [TMDB](https://www.themoviedb.org/movie/122) |  |
 | The Lord of the Rings: The Two Towers |  | 2002 | NZ, US | Adventure, Drama, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0167261/) · [TMDB](https://www.themoviedb.org/movie/121) |  |

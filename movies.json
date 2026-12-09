@@ -476,5 +476,74 @@
       "imdb": "tt7286456",
       "tmdb": 475557
     }
+  },
+  {
+    "title_original": "The Hobbit: An Unexpected Journey",
+    "title_en": "The Hobbit: An Unexpected Journey",
+    "title_fa": null,
+    "year": 2012,
+    "country": [
+      "NZ",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0903624",
+      "tmdb": 49051
+    }
+  },
+  {
+    "title_original": "The Hobbit: The Desolation of Smaug",
+    "title_en": "The Hobbit: The Desolation of Smaug",
+    "title_fa": null,
+    "year": 2013,
+    "country": [
+      "NZ",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt1170358",
+      "tmdb": 57158
+    }
+  },
+  {
+    "title_original": "The Hobbit: The Battle of the Five Armies",
+    "title_en": "The Hobbit: The Battle of the Five Armies",
+    "title_fa": null,
+    "year": 2014,
+    "country": [
+      "NZ",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt2310332",
+      "tmdb": 122917
+    }
   }
 ]
