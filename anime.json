@@ -1,1 +1,715 @@
-[]
+[
+  {
+    "title_original": "進撃の巨人",
+    "title_en": "Attack on Titan",
+    "title_fa": null,
+    "year": 2013,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Horror",
+      "Mystery",
+      "Psychological",
+      "Suspense",
+      "Thriller"
+    ],
+    "format": "series",
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt2560140",
+      "tvdb": 267440,
+      "tmdb": 1429
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "format": "tv",
+        "title_en": "Attack on Titan",
+        "year": 2013,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 16498,
+          "anilist": 16498
+        }
+      },
+      {
+        "number": null,
+        "format": "ova",
+        "title_en": "Attack on Titan OVA",
+        "year": 2013,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 18397,
+          "anilist": 18397
+        }
+      },
+      {
+        "number": 2,
+        "format": "tv",
+        "title_en": "Attack on Titan Season 2",
+        "year": 2017,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 25777,
+          "anilist": 20958
+        }
+      },
+      {
+        "number": null,
+        "format": "ova",
+        "title_en": "Attack on Titan: Ilse's Notebook (Kuinaki Sentaku)",
+        "year": 2014,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 25781,
+          "anilist": 20811
+        }
+      },
+      {
+        "number": 3,
+        "format": "tv",
+        "title_en": "Attack on Titan Season 3",
+        "year": 2018,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 35760,
+          "anilist": 99147
+        }
+      },
+      {
+        "number": null,
+        "format": "ova",
+        "title_en": "Attack on Titan: Lost Girls",
+        "year": 2017,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 36106,
+          "anilist": 99634
+        }
+      },
+      {
+        "number": 3,
+        "format": "tv",
+        "title_en": "Attack on Titan Season 3 Part 2",
+        "year": 2019,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 38524,
+          "anilist": 104578
+        }
+      },
+      {
+        "number": 4,
+        "format": "tv",
+        "title_en": "Attack on Titan: The Final Season",
+        "year": 2021,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 40028,
+          "anilist": 110277
+        }
+      },
+      {
+        "number": 4,
+        "format": "tv",
+        "title_en": "Attack on Titan: The Final Season Part 2",
+        "year": 2022,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 48583,
+          "anilist": 131681
+        }
+      },
+      {
+        "number": 4,
+        "format": "special",
+        "title_en": "Attack on Titan: The Final Season - The Final Chapters",
+        "year": 2023,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 51535,
+          "anilist": 146984
+        }
+      }
+    ]
+  },
+  {
+    "title_original": "DEATH NOTE",
+    "title_en": "Death Note",
+    "title_fa": null,
+    "year": 2006,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Horror",
+      "Mystery",
+      "Psychological",
+      "Supernatural",
+      "Suspense",
+      "Thriller"
+    ],
+    "format": "series",
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0877057",
+      "tvdb": 79481,
+      "tmdb": 13916
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "format": "tv",
+        "title_en": "Death Note",
+        "year": 2006,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 1535,
+          "anilist": 1535
+        }
+      }
+    ]
+  },
+  {
+    "title_original": "俺だけレベルアップな件",
+    "title_en": "Solo Leveling",
+    "title_fa": null,
+    "year": 2024,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Psychological"
+    ],
+    "format": "series",
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt21209876",
+      "tvdb": 389597,
+      "tmdb": 127532
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "format": "tv",
+        "title_en": "Solo Leveling",
+        "year": 2024,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 52299,
+          "anilist": 151807
+        }
+      },
+      {
+        "number": 2,
+        "format": "tv",
+        "title_en": "Solo Leveling Season 2: Arise from the Shadow",
+        "year": 2025,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 58567,
+          "anilist": 176496
+        }
+      }
+    ]
+  },
+  {
+    "title_original": "Re:ゼロから始める異世界生活",
+    "title_en": "Re:ZERO -Starting Life in Another World-",
+    "title_fa": null,
+    "year": 2016,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Horror",
+      "Mystery",
+      "Psychological",
+      "Romance",
+      "Suspense",
+      "Thriller"
+    ],
+    "format": "series",
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt5607616",
+      "tvdb": 305089,
+      "tmdb": 65942
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "format": "tv",
+        "title_en": "Re:ZERO -Starting Life in Another World-",
+        "year": 2016,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 31240,
+          "anilist": 21355
+        }
+      },
+      {
+        "number": 2,
+        "format": "tv",
+        "title_en": "Re:ZERO Season 2",
+        "year": 2020,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 39587,
+          "anilist": 108632
+        }
+      },
+      {
+        "number": 2,
+        "format": "tv",
+        "title_en": "Re:ZERO Season 2 Part 2",
+        "year": 2021,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 42203,
+          "anilist": 119661
+        }
+      },
+      {
+        "number": 3,
+        "format": "tv",
+        "title_en": "Re:ZERO Season 3",
+        "year": 2024,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 54857,
+          "anilist": 163134
+        }
+      },
+      {
+        "number": 4,
+        "format": "tv",
+        "title_en": "Re:ZERO Season 4",
+        "year": 2026,
+        "status": "watching",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 61316,
+          "anilist": 189046
+        }
+      }
+    ]
+  },
+  {
+    "title_original": "葬送のフリーレン",
+    "title_en": "Frieren: Beyond Journey's End",
+    "title_fa": null,
+    "year": 2023,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Fantasy",
+      "Psychological",
+      "Slice of Life"
+    ],
+    "format": "series",
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt22248376",
+      "tvdb": 424536,
+      "tmdb": 209867
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "format": "tv",
+        "title_en": "Frieren: Beyond Journey's End",
+        "year": 2023,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 52991,
+          "anilist": 154587
+        }
+      },
+      {
+        "number": 2,
+        "format": "tv",
+        "title_en": "Frieren: Beyond Journey's End Season 2",
+        "year": 2026,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 59978,
+          "anilist": 182255
+        }
+      }
+    ]
+  },
+  {
+    "title_original": "MONSTER",
+    "title_en": "Monster",
+    "title_fa": null,
+    "year": 2004,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Drama",
+      "Horror",
+      "Mystery",
+      "Psychological",
+      "Suspense",
+      "Thriller"
+    ],
+    "format": "series",
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0434706",
+      "tvdb": 74599,
+      "tmdb": 30981
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "format": "tv",
+        "title_en": "Monster",
+        "year": 2004,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 19,
+          "anilist": 19
+        }
+      }
+    ]
+  },
+  {
+    "title_original": "ヴィンランド・サガ",
+    "title_en": "Vinland Saga",
+    "title_fa": null,
+    "year": 2019,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "format": "series",
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt10233448",
+      "tvdb": 359274,
+      "tmdb": 88803
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "format": "tv",
+        "title_en": "Vinland Saga",
+        "year": 2019,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 37521,
+          "anilist": 101348
+        }
+      }
+    ]
+  },
+  {
+    "title_original": "诡秘之主",
+    "title_en": "Lord of Mysteries",
+    "title_fa": null,
+    "year": 2025,
+    "country": [
+      "CN"
+    ],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Horror",
+      "Mystery",
+      "Supernatural",
+      "Suspense",
+      "Thriller"
+    ],
+    "format": "series",
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt28618556",
+      "tvdb": 464419,
+      "tmdb": 232230
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "format": "ona",
+        "title_en": "Lord of Mysteries",
+        "year": 2025,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 49818,
+          "anilist": 137667
+        }
+      }
+    ]
+  },
+  {
+    "title_original": "鋼の錬金術師 FULLMETAL ALCHEMIST",
+    "title_en": "Fullmetal Alchemist: Brotherhood",
+    "title_fa": "کیمیاگر تمام‌فلزی: برادری",
+    "year": 2009,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Fantasy",
+      "Horror",
+      "Mystery",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "format": "series",
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt1355642",
+      "tvdb": 85249,
+      "tmdb": 31911
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "format": "tv",
+        "title_en": "Fullmetal Alchemist: Brotherhood",
+        "year": 2009,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 5114,
+          "anilist": 5114
+        }
+      }
+    ]
+  },
+  {
+    "title_original": "約束のネバーランド",
+    "title_en": "The Promised Neverland",
+    "title_fa": "ناکجاآباد موعود",
+    "year": 2019,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Horror",
+      "Mystery",
+      "Psychological",
+      "Sci-Fi",
+      "Slice of Life",
+      "Supernatural",
+      "Suspense",
+      "Thriller"
+    ],
+    "format": "series",
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt8788458",
+      "tvdb": 348002,
+      "tmdb": 83097
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "format": "tv",
+        "title_en": "The Promised Neverland",
+        "year": 2019,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 37779,
+          "anilist": 101759
+        }
+      },
+      {
+        "number": 2,
+        "format": "tv",
+        "title_en": "The Promised Neverland Season 2",
+        "year": 2021,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 39617,
+          "anilist": 108725
+        }
+      }
+    ]
+  },
+  {
+    "title_original": "斩神之凡尘神域",
+    "title_en": "Slay the Gods",
+    "title_fa": null,
+    "year": 2024,
+    "country": [
+      "CN"
+    ],
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Psychological",
+      "Suspense"
+    ],
+    "format": "series",
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt32792277",
+      "tvdb": 451380,
+      "tmdb": 259231
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "format": "ona",
+        "title_en": "Slay the Gods",
+        "year": 2024,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "mal": 59306,
+          "anilist": 168105
+        }
+      }
+    ]
+  }
+]
