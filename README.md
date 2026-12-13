@@ -2,7 +2,7 @@
 
 # فهرست دیده‌شده‌ها
 
-فیلم‌ها: 24 · سریال‌ها: 4 · انیمه و دانگوا: 19
+فیلم‌ها: 27 · سریال‌ها: 16 · انیمه و دانگوا: 19
 
 ## فیلم‌ها
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|---|---|---|---|
 | Batman Begins |  | 2005 | GB, US | Action, Crime, Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0372784/) · [TMDB](https://www.themoviedb.org/movie/272) |  |
 | Bullet Train |  | 2022 | US | Action, Comedy, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt12593682/) · [TMDB](https://www.themoviedb.org/movie/718930) |  |
+| Colony (군체) |  | 2026 | KR | Action, Horror, Sci-Fi, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt34385135/) · [TVDB](https://thetvdb.com/dereferrer/movie/374637) · [TMDB](https://www.themoviedb.org/movie/1375646) |  |
 | Fantastic Beasts and Where to Find Them |  | 2016 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt3183660/) · [TMDB](https://www.themoviedb.org/movie/259316) |  |
 | Fantastic Beasts: The Crimes of Grindelwald |  | 2018 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt4123430/) · [TMDB](https://www.themoviedb.org/movie/338952) |  |
 | Fantastic Beasts: The Secrets of Dumbledore |  | 2022 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt4123432/) · [TMDB](https://www.themoviedb.org/movie/338953) |  |
@@ -22,6 +23,7 @@
 | Harry Potter and the Prisoner of Azkaban |  | 2004 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0304141/) · [TMDB](https://www.themoviedb.org/movie/673) |  |
 | Harry Potter and the Sorcerer's Stone (Harry Potter and the Philosopher's Stone) |  | 2001 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0241527/) · [TMDB](https://www.themoviedb.org/movie/671) |  |
 | Joker |  | 2019 | US | Crime, Drama, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt7286456/) · [TMDB](https://www.themoviedb.org/movie/475557) |  |
+| Midnight Runners (청년경찰) | دوندگان نیمه‌شب | 2017 | KR | Action, Comedy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt7056732/) · [TVDB](https://thetvdb.com/dereferrer/movie/7557) · [TMDB](https://www.themoviedb.org/movie/453127) |  |
 | Parasite (기생충) |  | 2019 | KR | Comedy, Drama, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt6751668/) · [TMDB](https://www.themoviedb.org/movie/496243) |  |
 | The Dark Knight |  | 2008 | GB, US | Action, Crime, Drama, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0468569/) · [TMDB](https://www.themoviedb.org/movie/155) |  |
 | The Dark Knight Rises |  | 2012 | GB, US | Action, Crime, Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt1345836/) · [TMDB](https://www.themoviedb.org/movie/49026) |  |
@@ -32,15 +34,28 @@
 | The Lord of the Rings: The Return of the King |  | 2003 | NZ, US | Adventure, Drama, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0167260/) · [TMDB](https://www.themoviedb.org/movie/122) |  |
 | The Lord of the Rings: The Two Towers |  | 2002 | NZ, US | Adventure, Drama, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0167261/) · [TMDB](https://www.themoviedb.org/movie/121) |  |
 | The Shawshank Redemption | رستگاری در شاوشنک | 1994 | US | Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0111161/) · [TMDB](https://www.themoviedb.org/movie/278) |  |
+| Train to Busan (부산행) |  | 2016 | KR | Action, Horror, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt5700672/) · [TMDB](https://www.themoviedb.org/movie/396535) |  |
 
 ## سریال‌ها
 
 | عنوان | فارسی | سال | کشور | ژانر | امتیاز | وضعیت | پیوند | یادداشت |
 |---|---|---|---|---|---|---|---|---|
+| Agent Kim Reactivated (김부장) |  | 2026 | KR | Action, Crime, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt42127457/) · [TMDB](https://www.themoviedb.org/tv/296206) |  |
 | Alice in Borderland (今際の国のアリス) |  | 2020 | JP | Action, Drama, Mystery, Sci-Fi |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt10795658/) · [TMDB](https://www.themoviedb.org/tv/110316) |  |
+| All of Us Are Dead (지금 우리 학교는) |  | 2022 | KR | Action, Horror, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt14169960/) · [TMDB](https://www.themoviedb.org/tv/99966) |  |
+| Bad and Crazy (배드 앤 크레이지) |  | 2021 | KR | Action, Comedy, Crime, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt15146202/) · [TMDB](https://www.themoviedb.org/tv/132979) |  |
+| Café Minamdang (미남당 사건수첩) |  | 2022 | KR | Comedy, Crime, Mystery |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt21049186/) · [TMDB](https://www.themoviedb.org/tv/138663) |  |
+| Jumong (주몽) | جومونگ | 2006 | KR | Action, Drama, History |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0978061/) · [TMDB](https://www.themoviedb.org/tv/4734) |  |
 | Lost in Space |  | 2018 | US | Adventure, Drama, Sci-Fi |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt5232792/) · [TMDB](https://www.themoviedb.org/tv/75758) |  |
 | Pantheon |  | 2022 | US | Animation, Drama, Sci-Fi |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt11680642/) · [TMDB](https://www.themoviedb.org/tv/195339) |  |
+| Queen of Tears (눈물의 여왕) |  | 2024 | KR | Comedy, Drama, Romance |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt27668559/) · [TMDB](https://www.themoviedb.org/tv/215720) |  |
 | Stranger Things |  | 2016 | US | Drama, Fantasy, Horror |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt4574334/) · [TMDB](https://www.themoviedb.org/tv/66732) |  |
+| Tale of the Nine Tailed 1938 (구미호뎐 1938) | افسانه نه‌دم ۲ ۱۹۳۸ | 2023 | KR | Fantasy, History, Horror, Romance |  | دیده‌شده | [TMDB](https://www.themoviedb.org/tv/201019) |  |
+| Teach You a Lesson (참교육) |  | 2026 | KR | Action, Adventure, Comedy, Crime, Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt34809853/) · [TMDB](https://www.themoviedb.org/tv/276161) |  |
+| The East Palace (동궁) |  | 2026 | KR | Action, Fantasy, Horror, Mystery |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt35051401/) · [TVDB](https://thetvdb.com/dereferrer/series/453962) · [TMDB](https://www.themoviedb.org/tv/279323) |  |
+| Twinkling Watermelon (반짝이는 워터멜론) |  | 2023 | KR | Comedy, Drama, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt27446493/) · [TMDB](https://www.themoviedb.org/tv/212204) |  |
+| Vincenzo (빈센조) | وینچنزو | 2021 | KR | Action, Comedy, Crime, Drama, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt13433812/) · [TMDB](https://www.themoviedb.org/tv/117376) |  |
+| Weak Hero (약한영웅) |  | 2022 | KR | Action, Crime, Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt20234568/) · [TMDB](https://www.themoviedb.org/tv/200709) | Class 1 و Class 2 |
 
 ## انیمه و دانگوا
 

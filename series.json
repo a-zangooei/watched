@@ -87,5 +87,276 @@
       "imdb": "tt5232792",
       "tmdb": 75758
     }
+  },
+  {
+    "title_original": "참교육",
+    "title_en": "Teach You a Lesson",
+    "title_fa": null,
+    "year": 2026,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt34809853",
+      "tmdb": 276161
+    }
+  },
+  {
+    "title_original": "김부장",
+    "title_en": "Agent Kim Reactivated",
+    "title_fa": null,
+    "year": 2026,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt42127457",
+      "tmdb": 296206
+    }
+  },
+  {
+    "title_original": "약한영웅",
+    "title_en": "Weak Hero",
+    "title_fa": null,
+    "year": 2022,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "Class 1 و Class 2",
+    "ids": {
+      "imdb": "tt20234568",
+      "tmdb": 200709
+    }
+  },
+  {
+    "title_original": "동궁",
+    "title_en": "The East Palace",
+    "title_fa": null,
+    "year": 2026,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Horror",
+      "Mystery"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt35051401",
+      "tvdb": 453962,
+      "tmdb": 279323
+    }
+  },
+  {
+    "title_original": "반짝이는 워터멜론",
+    "title_en": "Twinkling Watermelon",
+    "title_fa": null,
+    "year": 2023,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt27446493",
+      "tmdb": 212204
+    }
+  },
+  {
+    "title_original": "미남당 사건수첩",
+    "title_en": "Café Minamdang",
+    "title_fa": null,
+    "year": 2022,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Mystery"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt21049186",
+      "tmdb": 138663
+    }
+  },
+  {
+    "title_original": "지금 우리 학교는",
+    "title_en": "All of Us Are Dead",
+    "title_fa": null,
+    "year": 2022,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Action",
+      "Horror",
+      "Thriller"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt14169960",
+      "tmdb": 99966
+    }
+  },
+  {
+    "title_original": "눈물의 여왕",
+    "title_en": "Queen of Tears",
+    "title_fa": null,
+    "year": 2024,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt27668559",
+      "tmdb": 215720
+    }
+  },
+  {
+    "title_original": "배드 앤 크레이지",
+    "title_en": "Bad and Crazy",
+    "title_fa": null,
+    "year": 2021,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime",
+      "Thriller"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt15146202",
+      "tmdb": 132979
+    }
+  },
+  {
+    "title_original": "빈센조",
+    "title_en": "Vincenzo",
+    "title_fa": "وینچنزو",
+    "year": 2021,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt13433812",
+      "tmdb": 117376
+    }
+  },
+  {
+    "title_original": "주몽",
+    "title_en": "Jumong",
+    "title_fa": "جومونگ",
+    "year": 2006,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Action",
+      "Drama",
+      "History"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0978061",
+      "tmdb": 4734
+    }
+  },
+  {
+    "title_original": "구미호뎐 1938",
+    "title_en": "Tale of the Nine Tailed 1938",
+    "title_fa": "افسانه نه‌دم ۲ ۱۹۳۸",
+    "year": 2023,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Fantasy",
+      "History",
+      "Horror",
+      "Romance"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "tmdb": 201019
+    }
   }
 ]

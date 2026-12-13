@@ -545,5 +545,73 @@
       "imdb": "tt2310332",
       "tmdb": 122917
     }
+  },
+  {
+    "title_original": "부산행",
+    "title_en": "Train to Busan",
+    "title_fa": null,
+    "year": 2016,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Action",
+      "Horror",
+      "Thriller"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt5700672",
+      "tmdb": 396535
+    }
+  },
+  {
+    "title_original": "군체",
+    "title_en": "Colony",
+    "title_fa": null,
+    "year": 2026,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt34385135",
+      "tvdb": 374637,
+      "tmdb": 1375646
+    }
+  },
+  {
+    "title_original": "청년경찰",
+    "title_en": "Midnight Runners",
+    "title_fa": "دوندگان نیمه‌شب",
+    "year": 2017,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt7056732",
+      "tvdb": 7557,
+      "tmdb": 453127
+    }
   }
 ]
