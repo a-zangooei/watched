@@ -26,7 +26,7 @@ README.md خودکار است؛ دستی ویرایش نکن.
 | `title_fa` | نام رایج فارسی یا `null` |
 | `year` | سال اولین پخش |
 | `country` | فهرست کدهای دوحرفی کشور سازنده، مثل `["US", "GB"]` |
-| `genres` | فهرست ژانرهای انگلیسی. فیلم و سریال: IMDb یا TMDB. انیمه: برچسب‌های ژانر مدخل MAL (اولین فصل)؛ AniList از این محیط در دسترس نیست |
+| `genres` | فهرست ژانرهای انگلیسی. فیلم و سریال: IMDb یا TMDB. انیمه: ژانرهای AniList (اولین فصل؛ در داده‌های قدیمی از برچسب‌های MAL) |
 | `ids` | `imdb` (مثل `tt0816692`)، `tvdb` (عدد)، `tmdb` (عدد). شناسه‌ای که وجود ندارد ننویس و در گزارش بگو |
 | `status` | `completed`، `watching`، `on_hold`، `dropped`؛ پیش‌فرض `completed` |
 | `my_rating` | ۱ تا ۱۰ یا `null` |
@@ -51,3 +51,28 @@ README.md خودکار است؛ دستی ویرایش نکن.
 | `progress` | فصل نصفه: `{"episode": 5}` |
 
 امتیاز، تاریخ تماشا و یادداشت فقط از گفته‌ی کاربر؛ حدس نزن.
+
+## اسکریپت `add.py` (برای Termux)
+شناسه‌ها و فیلدها را از TMDB، AniList و (اختیاری) TheTVDB می‌گیرد و در JSON می‌نویسد. بدون وابستگی.
+
+راه‌اندازی یک‌بار:
+```
+pkg install python git
+git clone https://github.com/a-zangooei/watched && cd watched
+mkdir -p ~/.config
+printf 'TMDB_KEY=...\nTVDB_KEY=...\n' > ~/.config/watched.env
+```
+`TMDB_KEY` از themoviedb.org (Settings ← API) و `TVDB_KEY` از thetvdb.com؛ دومی اختیاری است.
+
+استفاده:
+```
+python3 add.py "Interstellar" --rating 9
+python3 add.py "Death Note" --type anime --seasons main
+python3 add.py -f list.txt --yes --commit     # خط‌ها: عنوان | year=2014 | rating=9 | type=anime
+python3 add.py "..." --dry-run                # فقط نشان بده
+python3 -m unittest tests.test_add            # آزمون بدون شبکه
+```
+- نوع خودکار تشخیص داده می‌شود؛ انیمیشن ژاپنی/چینی به `anime.json` می‌رود. نوع اشتباه را با `--type` بده.
+- فصل‌های انیمه از روابط AniList ساخته می‌شود؛ `number` ترتیبی است و اگر با شماره‌گذاری رایج فرق دارد باید دستی اصلاح شود.
+- امتیاز، تاریخ و یادداشت فقط از گزینه‌های خط فرمان؛ اسکریپت حدس نمی‌زند.
+- اگر مورد از قبل باشد به‌روز می‌شود، نه تکراری.
