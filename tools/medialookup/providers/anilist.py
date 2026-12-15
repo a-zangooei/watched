@@ -1,3 +1,5 @@
+import time
+
 from .. import net
 from ..util import year_of  # noqa: F401
 from .base import Candidate, Provider
@@ -27,8 +29,17 @@ class Anilist(Provider):
     name = "anilist"
     label = "AniList (anime and donghua; MAL/AniList ids, seasons, genres) - no key needed"
     capabilities = frozenset({"search", "details"})
+    throttle = 2.1  # seconds between requests; AniList currently allows about 30/min
+
+    def __init__(self, cfg):
+        super().__init__(cfg)
+        self._last = 0.0
 
     def _query(self, query, variables):
+        wait = self._last + self.throttle - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        self._last = time.monotonic()
         res = net.request_json(API, data={"query": query, "variables": variables})
         if res.get("errors"):
             raise net.NetError("AniList: " + str(res["errors"][0].get("message", "error")))

@@ -7,7 +7,7 @@ import json
 import os
 from pathlib import Path
 
-DEFAULT_ORDER = ["tmdb", "anilist", "tvdb", "omdb"]
+DEFAULT_ORDER = ["tmdb", "anilist", "tvdb", "omdb", "wikidata"]
 
 
 class ConfigError(Exception):

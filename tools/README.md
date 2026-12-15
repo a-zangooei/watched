@@ -21,6 +21,7 @@ Clipboard needs `termux-api` in Termux (`pkg install termux-api`), or `wl-copy`/
 | anilist | none | anime search, seasons/OVAs/movies, MAL + AniList ids, genres |
 | tvdb | optional | TVDB id from the IMDb id; search |
 | omdb | optional | IMDb data by IMDb id: fills missing genres, countries and year |
+| wikidata | none | cross-site ids (IMDb/TMDB/TVDB), original and Persian titles, countries, genres; last in priority, fills gaps only |
 
 Keys are stored in `~/.config/medialookup/config.json` (mode 600), or in the environment variables
 `TMDB_KEY`, `TVDB_KEY`, `OMDB_KEY` (these override the file). Keys are entered with hidden input and shown masked.
@@ -51,7 +52,12 @@ tools/medialookup/
   output.py     JSON rendering, clipboard, files, session autosave
   ui.py         terminal prompts
   net.py        HTTP (errors never include keys)
-  providers/    one module per provider (base, tmdb, anilist, tvdb, omdb)
+  providers/    one module per provider (base, tmdb, anilist, tvdb, omdb, wikidata)
 tools/tests/    python3 -m unittest discover -s tools/tests
 ```
 A new provider is one file in `providers/` implementing `search`, `find_by_imdb`, `details` and/or `enrich`, plus a line in `providers/__init__.py`.
+
+## Limits and terms
+- AniList: no key; about 30 requests/minute at the moment (normally 90). The tool paces itself (about 2 s between requests) and waits on 429. A long season chain therefore takes a while. AniList terms forbid using the API as a backup or storage mirror and mass collection; use it per title, for personal use, and keep the repository private.
+- Wikidata: CC0, no key, about 4 requests/second. The tool checks the English label of each property id it uses (`providers/wikidata.py`, `PROPS`) and skips any that do not match; `--providers` > test shows which were skipped.
+- OMDb: CC BY-NC 4.0 with attribution, 1000 requests/day on the free tier. TMDB and TheTVDB require attribution. IMDb data: "Information courtesy of IMDb (https://www.imdb.com). Used with permission." Non-commercial use only.

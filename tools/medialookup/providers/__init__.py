@@ -2,8 +2,9 @@ from .anilist import Anilist
 from .omdb import Omdb
 from .tmdb import Tmdb
 from .tvdb import Tvdb
+from .wikidata import Wikidata
 
-CLASSES = {"tmdb": Tmdb, "anilist": Anilist, "tvdb": Tvdb, "omdb": Omdb}
+CLASSES = {"tmdb": Tmdb, "anilist": Anilist, "tvdb": Tvdb, "omdb": Omdb, "wikidata": Wikidata}
 
 
 def build(cfg):

@@ -29,7 +29,7 @@ def request_json(url, params=None, data=None, headers=None, timeout=30, retries=
                 return json.load(resp)
         except urllib.error.HTTPError as e:
             if e.code == 429 and attempt < retries:
-                time.sleep(min(int(e.headers.get("Retry-After") or 2), 10) + 1)
+                time.sleep(min(int(e.headers.get("Retry-After") or 2), 70) + 1)
                 continue
             raise NetError(f"HTTP {e.code} from {host}", e.code) from None
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:

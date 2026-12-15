@@ -14,6 +14,9 @@ from medialookup.config import Config  # noqa: E402
 from medialookup.menus import providers_menu  # noqa: E402
 from medialookup.resolve import Context, gather_candidates, make_entry, parse_query  # noqa: E402
 from medialookup.ui import UI  # noqa: E402
+from medialookup.providers.anilist import Anilist  # noqa: E402
+
+Anilist.throttle = 0  # no pacing in offline tests
 
 MOVIE = {"id": 157336, "imdb_id": "tt0816692", "title": "Interstellar", "original_title": "Interstellar",
          "release_date": "2014-11-05", "production_countries": [{"iso_3166_1": "US"}, {"iso_3166_1": "GB"}],
@@ -83,6 +86,7 @@ class Base(unittest.TestCase):
         self.tmp = Path(tempfile.mkdtemp())
         self.cfg = Config(self.tmp / "cfg" / "config.json", env={})
         self.cfg.set_key("tmdb", "k" * 32)
+        self.cfg.set_enabled("wikidata", False)  # covered by test_wikidata.py
         self.reg = prov.build(self.cfg)
         self._orig = net.request_json
         net.request_json = fake
