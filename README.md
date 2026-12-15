@@ -2,7 +2,7 @@
 
 # فهرست دیده‌شده‌ها
 
-فیلم‌ها: 53 · سریال‌ها: 23 · انیمه و دانگوا: 22
+فیلم‌ها: 53 · سریال‌ها: 23 · انیمه و دانگوا: 23
 
 ## فیلم‌ها
 
@@ -121,6 +121,14 @@
 | ↳ فصل 4: Demon Slayer: Swordsmith Village Arc |  | 2023 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/51019) · [AniList](https://anilist.co/anime/145139) |  |
 | ↳ فصل 5: Demon Slayer: Hashira Training Arc |  | 2024 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/55701) · [AniList](https://anilist.co/anime/166240) |  |
 | ↳ MOVIE: Demon Slayer: Infinity Castle |  | 2025 |  |  |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt32820897/) · [TMDB](https://www.themoviedb.org/movie/1311031) · [MAL](https://myanimelist.net/anime/59192) · [AniList](https://anilist.co/anime/178788) |  |
+| Dr. STONE (Dr.STONE) | دکتر استون | 2019 | JP | Action, Adventure, Comedy, Sci-Fi |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt9679542/) · [TVDB](https://thetvdb.com/dereferrer/series/355774) · [TMDB](https://www.themoviedb.org/tv/86031) |  |
+| ↳ فصل 1: Dr. STONE |  | 2019 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/38691) · [AniList](https://anilist.co/anime/105333) |  |
+| ↳ فصل 2: Dr. STONE: STONE WARS |  | 2021 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/40852) · [AniList](https://anilist.co/anime/113936) |  |
+| ↳ فصل 3: Dr. STONE New World |  | 2023 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/48549) · [AniList](https://anilist.co/anime/131518) |  |
+| ↳ فصل 4: Dr. STONE New World Part 2 |  | 2023 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/55644) · [AniList](https://anilist.co/anime/162670) |  |
+| ↳ فصل 5: Dr. STONE SCIENCE FUTURE |  | 2025 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/57592) · [AniList](https://anilist.co/anime/172019) |  |
+| ↳ فصل 6: Dr. STONE SCIENCE FUTURE Cour 2 |  | 2025 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/61322) · [AniList](https://anilist.co/anime/189117) |  |
+| ↳ فصل 7: Dr. STONE SCIENCE FUTURE Cour 3 |  | 2026 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/62568) · [AniList](https://anilist.co/anime/199221) |  |
 | ERASED (僕だけがいない街) |  | 2016 | JP | Drama, Mystery, Psychological, Supernatural, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt5249462/) · [TVDB](https://thetvdb.com/dereferrer/series/303071) · [TMDB](https://www.themoviedb.org/tv/65249) |  |
 | ↳ فصل 1: ERASED |  | 2016 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/31043) · [AniList](https://anilist.co/anime/21234) |  |
 | Frieren: Beyond Journey's End (葬送のフリーレン) |  | 2023 | JP | Adventure, Comedy, Drama, Fantasy, Psychological, Slice of Life |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt22248376/) · [TVDB](https://thetvdb.com/dereferrer/series/424536) · [TMDB](https://www.themoviedb.org/tv/209867) |  |

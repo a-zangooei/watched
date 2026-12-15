@@ -1177,5 +1177,130 @@
         }
       }
     ]
+  },
+  {
+    "title_original": "Dr.STONE",
+    "title_en": "Dr. STONE",
+    "title_fa": "دکتر استون",
+    "year": 2019,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "format": "series",
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt9679542",
+      "tvdb": 355774,
+      "tmdb": 86031
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "format": "tv",
+        "title_en": "Dr. STONE",
+        "year": 2019,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "anilist": 105333,
+          "mal": 38691
+        }
+      },
+      {
+        "number": 2,
+        "format": "tv",
+        "title_en": "Dr. STONE: STONE WARS",
+        "year": 2021,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "anilist": 113936,
+          "mal": 40852
+        }
+      },
+      {
+        "number": 3,
+        "format": "tv",
+        "title_en": "Dr. STONE New World",
+        "year": 2023,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "anilist": 131518,
+          "mal": 48549
+        }
+      },
+      {
+        "number": 4,
+        "format": "tv",
+        "title_en": "Dr. STONE New World Part 2",
+        "year": 2023,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "anilist": 162670,
+          "mal": 55644
+        }
+      },
+      {
+        "number": 5,
+        "format": "tv",
+        "title_en": "Dr. STONE SCIENCE FUTURE",
+        "year": 2025,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "anilist": 172019,
+          "mal": 57592
+        }
+      },
+      {
+        "number": 6,
+        "format": "tv",
+        "title_en": "Dr. STONE SCIENCE FUTURE Cour 2",
+        "year": 2025,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "anilist": 189117,
+          "mal": 61322
+        }
+      },
+      {
+        "number": 7,
+        "format": "tv",
+        "title_en": "Dr. STONE SCIENCE FUTURE Cour 3",
+        "year": 2026,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "anilist": 199221,
+          "mal": 62568
+        }
+      }
+    ]
   }
 ]
