@@ -1,0 +1,218 @@
+"""Interactive provider management and the main menu."""
+from . import output
+from . import providers as prov
+from .config import ConfigError
+from .resolve import Context, gather_candidates, make_entry
+from .util import mask
+
+PROVIDER_MENU = [
+    ("1", "Set or replace an API key"),
+    ("2", "Remove an API key"),
+    ("3", "Enable / disable a provider"),
+    ("4", "Change priority order"),
+    ("5", "Test connections"),
+    ("6", "Where to get API keys"),
+    ("0", "Back"),
+]
+
+
+def show_providers(ui, cfg, reg):
+    ui.say("\nProviders (priority order, first wins when data overlaps):")
+    for i, name in enumerate(cfg.priority, 1):
+        p = reg[name]
+        if p.needs_key:
+            value, source = cfg.key(name, p.env_var)
+            key = f"key {mask(value)} ({source})" if value else "key not set"
+        else:
+            key = "no key needed"
+        ui.say(f"  {i}. {name:<8} {p.status():<9} {key}")
+        ui.say(f"       {p.label}")
+
+
+def _pick_provider(ui, cfg, reg, title, only=None):
+    names = [n for n in cfg.priority if only is None or only(reg[n])]
+    if not names:
+        ui.say("Nothing to choose from.")
+        return None
+    i = ui.choose(title, [f"{n} - {reg[n].status()}" for n in names], skip_label="Cancel")
+    return None if i is None else names[i]
+
+
+def providers_menu(ui, cfg, reg):
+    while True:
+        show_providers(ui, cfg, reg)
+        choice = ui.menu("Provider settings", PROVIDER_MENU)
+        if choice == "0":
+            return
+        if choice == "1":
+            name = _pick_provider(ui, cfg, reg, "Set key for which provider?", lambda p: p.needs_key)
+            if name:
+                value = ui.secret(f"Paste the {name} key (input is hidden, empty = cancel)")
+                if value:
+                    cfg.set_key(name, value)
+                    for opt in reg[name].options:
+                        cfg.set_option(name, opt, ui.ask(f"Optional {opt} for {name} (Enter to skip)", ""))
+                    cfg.save()
+                    ui.say(f"Saved key for {name} to {cfg.path}")
+        elif choice == "2":
+            name = _pick_provider(ui, cfg, reg, "Remove key of which provider?", lambda p: p.needs_key)
+            if name:
+                cfg.clear_key(name)
+                cfg.save()
+                ui.say(f"Removed stored key for {name}.")
+        elif choice == "3":
+            name = _pick_provider(ui, cfg, reg, "Toggle which provider?")
+            if name:
+                cfg.set_enabled(name, not cfg.is_enabled(name))
+                cfg.save()
+                ui.say(f"{name} is now {'enabled' if cfg.is_enabled(name) else 'disabled'}.")
+        elif choice == "4":
+            name = _pick_provider(ui, cfg, reg, "Move which provider?")
+            if name:
+                order = cfg.priority
+                pos = ui.ask(f"New position for {name} (1-{len(order)})", "1")
+                if pos.isdigit() and 1 <= int(pos) <= len(order):
+                    order.remove(name)
+                    order.insert(int(pos) - 1, name)
+                    cfg.set_priority(order)
+                    cfg.save()
+        elif choice == "5":
+            for name in cfg.priority:
+                p = reg[name]
+                if not p.ready():
+                    ui.say(f"  {name}: skipped ({p.status()})")
+                    continue
+                try:
+                    ui.say(f"  {name}: {p.test()}")
+                except Exception as e:
+                    ui.say(f"  {name}: FAILED - {e}")
+        elif choice == "6":
+            for name in cfg.priority:
+                p = reg[name]
+                ui.say(f"  {name}: {p.key_url or 'no key needed'}")
+
+
+MAIN_MENU = [
+    ("1", "Look up by title"),
+    ("2", "Look up by IMDb ID (tt1234567 or an IMDb URL)"),
+    ("3", "Results (view, copy, save, remove)"),
+    ("4", "Providers and API keys"),
+    ("0", "Quit"),
+]
+RESULTS_MENU = [
+    ("1", "Print JSON"),
+    ("2", "Copy JSON to clipboard"),
+    ("3", "Save JSON to a file"),
+    ("4", "Remove one result"),
+    ("5", "Clear all"),
+    ("0", "Back"),
+]
+
+
+def ask_user_fields(ui):
+    """Optional personal fields. Nothing is guessed: empty means unset."""
+    if not ui.confirm("Add rating / status / watched date / note?", default=False):
+        return {}
+    user = {}
+    rating = ui.ask("Rating 1-10 (Enter to skip)", "")
+    if rating.replace(".", "", 1).isdigit() and 1 <= float(rating) <= 10:
+        user["my_rating"] = int(float(rating)) if float(rating).is_integer() else float(rating)
+    status = ui.ask("Status: completed / watching / on_hold / dropped", "completed")
+    if status in ("completed", "watching", "on_hold", "dropped"):
+        user["status"] = status
+    user["watched_at"] = ui.ask("Watched date YYYY, YYYY-MM or YYYY-MM-DD (Enter to skip)", "")
+    user["note"] = ui.ask("Note (Enter to skip)", "")
+    return user
+
+
+def lookup(ui, ctx, query, kind="auto", year=None, results=None):
+    cands = gather_candidates(ctx, query, kind, year)
+    if not cands:
+        ui.say("No results. Check the title, enabled providers and API keys.")
+        return None
+    i = ui.choose(f"Results for '{query}':", [c.label() for c in cands], skip_label="Cancel")
+    if i is None:
+        return None
+    user = {} if ui.auto else ask_user_fields(ui)
+    entry, missing = make_entry(ctx, cands[i], user)
+    if not entry:
+        return None
+    kind = "anime" if "format" in entry else cands[i].kind
+    ui.say(f"\nFound: {entry['title_en']} ({entry['year']}) -> {kind}"
+           + (f"   [missing ids: {', '.join(missing)}]" if missing else ""))
+    return kind, entry
+
+
+def show_results(ui, results):
+    if not results:
+        ui.say("No results yet.")
+        return
+    for i, (kind, e) in enumerate(results, 1):
+        ui.say(f"  {i}. {e['title_en']} ({e['year']}) -> {kind}")
+
+
+def results_menu(ui, results):
+    while True:
+        show_results(ui, results)
+        choice = ui.menu("Results", RESULTS_MENU)
+        if choice == "0":
+            return
+        if not results and choice in "123":
+            continue
+        if choice == "1":
+            ui.say(output.render(results))
+        elif choice == "2":
+            if output.copy(output.render(results)):
+                ui.say("Copied to clipboard.")
+            else:
+                ui.say("No clipboard tool found (Termux: pkg install termux-api). Use Print or Save instead.")
+        elif choice == "3":
+            path = ui.ask("File name", output.default_filename())
+            ui.say(f"Saved: {output.save(output.render(results), path)}")
+        elif choice == "4" and results:
+            i = ui.choose("Remove which?", [f"{e['title_en']} ({e['year']})" for _, e in results], skip_label="Cancel")
+            if i is not None:
+                results.pop(i)
+                output.autosave(results)
+        elif choice == "5" and ui.confirm("Clear all results?", default=False):
+            results.clear()
+            output.autosave(results)
+
+
+def main_menu(ui, cfg, reg):
+    results = []
+    last = output.load_last()
+    if last and ui.confirm(f"Restore {len(last)} result(s) from the last session?", default=True):
+        results = last
+    ctx = Context(cfg, reg, ui)
+    while True:
+        if not any(p.ready() for p in reg.values()):
+            ui.warn("No provider is ready. Open 'Providers and API keys' first.")
+        choice = ui.menu(f"medialookup - {len(results)} result(s) in this session", MAIN_MENU)
+        if choice == "0":
+            if results:
+                ui.say("Tip: use Results > Copy or Save before leaving; the last session is also restorable.")
+            return results
+        if choice in ("1", "2"):
+            query = ui.ask("Title" if choice == "1" else "IMDb ID or URL", "")
+            if not query:
+                continue
+            kind, year = "auto", None
+            if choice == "1":
+                k = ui.choose("Type:", ["Any (auto)", "Movie", "Series", "Anime / donghua"], default=1)
+                kind = ["auto", "movie", "series", "anime"][k]
+                y = ui.ask("Year (optional)", "")
+                year = int(y) if y.isdigit() else None
+            try:
+                found = lookup(ui, ctx, query, kind, year)
+            except Exception as e:
+                ui.warn(str(e))
+                found = None
+            if found:
+                results.append(found)
+                output.autosave(results)
+                ui.say(f"Added. {len(results)} result(s) in this session.")
+        elif choice == "3":
+            results_menu(ui, results)
+        elif choice == "4":
+            providers_menu(ui, cfg, reg)

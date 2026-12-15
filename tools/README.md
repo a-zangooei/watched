@@ -1,0 +1,57 @@
+# medialookup
+
+Look up movie, series and anime metadata and IDs by **title** or **IMDb ID**.
+It prints or saves JSON. It does not touch any list files; you hand the JSON to whoever maintains the list.
+Standard library only (no `pip install`), works in Termux.
+
+```
+python3 tools/lookup.py                      # interactive menu
+python3 tools/lookup.py "Death Note"         # one-shot, prints JSON
+python3 tools/lookup.py tt0816692 --copy     # IMDb ID (or URL), copy JSON to clipboard
+python3 tools/lookup.py "Frieren" --type anime --seasons all --out frieren.json
+python3 tools/lookup.py --providers          # manage providers and API keys
+```
+Non-interactive flags: `--pick N` (choose result N), `--seasons main|all|1,2,4`, `--compact`.
+Clipboard needs `termux-api` in Termux (`pkg install termux-api`), or `wl-copy`/`xclip`/`pbcopy` elsewhere.
+
+## Providers
+| Provider | Key | Gives |
+|---|---|---|
+| tmdb | required (free) | search, IMDb/TVDB/TMDB ids, genres, countries, Persian titles |
+| anilist | none | anime search, seasons/OVAs/movies, MAL + AniList ids, genres |
+| tvdb | optional | TVDB id from the IMDb id; search |
+| omdb | optional | IMDb data by IMDb id: fills missing genres, countries and year |
+
+Keys are stored in `~/.config/medialookup/config.json` (mode 600), or in the environment variables
+`TMDB_KEY`, `TVDB_KEY`, `OMDB_KEY` (these override the file). Keys are entered with hidden input and shown masked.
+Use *Providers and API keys* to set keys, enable or disable providers, change priority (the first provider wins when
+data overlaps) and test connections.
+
+Anime: a TMDB result that is Japanese/Chinese animation offers to build the seasons from AniList.
+You can also search AniList directly (type "Anime"); the series-level ids then come from TMDB.
+
+## Output
+```json
+{ "movies": [ {entry} ], "series": [ {entry} ], "anime": [ {entry} ] }
+```
+Each entry has `title_original`, `title_en`, `title_fa`, `year`, `country`, `genres`, `ids`, and the personal fields
+`status`, `my_rating`, `watched_at`, `note`. Personal fields stay empty unless you type them.
+Anime entries also have `format` (`series` or `movie`) and, for series, `seasons` (each with `mal` and `anilist`
+ids). Season `number` follows AniList order and may differ from the usual numbering.
+
+## Layout
+```
+tools/lookup.py              launcher
+tools/medialookup/
+  cli.py        arguments, one-shot mode
+  menus.py      interactive menus and provider management
+  resolve.py    candidates -> entry, anime seasons, enrichment pipeline
+  config.py     settings and key storage
+  model.py      entry shape
+  output.py     JSON rendering, clipboard, files, session autosave
+  ui.py         terminal prompts
+  net.py        HTTP (errors never include keys)
+  providers/    one module per provider (base, tmdb, anilist, tvdb, omdb)
+tools/tests/    python3 -m unittest discover -s tools/tests
+```
+A new provider is one file in `providers/` implementing `search`, `find_by_imdb`, `details` and/or `enrich`, plus a line in `providers/__init__.py`.

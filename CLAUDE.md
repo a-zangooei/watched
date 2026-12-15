@@ -52,27 +52,10 @@ README.md خودکار است؛ دستی ویرایش نکن.
 
 امتیاز، تاریخ تماشا و یادداشت فقط از گفته‌ی کاربر؛ حدس نزن.
 
-## اسکریپت `add.py` (برای Termux)
-شناسه‌ها و فیلدها را از TMDB، AniList و (اختیاری) TheTVDB می‌گیرد و در JSON می‌نویسد. بدون وابستگی.
-
-راه‌اندازی یک‌بار:
-```
-pkg install python git
-git clone https://github.com/a-zangooei/watched && cd watched
-mkdir -p ~/.config
-printf 'TMDB_KEY=...\nTVDB_KEY=...\n' > ~/.config/watched.env
-```
-`TMDB_KEY` از themoviedb.org (Settings ← API) و `TVDB_KEY` از thetvdb.com؛ دومی اختیاری است.
-
-استفاده:
-```
-python3 add.py "Interstellar" --rating 9
-python3 add.py "Death Note" --type anime --seasons main
-python3 add.py -f list.txt --yes --commit     # خط‌ها: عنوان | year=2014 | rating=9 | type=anime
-python3 add.py "..." --dry-run                # فقط نشان بده
-python3 -m unittest tests.test_add            # آزمون بدون شبکه
-```
-- نوع خودکار تشخیص داده می‌شود؛ انیمیشن ژاپنی/چینی به `anime.json` می‌رود. نوع اشتباه را با `--type` بده.
-- فصل‌های انیمه از روابط AniList ساخته می‌شود؛ `number` ترتیبی است و اگر با شماره‌گذاری رایج فرق دارد باید دستی اصلاح شود.
-- امتیاز، تاریخ و یادداشت فقط از گزینه‌های خط فرمان؛ اسکریپت حدس نمی‌زند.
-- اگر مورد از قبل باشد به‌روز می‌شود، نه تکراری.
+## ابزار `tools/medialookup`
+ابزار مستقل برای گرفتن شناسه‌ها و اطلاعات با نام یا شناسه‌ی IMDb؛ فقط JSON می‌دهد و به فهرست‌ها و `build.py` کاری ندارد (راهنما: `tools/README.md`).
+کاربر خروجی را می‌فرستد (متن یا فایل) و Claude آن را به فهرست اضافه می‌کند:
+1. JSON شکل `{"movies": [...], "series": [...], "anime": [...]}` دارد؛ هر مورد را به فایل هم‌نامش اضافه کن.
+2. همان داده را بدون جست‌وجوی دوباره بپذیر، فقط قالب و تکراری‌ها را بررسی کن (با `ids`). مورد تکراری را به‌روز کن.
+3. `python3 build.py`، کامیت و push؛ فیلدهای خالی و شناسه‌های ناقص را در گزارش بگو.
+4. فیلدهای شخصی (`my_rating` و …) را فقط اگر در JSON یا پیام کاربر هست نگه دار.
