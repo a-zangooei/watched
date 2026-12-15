@@ -458,15 +458,16 @@
   {
     "title_original": "Joker",
     "title_en": "Joker",
-    "title_fa": null,
+    "title_fa": "جوکر",
     "year": 2019,
     "country": [
+      "CA",
       "US"
     ],
     "genres": [
       "Crime",
-      "Drama",
-      "Thriller"
+      "Thriller",
+      "Drama"
     ],
     "status": "completed",
     "my_rating": null,
@@ -474,7 +475,8 @@
     "note": "",
     "ids": {
       "imdb": "tt7286456",
-      "tmdb": 475557
+      "tmdb": 475557,
+      "tvdb": 7644
     }
   },
   {
@@ -612,6 +614,619 @@
       "imdb": "tt7056732",
       "tvdb": 7557,
       "tmdb": 453127
+    }
+  },
+  {
+    "title_original": "12 Angry Men",
+    "title_en": "12 Angry Men",
+    "title_fa": "۱۲ مرد خشمگین",
+    "year": 1957,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Drama"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0050083",
+      "tmdb": 389,
+      "tvdb": 572
+    }
+  },
+  {
+    "title_original": "Coraline",
+    "title_en": "Coraline",
+    "title_fa": "کورالاین",
+    "year": 2009,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Animation",
+      "Family",
+      "Fantasy",
+      "Horror"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0327597",
+      "tmdb": 14836,
+      "tvdb": 1395
+    }
+  },
+  {
+    "title_original": "The Departed",
+    "title_en": "The Departed",
+    "title_fa": "جدامانده",
+    "year": 2006,
+    "country": [
+      "HK",
+      "US"
+    ],
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Crime"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0407887",
+      "tmdb": 1422,
+      "tvdb": 590
+    }
+  },
+  {
+    "title_original": "Elemental",
+    "title_en": "Elemental",
+    "title_fa": "المنتال",
+    "year": 2023,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Romance"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt15789038",
+      "tmdb": 976573,
+      "tvdb": 337156
+    }
+  },
+  {
+    "title_original": "악인전",
+    "title_en": "The Gangster, the Cop, the Devil",
+    "title_fa": null,
+    "year": 2019,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt10208198",
+      "tmdb": 581528,
+      "tvdb": 49280
+    }
+  },
+  {
+    "title_original": "Gladiator",
+    "title_en": "Gladiator",
+    "title_fa": "گلادیاتور",
+    "year": 2000,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Action",
+      "Drama",
+      "Adventure"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0172495",
+      "tmdb": 98,
+      "tvdb": 419
+    }
+  },
+  {
+    "title_original": "The Green Mile",
+    "title_en": "The Green Mile",
+    "title_fa": "مسیر سبز",
+    "year": 1999,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Fantasy",
+      "Drama",
+      "Crime"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0120689",
+      "tmdb": 497,
+      "tvdb": 308
+    }
+  },
+  {
+    "title_original": "Hacksaw Ridge",
+    "title_en": "Hacksaw Ridge",
+    "title_fa": "ستیغ اره ای",
+    "year": 2016,
+    "country": [
+      "AU",
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Drama",
+      "History",
+      "War"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt2119532",
+      "tmdb": 324786,
+      "tvdb": 480
+    }
+  },
+  {
+    "title_original": "Hot Fuzz",
+    "title_en": "Hot Fuzz",
+    "title_fa": null,
+    "year": 2007,
+    "country": [
+      "FR",
+      "GB"
+    ],
+    "genres": [
+      "Crime",
+      "Action",
+      "Comedy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0425112",
+      "tmdb": 4638,
+      "tvdb": 1279
+    }
+  },
+  {
+    "title_original": "The Imitation Game",
+    "title_en": "The Imitation Game",
+    "title_fa": "بازی تقلید",
+    "year": 2014,
+    "country": [
+      "US",
+      "GB"
+    ],
+    "genres": [
+      "History",
+      "Drama",
+      "Thriller",
+      "War"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt2084970",
+      "tmdb": 205596,
+      "tvdb": 335
+    }
+  },
+  {
+    "title_original": "Interstellar",
+    "title_en": "Interstellar",
+    "title_fa": "در میان ستاره ای",
+    "year": 2014,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Science Fiction"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0816692",
+      "tmdb": 157336,
+      "tvdb": 131079
+    }
+  },
+  {
+    "title_original": "Jackpot!",
+    "title_en": "Jackpot!",
+    "title_fa": null,
+    "year": 2024,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Comedy",
+      "Action"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt26940324",
+      "tmdb": 1094138,
+      "tvdb": 345212
+    }
+  },
+  {
+    "title_original": "Léon",
+    "title_en": "Léon: The Professional",
+    "title_fa": "لئون: حرفه ای",
+    "year": 1994,
+    "country": [
+      "FR"
+    ],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Action"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0110413",
+      "tmdb": 101,
+      "tvdb": 234
+    }
+  },
+  {
+    "title_original": "Mad Max: Fury Road",
+    "title_en": "Mad Max: Fury Road",
+    "title_fa": "مکس دیوانه: جاده خشم",
+    "year": 2015,
+    "country": [
+      "AU",
+      "US"
+    ],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt1392190",
+      "tmdb": 76341,
+      "tvdb": 383
+    }
+  },
+  {
+    "title_original": "The Prestige",
+    "title_en": "The Prestige",
+    "title_fa": "حیثیت",
+    "year": 2006,
+    "country": [
+      "GB",
+      "US"
+    ],
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Science Fiction"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0482571",
+      "tmdb": 1124,
+      "tvdb": 302
+    }
+  },
+  {
+    "title_original": "Saving Private Ryan",
+    "title_en": "Saving Private Ryan",
+    "title_fa": "نجات سرباز رایان",
+    "year": 1998,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "War",
+      "Drama",
+      "History"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0120815",
+      "tmdb": 857,
+      "tvdb": 569
+    }
+  },
+  {
+    "title_original": "Schindler's List",
+    "title_en": "Schindler's List",
+    "title_fa": "فهرست شیندلر",
+    "year": 1993,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Drama",
+      "History",
+      "War"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0108052",
+      "tmdb": 424,
+      "tvdb": 223
+    }
+  },
+  {
+    "title_original": "Se7en",
+    "title_en": "Se7en",
+    "title_fa": "هفت",
+    "year": 1995,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0114369",
+      "tmdb": 807,
+      "tvdb": 268
+    }
+  },
+  {
+    "title_original": "The Sheep Detectives",
+    "title_en": "The Sheep Detectives",
+    "title_fa": "کاراگاهان گوسفند",
+    "year": 2026,
+    "country": [
+      "US",
+      "GB"
+    ],
+    "genres": [
+      "Comedy",
+      "Mystery",
+      "Family"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt32565993",
+      "tmdb": 1301421,
+      "tvdb": 357360
+    }
+  },
+  {
+    "title_original": "Spider-Man: Brand New Day",
+    "title_en": "Spider-Man: Brand New Day",
+    "title_fa": "مرد عنکبوتی: روز کاملاً جدید",
+    "year": 2026,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt22084616",
+      "tmdb": 969681,
+      "tvdb": 135896
+    }
+  },
+  {
+    "title_original": "Treasure Planet",
+    "title_en": "Treasure Planet",
+    "title_fa": "سیاره گنج",
+    "year": 2002,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Animation",
+      "Family",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0133240",
+      "tmdb": 9016,
+      "tvdb": 655
+    }
+  },
+  {
+    "title_original": "The Truman Show",
+    "title_en": "The Truman Show",
+    "title_fa": "نمایش ترومن",
+    "year": 1998,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0120382",
+      "tmdb": 37165,
+      "tvdb": 1240
+    }
+  },
+  {
+    "title_original": "Warcraft",
+    "title_en": "Warcraft",
+    "title_fa": "وارکرفت",
+    "year": 2016,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0803096",
+      "tmdb": 68735,
+      "tvdb": 936
+    }
+  },
+  {
+    "title_original": "World War Z",
+    "title_en": "World War Z",
+    "title_fa": "جنگ جهانی زد",
+    "year": 2013,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Action",
+      "Horror",
+      "Science Fiction"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt0816711",
+      "tmdb": 72190,
+      "tvdb": 700
+    }
+  },
+  {
+    "title_original": "Zootopia 2",
+    "title_en": "Zootopia 2",
+    "title_fa": "زوتوپیا ۲",
+    "year": 2025,
+    "country": [
+      "US",
+      "CA"
+    ],
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Mystery",
+      "Family"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt26443597",
+      "tmdb": 1084242,
+      "tvdb": 344109
+    }
+  },
+  {
+    "title_original": "Zootopia",
+    "title_en": "Zootopia",
+    "title_fa": "زوتوپیا",
+    "year": 2016,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family",
+      "Comedy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt2948356",
+      "tmdb": 269149,
+      "tvdb": 77
     }
   }
 ]

@@ -2,18 +2,23 @@
 
 # فهرست دیده‌شده‌ها
 
-فیلم‌ها: 27 · سریال‌ها: 23 · انیمه و دانگوا: 19
+فیلم‌ها: 53 · سریال‌ها: 23 · انیمه و دانگوا: 19
 
 ## فیلم‌ها
 
 | عنوان | فارسی | سال | کشور | ژانر | امتیاز | وضعیت | پیوند | یادداشت |
 |---|---|---|---|---|---|---|---|---|
+| 12 Angry Men | ۱۲ مرد خشمگین | 1957 | US | Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0050083/) · [TVDB](https://thetvdb.com/dereferrer/movie/572) · [TMDB](https://www.themoviedb.org/movie/389) |  |
 | Batman Begins |  | 2005 | GB, US | Action, Crime, Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0372784/) · [TMDB](https://www.themoviedb.org/movie/272) |  |
 | Bullet Train |  | 2022 | US | Action, Comedy, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt12593682/) · [TMDB](https://www.themoviedb.org/movie/718930) |  |
 | Colony (군체) |  | 2026 | KR | Action, Horror, Sci-Fi, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt34385135/) · [TVDB](https://thetvdb.com/dereferrer/movie/374637) · [TMDB](https://www.themoviedb.org/movie/1375646) |  |
+| Coraline | کورالاین | 2009 | US | Animation, Family, Fantasy, Horror |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0327597/) · [TVDB](https://thetvdb.com/dereferrer/movie/1395) · [TMDB](https://www.themoviedb.org/movie/14836) |  |
+| Elemental | المنتال | 2023 | US | Animation, Comedy, Family, Romance |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt15789038/) · [TVDB](https://thetvdb.com/dereferrer/movie/337156) · [TMDB](https://www.themoviedb.org/movie/976573) |  |
 | Fantastic Beasts and Where to Find Them |  | 2016 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt3183660/) · [TMDB](https://www.themoviedb.org/movie/259316) |  |
 | Fantastic Beasts: The Crimes of Grindelwald |  | 2018 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt4123430/) · [TMDB](https://www.themoviedb.org/movie/338952) |  |
 | Fantastic Beasts: The Secrets of Dumbledore |  | 2022 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt4123432/) · [TMDB](https://www.themoviedb.org/movie/338953) |  |
+| Gladiator | گلادیاتور | 2000 | GB, US | Action, Drama, Adventure |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0172495/) · [TVDB](https://thetvdb.com/dereferrer/movie/419) · [TMDB](https://www.themoviedb.org/movie/98) |  |
+| Hacksaw Ridge | ستیغ اره ای | 2016 | AU, GB, US | Drama, History, War |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt2119532/) · [TVDB](https://thetvdb.com/dereferrer/movie/480) · [TMDB](https://www.themoviedb.org/movie/324786) |  |
 | Harry Potter and the Chamber of Secrets |  | 2002 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0295297/) · [TMDB](https://www.themoviedb.org/movie/672) |  |
 | Harry Potter and the Deathly Hallows: Part 1 |  | 2010 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0926084/) · [TMDB](https://www.themoviedb.org/movie/12444) |  |
 | Harry Potter and the Deathly Hallows: Part 2 |  | 2011 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt1201607/) · [TMDB](https://www.themoviedb.org/movie/12445) |  |
@@ -22,19 +27,40 @@
 | Harry Potter and the Order of the Phoenix |  | 2007 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0373889/) · [TMDB](https://www.themoviedb.org/movie/675) |  |
 | Harry Potter and the Prisoner of Azkaban |  | 2004 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0304141/) · [TMDB](https://www.themoviedb.org/movie/673) |  |
 | Harry Potter and the Sorcerer's Stone (Harry Potter and the Philosopher's Stone) |  | 2001 | GB, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0241527/) · [TMDB](https://www.themoviedb.org/movie/671) |  |
-| Joker |  | 2019 | US | Crime, Drama, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt7286456/) · [TMDB](https://www.themoviedb.org/movie/475557) |  |
+| Hot Fuzz |  | 2007 | FR, GB | Crime, Action, Comedy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0425112/) · [TVDB](https://thetvdb.com/dereferrer/movie/1279) · [TMDB](https://www.themoviedb.org/movie/4638) |  |
+| Interstellar | در میان ستاره ای | 2014 | GB, US | Adventure, Drama, Science Fiction |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0816692/) · [TVDB](https://thetvdb.com/dereferrer/movie/131079) · [TMDB](https://www.themoviedb.org/movie/157336) |  |
+| Jackpot! |  | 2024 | US | Comedy, Action |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt26940324/) · [TVDB](https://thetvdb.com/dereferrer/movie/345212) · [TMDB](https://www.themoviedb.org/movie/1094138) |  |
+| Joker | جوکر | 2019 | CA, US | Crime, Thriller, Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt7286456/) · [TVDB](https://thetvdb.com/dereferrer/movie/7644) · [TMDB](https://www.themoviedb.org/movie/475557) |  |
+| Léon: The Professional (Léon) | لئون: حرفه ای | 1994 | FR | Crime, Drama, Action |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0110413/) · [TVDB](https://thetvdb.com/dereferrer/movie/234) · [TMDB](https://www.themoviedb.org/movie/101) |  |
+| Mad Max: Fury Road | مکس دیوانه: جاده خشم | 2015 | AU, US | Action, Adventure, Science Fiction |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt1392190/) · [TVDB](https://thetvdb.com/dereferrer/movie/383) · [TMDB](https://www.themoviedb.org/movie/76341) |  |
 | Midnight Runners (청년경찰) | دوندگان نیمه‌شب | 2017 | KR | Action, Comedy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt7056732/) · [TVDB](https://thetvdb.com/dereferrer/movie/7557) · [TMDB](https://www.themoviedb.org/movie/453127) |  |
 | Parasite (기생충) |  | 2019 | KR | Comedy, Drama, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt6751668/) · [TMDB](https://www.themoviedb.org/movie/496243) |  |
+| Saving Private Ryan | نجات سرباز رایان | 1998 | US | War, Drama, History |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0120815/) · [TVDB](https://thetvdb.com/dereferrer/movie/569) · [TMDB](https://www.themoviedb.org/movie/857) |  |
+| Schindler's List | فهرست شیندلر | 1993 | US | Drama, History, War |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0108052/) · [TVDB](https://thetvdb.com/dereferrer/movie/223) · [TMDB](https://www.themoviedb.org/movie/424) |  |
+| Se7en | هفت | 1995 | US | Crime, Mystery, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0114369/) · [TVDB](https://thetvdb.com/dereferrer/movie/268) · [TMDB](https://www.themoviedb.org/movie/807) |  |
+| Spider-Man: Brand New Day | مرد عنکبوتی: روز کاملاً جدید | 2026 | US | Science Fiction, Action, Adventure |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt22084616/) · [TVDB](https://thetvdb.com/dereferrer/movie/135896) · [TMDB](https://www.themoviedb.org/movie/969681) |  |
 | The Dark Knight |  | 2008 | GB, US | Action, Crime, Drama, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0468569/) · [TMDB](https://www.themoviedb.org/movie/155) |  |
 | The Dark Knight Rises |  | 2012 | GB, US | Action, Crime, Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt1345836/) · [TMDB](https://www.themoviedb.org/movie/49026) |  |
+| The Departed | جدامانده | 2006 | HK, US | Drama, Thriller, Crime |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0407887/) · [TVDB](https://thetvdb.com/dereferrer/movie/590) · [TMDB](https://www.themoviedb.org/movie/1422) |  |
+| The Gangster, the Cop, the Devil (악인전) |  | 2019 | KR | Action, Crime, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt10208198/) · [TVDB](https://thetvdb.com/dereferrer/movie/49280) · [TMDB](https://www.themoviedb.org/movie/581528) |  |
+| The Green Mile | مسیر سبز | 1999 | US | Fantasy, Drama, Crime |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0120689/) · [TVDB](https://thetvdb.com/dereferrer/movie/308) · [TMDB](https://www.themoviedb.org/movie/497) |  |
 | The Hobbit: An Unexpected Journey |  | 2012 | NZ, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0903624/) · [TMDB](https://www.themoviedb.org/movie/49051) |  |
 | The Hobbit: The Battle of the Five Armies |  | 2014 | NZ, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt2310332/) · [TMDB](https://www.themoviedb.org/movie/122917) |  |
 | The Hobbit: The Desolation of Smaug |  | 2013 | NZ, US | Adventure, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt1170358/) · [TMDB](https://www.themoviedb.org/movie/57158) |  |
+| The Imitation Game | بازی تقلید | 2014 | US, GB | History, Drama, Thriller, War |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt2084970/) · [TVDB](https://thetvdb.com/dereferrer/movie/335) · [TMDB](https://www.themoviedb.org/movie/205596) |  |
 | The Lord of the Rings: The Fellowship of the Ring |  | 2001 | NZ, US | Adventure, Drama, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0120737/) · [TMDB](https://www.themoviedb.org/movie/120) |  |
 | The Lord of the Rings: The Return of the King |  | 2003 | NZ, US | Adventure, Drama, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0167260/) · [TMDB](https://www.themoviedb.org/movie/122) |  |
 | The Lord of the Rings: The Two Towers |  | 2002 | NZ, US | Adventure, Drama, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0167261/) · [TMDB](https://www.themoviedb.org/movie/121) |  |
+| The Prestige | حیثیت | 2006 | GB, US | Drama, Mystery, Science Fiction |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0482571/) · [TVDB](https://thetvdb.com/dereferrer/movie/302) · [TMDB](https://www.themoviedb.org/movie/1124) |  |
 | The Shawshank Redemption | رستگاری در شاوشنک | 1994 | US | Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0111161/) · [TMDB](https://www.themoviedb.org/movie/278) |  |
+| The Sheep Detectives | کاراگاهان گوسفند | 2026 | US, GB | Comedy, Mystery, Family |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt32565993/) · [TVDB](https://thetvdb.com/dereferrer/movie/357360) · [TMDB](https://www.themoviedb.org/movie/1301421) |  |
+| The Truman Show | نمایش ترومن | 1998 | US | Comedy, Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0120382/) · [TVDB](https://thetvdb.com/dereferrer/movie/1240) · [TMDB](https://www.themoviedb.org/movie/37165) |  |
 | Train to Busan (부산행) |  | 2016 | KR | Action, Horror, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt5700672/) · [TMDB](https://www.themoviedb.org/movie/396535) |  |
+| Treasure Planet | سیاره گنج | 2002 | US | Science Fiction, Adventure, Animation, Family, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0133240/) · [TVDB](https://thetvdb.com/dereferrer/movie/655) · [TMDB](https://www.themoviedb.org/movie/9016) |  |
+| Warcraft | وارکرفت | 2016 | US | Action, Adventure, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0803096/) · [TVDB](https://thetvdb.com/dereferrer/movie/936) · [TMDB](https://www.themoviedb.org/movie/68735) |  |
+| World War Z | جنگ جهانی زد | 2013 | US | Action, Horror, Science Fiction |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0816711/) · [TVDB](https://thetvdb.com/dereferrer/movie/700) · [TMDB](https://www.themoviedb.org/movie/72190) |  |
+| Zootopia | زوتوپیا | 2016 | US | Animation, Adventure, Family, Comedy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt2948356/) · [TVDB](https://thetvdb.com/dereferrer/movie/77) · [TMDB](https://www.themoviedb.org/movie/269149) |  |
+| Zootopia 2 | زوتوپیا ۲ | 2025 | US, CA | Adventure, Animation, Comedy, Mystery, Family |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt26443597/) · [TVDB](https://thetvdb.com/dereferrer/movie/344109) · [TMDB](https://www.themoviedb.org/movie/1084242) |  |
 
 ## سریال‌ها
 
