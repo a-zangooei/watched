@@ -4,9 +4,10 @@ import sys
 from . import __version__, output
 from . import providers as prov
 from .config import Config, ConfigError
-from .menus import lookup, main_menu, providers_menu
+from .menus import batch_lookup, lookup, main_menu, providers_menu
 from .resolve import Context
 from .ui import UI
+from .util import split_imdb_ids
 
 
 def build_parser():
@@ -14,7 +15,8 @@ def build_parser():
         prog="medialookup",
         description="Look up movie/series/anime IDs and metadata by title or IMDb ID. "
                     "Run without arguments for the interactive menu.")
-    ap.add_argument("query", nargs="?", help="title, IMDb ID (tt0816692) or IMDb URL")
+    ap.add_argument("query", nargs="?", help="title, IMDb ID (tt0816692), IMDb URL, or several IMDb IDs separated by commas")
+    ap.add_argument("--ids-file", metavar="FILE", help="batch: file with IMDb IDs (commas or one per line)")
     ap.add_argument("--type", choices=["auto", "movie", "series", "anime"], default="auto")
     ap.add_argument("--year", type=int, help="release year, helps to pick the right title")
     ap.add_argument("--pick", type=int, metavar="N", help="non-interactive: choose result number N")
@@ -35,7 +37,15 @@ def main(argv=None, ui=None):
         print(f"Error: {e}", file=sys.stderr)
         return 2
     reg = prov.build(cfg)
-    one_shot = bool(args.query)
+    batch_text = args.query or ""
+    if args.ids_file:
+        try:
+            batch_text += "\n" + open(args.ids_file, encoding="utf-8").read()
+        except OSError as e:
+            print(f"Error: cannot read {args.ids_file}: {e.strerror}", file=sys.stderr)
+            return 2
+    is_batch = len(split_imdb_ids(batch_text)) > 1 or bool(args.ids_file)
+    one_shot = bool(args.query) or is_batch
     ui = ui or UI(auto=one_shot and (args.pick is not None or not sys.stdin.isatty()), pick=args.pick)
 
     if args.providers:
@@ -46,14 +56,20 @@ def main(argv=None, ui=None):
         return 0
 
     ctx = Context(cfg, reg, ui, seasons=args.seasons)
-    found = lookup(ui, ctx, args.query, args.type, args.year)
-    if not found:
-        return 1
-    text = output.render([found], args.compact)
+    if is_batch:
+        results, failed = batch_lookup(ui, ctx, batch_text)
+        if not results:
+            return 1
+    else:
+        found = lookup(ui, ctx, args.query, args.type, args.year)
+        if not found:
+            return 1
+        results, failed = [found], []
+    text = output.render(results, args.compact)
     if args.copy:
         ui.say("Copied to clipboard." if output.copy(text) else "No clipboard tool found.")
     if args.out:
         ui.say(f"Saved: {output.save(text, args.out)}")
     if not (args.copy or args.out):
         ui.say(text)
-    return 0
+    return 3 if failed else 0

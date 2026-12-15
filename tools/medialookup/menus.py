@@ -3,7 +3,7 @@ from . import output
 from . import providers as prov
 from .config import ConfigError
 from .resolve import Context, gather_candidates, make_entry
-from .util import mask
+from .util import mask, split_imdb_ids
 
 PROVIDER_MENU = [
     ("1", "Set or replace an API key"),
@@ -95,8 +95,9 @@ def providers_menu(ui, cfg, reg):
 MAIN_MENU = [
     ("1", "Look up by title"),
     ("2", "Look up by IMDb ID (tt1234567 or an IMDb URL)"),
-    ("3", "Results (view, copy, save, remove)"),
-    ("4", "Providers and API keys"),
+    ("3", "Batch: many IMDb IDs separated by commas"),
+    ("4", "Results (view, copy, save, remove)"),
+    ("5", "Providers and API keys"),
     ("0", "Quit"),
 ]
 RESULTS_MENU = [
@@ -141,6 +142,32 @@ def lookup(ui, ctx, query, kind="auto", year=None, results=None):
     ui.say(f"\nFound: {entry['title_en']} ({entry['year']}) -> {kind}"
            + (f"   [missing ids: {', '.join(missing)}]" if missing else ""))
     return kind, entry
+
+
+def batch_lookup(ui, ctx, text):
+    """Look up many IMDb ids without questions (first match, main anime seasons).
+    Returns (results, failed_ids)."""
+    ids = split_imdb_ids(text)
+    results, failed = [], []
+    was_auto, was_seasons = ui.auto, ctx.seasons
+    ui.auto = True
+    ctx.seasons = ctx.seasons or "main"
+    try:
+        for n, imdb in enumerate(ids, 1):
+            ui.say(f"[{n}/{len(ids)}] {imdb}")
+            try:
+                found = lookup(ui, ctx, imdb)
+            except Exception as e:  # one bad id must not stop the batch
+                ui.warn(str(e))
+                found = None
+            if found:
+                results.append(found)
+            else:
+                failed.append(imdb)
+    finally:
+        ui.auto, ctx.seasons = was_auto, was_seasons
+    ui.say(f"\nBatch done: {len(results)} found, {len(failed)} failed" + (f" ({', '.join(failed)})" if failed else ""))
+    return results, failed
 
 
 def show_results(ui, results):
@@ -213,6 +240,14 @@ def main_menu(ui, cfg, reg):
                 output.autosave(results)
                 ui.say(f"Added. {len(results)} result(s) in this session.")
         elif choice == "3":
-            results_menu(ui, results)
+            text = ui.ask("IMDb IDs (comma-separated)", "")
+            if split_imdb_ids(text):
+                added, _ = batch_lookup(ui, ctx, text)
+                results.extend(added)
+                output.autosave(results)
+            elif text:
+                ui.warn("No IMDb IDs found in that text.")
         elif choice == "4":
+            results_menu(ui, results)
+        elif choice == "5":
             providers_menu(ui, cfg, reg)

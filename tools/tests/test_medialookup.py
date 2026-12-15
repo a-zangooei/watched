@@ -161,6 +161,14 @@ class LookupTests(Base):
         cands = gather_candidates(ctx, "tt0816692")
         self.assertEqual([(c.provider, c.id, c.kind) for c in cands], [("tmdb", "157336", "movie")])
 
+    def test_batch_by_imdb_ids(self):
+        from medialookup.menus import batch_lookup
+        ctx = Context(self.cfg, self.reg, self.ui())
+        results, failed = batch_lookup(ctx.ui, ctx, "tt0816692, tt0816692\ntt9999999")
+        self.assertEqual(len(results) + len(failed), 2)  # duplicate id collapsed
+        self.assertEqual(results[0][1]["ids"]["tmdb"], 157336)
+        self.assertFalse(ctx.ui.auto)  # restored
+
     def test_disabled_provider_is_not_called(self):
         self.cfg.set_enabled("tmdb", False)
         ctx = Context(self.cfg, self.reg, self.ui(auto=True))

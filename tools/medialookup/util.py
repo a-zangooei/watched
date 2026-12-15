@@ -36,6 +36,16 @@ def mask(secret):
     return f"{secret[:2]}{'*' * 6}{secret[-2:]}"
 
 
+def split_imdb_ids(text):
+    """All IMDb ids in text (commas, spaces, newlines or URLs), in order, without duplicates."""
+    seen, out = set(), []
+    for m in IMDB_RE.finditer(text or ""):
+        if m.group(0) not in seen:
+            seen.add(m.group(0))
+            out.append(m.group(0))
+    return out
+
+
 def extract_imdb_id(text):
     m = IMDB_RE.search(text or "")
     return m.group(0) if m else None

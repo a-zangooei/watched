@@ -8,9 +8,12 @@ Standard library only (no `pip install`), works in Termux.
 python3 tools/lookup.py                      # interactive menu
 python3 tools/lookup.py "Death Note"         # one-shot, prints JSON
 python3 tools/lookup.py tt0816692 --copy     # IMDb ID (or URL), copy JSON to clipboard
+python3 tools/lookup.py tt0816692,tt0111161,tt0944947 --out batch.json   # batch: several IMDb IDs
+python3 tools/lookup.py --ids-file ids.txt --copy                       # batch from a file
 python3 tools/lookup.py "Frieren" --type anime --seasons all --out frieren.json
 python3 tools/lookup.py --providers          # manage providers and API keys
 ```
+Batch mode asks no questions: it takes the first match for each ID and, for anime, the main seasons (override with `--seasons`). Failed IDs are listed at the end and the exit code is 3. In the menu use *Batch*.
 Non-interactive flags: `--pick N` (choose result N), `--seasons main|all|1,2,4`, `--compact`.
 Clipboard needs `termux-api` in Termux (`pkg install termux-api`), or `wl-copy`/`xclip`/`pbcopy` elsewhere.
 
