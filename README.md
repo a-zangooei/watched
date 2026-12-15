@@ -2,7 +2,7 @@
 
 # فهرست دیده‌شده‌ها
 
-فیلم‌ها: 53 · سریال‌ها: 23 · انیمه و دانگوا: 19
+فیلم‌ها: 53 · سریال‌ها: 23 · انیمه و دانگوا: 22
 
 ## فیلم‌ها
 
@@ -107,15 +107,22 @@
 | ↳ فصل 4: Attack on Titan: The Final Season Part 2 |  | 2022 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/48583) · [AniList](https://anilist.co/anime/131681) |  |
 | ↳ فصل 4: Attack on Titan: The Final Season - The Final Chapters |  | 2023 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/51535) · [AniList](https://anilist.co/anime/146984) |  |
 | Castle in the Sky (天空の城ラピュタ) | لاپوتا، قلعه‌ای در آسمان | 1986 | JP | Action, Adventure, Comedy, Drama, Fantasy, Romance, Sci-Fi |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0092067/) · [TMDB](https://www.themoviedb.org/movie/10515) · [MAL](https://myanimelist.net/anime/513) · [AniList](https://anilist.co/anime/513) |  |
+| Chainsaw Man (チェンソーマン) | مرد اره‌ای | 2022 | JP | Action, Drama, Horror, Supernatural |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt13616990/) · [TVDB](https://thetvdb.com/dereferrer/series/397934) · [TMDB](https://www.themoviedb.org/tv/114410) |  |
+| ↳ فصل 1: Chainsaw Man |  | 2022 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/44511) · [AniList](https://anilist.co/anime/127230) |  |
+| Cyberpunk: Edgerunners (サイバーパンク エッジランナーズ) | سایبرپانک: اج رانرز | 2022 | JP | Action, Drama, Psychological, Sci-Fi |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt12590266/) · [TVDB](https://thetvdb.com/dereferrer/series/384541) · [TMDB](https://www.themoviedb.org/tv/105248) |  |
+| ↳ فصل 1: Cyberpunk: Edgerunners |  | 2022 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/42310) · [AniList](https://anilist.co/anime/120377) |  |
 | Death Note (DEATH NOTE) |  | 2006 | JP | Drama, Fantasy, Horror, Mystery, Psychological, Supernatural, Suspense, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0877057/) · [TVDB](https://thetvdb.com/dereferrer/series/79481) · [TMDB](https://www.themoviedb.org/tv/13916) |  |
 | ↳ فصل 1: Death Note |  | 2006 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/1535) · [AniList](https://anilist.co/anime/1535) |  |
 | Demon Slayer: Kimetsu no Yaiba (鬼滅の刃) | شیطان‌کش | 2019 | JP | Action, Adventure, Comedy, Drama, Fantasy, Horror, Supernatural, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt9335498/) · [TVDB](https://thetvdb.com/dereferrer/series/348545) · [TMDB](https://www.themoviedb.org/tv/85937) |  |
 | ↳ فصل 1: Demon Slayer: Kimetsu no Yaiba |  | 2019 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/38000) · [AniList](https://anilist.co/anime/101922) |  |
 | ↳ MOVIE: Demon Slayer: Mugen Train |  | 2020 |  |  |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt11032374/) · [TMDB](https://www.themoviedb.org/movie/635302) · [MAL](https://myanimelist.net/anime/40456) · [AniList](https://anilist.co/anime/112151) |  |
+| ↳ فصل 2: Demon Slayer: Kimetsu no Yaiba Mugen Train Arc |  | 2021 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/49926) · [AniList](https://anilist.co/anime/129874) |  |
 | ↳ فصل 3: Demon Slayer: Entertainment District Arc |  | 2022 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/47778) · [AniList](https://anilist.co/anime/142329) |  |
 | ↳ فصل 4: Demon Slayer: Swordsmith Village Arc |  | 2023 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/51019) · [AniList](https://anilist.co/anime/145139) |  |
 | ↳ فصل 5: Demon Slayer: Hashira Training Arc |  | 2024 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/55701) · [AniList](https://anilist.co/anime/166240) |  |
 | ↳ MOVIE: Demon Slayer: Infinity Castle |  | 2025 |  |  |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt32820897/) · [TMDB](https://www.themoviedb.org/movie/1311031) · [MAL](https://myanimelist.net/anime/59192) · [AniList](https://anilist.co/anime/178788) |  |
+| ERASED (僕だけがいない街) |  | 2016 | JP | Drama, Mystery, Psychological, Supernatural, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt5249462/) · [TVDB](https://thetvdb.com/dereferrer/series/303071) · [TMDB](https://www.themoviedb.org/tv/65249) |  |
+| ↳ فصل 1: ERASED |  | 2016 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/31043) · [AniList](https://anilist.co/anime/21234) |  |
 | Frieren: Beyond Journey's End (葬送のフリーレン) |  | 2023 | JP | Adventure, Comedy, Drama, Fantasy, Psychological, Slice of Life |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt22248376/) · [TVDB](https://thetvdb.com/dereferrer/series/424536) · [TMDB](https://www.themoviedb.org/tv/209867) |  |
 | ↳ فصل 1: Frieren: Beyond Journey's End |  | 2023 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/52991) · [AniList](https://anilist.co/anime/154587) |  |
 | ↳ فصل 2: Frieren: Beyond Journey's End Season 2 |  | 2026 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/59978) · [AniList](https://anilist.co/anime/182255) |  |

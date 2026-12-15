@@ -772,6 +772,20 @@
         }
       },
       {
+        "number": 2,
+        "format": "tv",
+        "title_en": "Demon Slayer: Kimetsu no Yaiba Mugen Train Arc",
+        "year": 2021,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "anilist": 129874,
+          "mal": 49926
+        }
+      },
+      {
         "number": 3,
         "format": "tv",
         "title_en": "Demon Slayer: Entertainment District Arc",
@@ -1039,5 +1053,129 @@
       "anilist": 199
     },
     "format": "movie"
+  },
+  {
+    "title_original": "チェンソーマン",
+    "title_en": "Chainsaw Man",
+    "title_fa": "مرد اره‌ای",
+    "year": 2022,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Action",
+      "Drama",
+      "Horror",
+      "Supernatural"
+    ],
+    "format": "series",
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt13616990",
+      "tvdb": 397934,
+      "tmdb": 114410
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "format": "tv",
+        "title_en": "Chainsaw Man",
+        "year": 2022,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "anilist": 127230,
+          "mal": 44511
+        }
+      }
+    ]
+  },
+  {
+    "title_original": "サイバーパンク エッジランナーズ",
+    "title_en": "Cyberpunk: Edgerunners",
+    "title_fa": "سایبرپانک: اج رانرز",
+    "year": 2022,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Action",
+      "Drama",
+      "Psychological",
+      "Sci-Fi"
+    ],
+    "format": "series",
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt12590266",
+      "tvdb": 384541,
+      "tmdb": 105248
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "format": "ona",
+        "title_en": "Cyberpunk: Edgerunners",
+        "year": 2022,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "anilist": 120377,
+          "mal": 42310
+        }
+      }
+    ]
+  },
+  {
+    "title_original": "僕だけがいない街",
+    "title_en": "ERASED",
+    "title_fa": null,
+    "year": 2016,
+    "country": [
+      "JP"
+    ],
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Psychological",
+      "Supernatural",
+      "Thriller"
+    ],
+    "format": "series",
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt5249462",
+      "tvdb": 303071,
+      "tmdb": 65249
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "format": "tv",
+        "title_en": "ERASED",
+        "year": 2016,
+        "status": "completed",
+        "my_rating": null,
+        "watched_at": null,
+        "note": "",
+        "ids": {
+          "anilist": 21234,
+          "mal": 31043
+        }
+      }
+    ]
   }
 ]
