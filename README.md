@@ -2,7 +2,7 @@
 
 # فهرست دیده‌شده‌ها
 
-فیلم‌ها: 27 · سریال‌ها: 16 · انیمه و دانگوا: 19
+فیلم‌ها: 27 · سریال‌ها: 23 · انیمه و دانگوا: 19
 
 ## فیلم‌ها
 
@@ -41,21 +41,28 @@
 | عنوان | فارسی | سال | کشور | ژانر | امتیاز | وضعیت | پیوند | یادداشت |
 |---|---|---|---|---|---|---|---|---|
 | Agent Kim Reactivated (김부장) |  | 2026 | KR | Action, Crime, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt42127457/) · [TMDB](https://www.themoviedb.org/tv/296206) |  |
-| Alice in Borderland (今際の国のアリス) |  | 2020 | JP | Action, Drama, Mystery, Sci-Fi |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt10795658/) · [TMDB](https://www.themoviedb.org/tv/110316) |  |
+| Alice in Borderland (今際の国のアリス) | آلیس در سرزمین مرزی | 2020 | JP | Mystery, Drama, Action & Adventure |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt10795658/) · [TVDB](https://thetvdb.com/dereferrer/series/376472) · [TMDB](https://www.themoviedb.org/tv/110316) |  |
 | All of Us Are Dead (지금 우리 학교는) |  | 2022 | KR | Action, Horror, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt14169960/) · [TMDB](https://www.themoviedb.org/tv/99966) |  |
+| Arcane | آرکین:  لیگ افسانه ها | 2021 | US | Animation, Action & Adventure, Sci-Fi & Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt11126994/) · [TVDB](https://thetvdb.com/dereferrer/series/371028) · [TMDB](https://www.themoviedb.org/tv/94605) |  |
 | Bad and Crazy (배드 앤 크레이지) |  | 2021 | KR | Action, Comedy, Crime, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt15146202/) · [TMDB](https://www.themoviedb.org/tv/132979) |  |
 | Café Minamdang (미남당 사건수첩) |  | 2022 | KR | Comedy, Crime, Mystery |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt21049186/) · [TMDB](https://www.themoviedb.org/tv/138663) |  |
 | Jumong (주몽) | جومونگ | 2006 | KR | Action, Drama, History |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0978061/) · [TMDB](https://www.themoviedb.org/tv/4734) |  |
-| Lost in Space |  | 2018 | US | Adventure, Drama, Sci-Fi |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt5232792/) · [TMDB](https://www.themoviedb.org/tv/75758) |  |
+| Lost in Space | گمشده در فضا | 2018 | US | Sci-Fi & Fantasy, Action & Adventure, Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt5232792/) · [TVDB](https://thetvdb.com/dereferrer/series/343253) · [TMDB](https://www.themoviedb.org/tv/75758) |  |
 | Pantheon |  | 2022 | US | Animation, Drama, Sci-Fi |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt11680642/) · [TMDB](https://www.themoviedb.org/tv/195339) |  |
 | Queen of Tears (눈물의 여왕) |  | 2024 | KR | Comedy, Drama, Romance |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt27668559/) · [TMDB](https://www.themoviedb.org/tv/215720) |  |
+| Sherlock | شرلوک | 2010 | GB | Crime, Drama, Mystery |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt1475582/) · [TVDB](https://thetvdb.com/dereferrer/series/176941) · [TMDB](https://www.themoviedb.org/tv/19885) |  |
 | Stranger Things |  | 2016 | US | Drama, Fantasy, Horror |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt4574334/) · [TMDB](https://www.themoviedb.org/tv/66732) |  |
+| Stranger Things: Tales from '85 | اتفاقات عجیب: داستان‌هایی از سال ۱۹۸۵ | 2026 | US | Animation, Sci-Fi & Fantasy, Mystery, Action & Adventure |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt27486290/) · [TVDB](https://thetvdb.com/dereferrer/series/462906) · [TMDB](https://www.themoviedb.org/tv/224263) |  |
 | Tale of the Nine Tailed 1938 (구미호뎐 1938) | افسانه نه‌دم ۲ ۱۹۳۸ | 2023 | KR | Fantasy, History, Horror, Romance |  | دیده‌شده | [TMDB](https://www.themoviedb.org/tv/201019) |  |
 | Teach You a Lesson (참교육) |  | 2026 | KR | Action, Adventure, Comedy, Crime, Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt34809853/) · [TMDB](https://www.themoviedb.org/tv/276161) |  |
 | The East Palace (동궁) |  | 2026 | KR | Action, Fantasy, Horror, Mystery |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt35051401/) · [TVDB](https://thetvdb.com/dereferrer/series/453962) · [TMDB](https://www.themoviedb.org/tv/279323) |  |
+| The Legend of Vox Machina | افسانه‌ی وکس ماکینا | 2022 | US | Animation, Sci-Fi & Fantasy, Action & Adventure |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt11247158/) · [TVDB](https://thetvdb.com/dereferrer/series/368316) · [TMDB](https://www.themoviedb.org/tv/135934) |  |
+| The Lord of the Rings: The Rings of Power | ارباب حلقه‌ها: حلقه‌های قدرت | 2022 | US | Action & Adventure, Sci-Fi & Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt7631058/) · [TVDB](https://thetvdb.com/dereferrer/series/367506) · [TMDB](https://www.themoviedb.org/tv/84773) |  |
+| The Trauma Code: Heroes on Call (중증외상센터) | کد تروما: قهرمانان در آماده‌باش | 2025 | KR | Drama, Comedy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt28106730/) · [TVDB](https://thetvdb.com/dereferrer/series/424828) · [TMDB](https://www.themoviedb.org/tv/217553) |  |
 | Twinkling Watermelon (반짝이는 워터멜론) |  | 2023 | KR | Comedy, Drama, Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt27446493/) · [TMDB](https://www.themoviedb.org/tv/212204) |  |
 | Vincenzo (빈센조) | وینچنزو | 2021 | KR | Action, Comedy, Crime, Drama, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt13433812/) · [TMDB](https://www.themoviedb.org/tv/117376) |  |
 | Weak Hero (약한영웅) |  | 2022 | KR | Action, Crime, Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt20234568/) · [TMDB](https://www.themoviedb.org/tv/200709) | Class 1 و Class 2 |
+| Wednesday | ونزدی | 2022 | US | Sci-Fi & Fantasy, Mystery, Comedy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt13443470/) · [TVDB](https://thetvdb.com/dereferrer/series/397060) · [TMDB](https://www.themoviedb.org/tv/119051) |  |
 
 ## انیمه و دانگوا
 

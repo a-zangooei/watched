@@ -46,16 +46,15 @@
   {
     "title_original": "今際の国のアリス",
     "title_en": "Alice in Borderland",
-    "title_fa": null,
+    "title_fa": "آلیس در سرزمین مرزی",
     "year": 2020,
     "country": [
       "JP"
     ],
     "genres": [
-      "Action",
-      "Drama",
       "Mystery",
-      "Sci-Fi"
+      "Drama",
+      "Action & Adventure"
     ],
     "status": "completed",
     "my_rating": null,
@@ -63,21 +62,22 @@
     "note": "",
     "ids": {
       "imdb": "tt10795658",
+      "tvdb": 376472,
       "tmdb": 110316
     }
   },
   {
     "title_original": "Lost in Space",
     "title_en": "Lost in Space",
-    "title_fa": null,
+    "title_fa": "گمشده در فضا",
     "year": 2018,
     "country": [
       "US"
     ],
     "genres": [
-      "Adventure",
-      "Drama",
-      "Sci-Fi"
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Drama"
     ],
     "status": "completed",
     "my_rating": null,
@@ -85,6 +85,7 @@
     "note": "",
     "ids": {
       "imdb": "tt5232792",
+      "tvdb": 343253,
       "tmdb": 75758
     }
   },
@@ -357,6 +358,166 @@
     "note": "",
     "ids": {
       "tmdb": 201019
+    }
+  },
+  {
+    "title_original": "Arcane",
+    "title_en": "Arcane",
+    "title_fa": "آرکین:  لیگ افسانه ها",
+    "year": 2021,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt11126994",
+      "tvdb": 371028,
+      "tmdb": 94605
+    }
+  },
+  {
+    "title_original": "The Legend of Vox Machina",
+    "title_en": "The Legend of Vox Machina",
+    "title_fa": "افسانه‌ی وکس ماکینا",
+    "year": 2022,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Animation",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt11247158",
+      "tvdb": 368316,
+      "tmdb": 135934
+    }
+  },
+  {
+    "title_original": "The Lord of the Rings: The Rings of Power",
+    "title_en": "The Lord of the Rings: The Rings of Power",
+    "title_fa": "ارباب حلقه‌ها: حلقه‌های قدرت",
+    "year": 2022,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt7631058",
+      "tvdb": 367506,
+      "tmdb": 84773
+    }
+  },
+  {
+    "title_original": "Sherlock",
+    "title_en": "Sherlock",
+    "title_fa": "شرلوک",
+    "year": 2010,
+    "country": [
+      "GB"
+    ],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt1475582",
+      "tvdb": 176941,
+      "tmdb": 19885
+    }
+  },
+  {
+    "title_original": "Stranger Things: Tales from '85",
+    "title_en": "Stranger Things: Tales from '85",
+    "title_fa": "اتفاقات عجیب: داستان‌هایی از سال ۱۹۸۵",
+    "year": 2026,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Animation",
+      "Sci-Fi & Fantasy",
+      "Mystery",
+      "Action & Adventure"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt27486290",
+      "tvdb": 462906,
+      "tmdb": 224263
+    }
+  },
+  {
+    "title_original": "중증외상센터",
+    "title_en": "The Trauma Code: Heroes on Call",
+    "title_fa": "کد تروما: قهرمانان در آماده‌باش",
+    "year": 2025,
+    "country": [
+      "KR"
+    ],
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt28106730",
+      "tvdb": 424828,
+      "tmdb": 217553
+    }
+  },
+  {
+    "title_original": "Wednesday",
+    "title_en": "Wednesday",
+    "title_fa": "ونزدی",
+    "year": 2022,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Mystery",
+      "Comedy"
+    ],
+    "status": "completed",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "ids": {
+      "imdb": "tt13443470",
+      "tvdb": 397060,
+      "tmdb": 119051
     }
   }
 ]
