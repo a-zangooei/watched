@@ -140,7 +140,10 @@ def upgrade_to_anime(ctx, info):
 
 def build_info(ctx, cand):
     provider = ctx.reg[cand.provider]
-    info = provider.details(cand)
+    info = _safely(ctx, provider, lambda: provider.details(cand))
+    if not info:
+        ctx.ui.warn(f"Could not get details from {cand.provider} for '{cand.title}'.")
+        return None
     if cand.provider == "anilist":
         info = finish_anime(ctx, info, None)
     elif looks_like_anime(info):

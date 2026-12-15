@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """اعتبارسنجی فایل‌های JSON و ساخت README.md. بدون وابستگی."""
+import datetime
 import json
 import re
 import sys
@@ -12,6 +13,18 @@ STATUS = {"completed": "دیده‌شده", "watching": "در حال تماشا"
 SEASON_FORMATS = {"tv", "ova", "ona", "special", "movie"}
 MAIN_IDS = ["imdb", "tvdb", "tmdb"]
 ANIME_IDS = ["mal", "anilist"]
+KNOWN_IDS = set(MAIN_IDS + ANIME_IDS)
+
+
+def valid_date(text):
+    if not isinstance(text, str) or not re.fullmatch(r"\d{4}(-\d\d){0,2}", text):
+        return False
+    parts = [int(v) for v in text.split("-")]
+    try:
+        datetime.date(parts[0], parts[1] if len(parts) > 1 else 1, parts[2] if len(parts) > 2 else 1)
+    except ValueError:
+        return False
+    return True
 
 
 def check_watch(x, where, errors):
@@ -26,8 +39,14 @@ def check_watch(x, where, errors):
     if r is not None and not (isinstance(r, (int, float)) and 1 <= r <= 10):
         errors.append(f"{where}: my_rating باید ۱ تا ۱۰ باشد")
     d = x.get("watched_at")
-    if d is not None and not re.fullmatch(r"\d{4}(-\d\d){0,2}", d):
-        errors.append(f"{where}: قالب watched_at نادرست است")
+    if d is not None and not valid_date(d):
+        errors.append(f"{where}: watched_at باید YYYY یا YYYY-MM یا YYYY-MM-DD و معتبر باشد")
+    p = x.get("progress")
+    if p is not None:
+        allowed = {"season", "episode"}
+        if not (isinstance(p, dict) and p and set(p) <= allowed
+                and all(isinstance(v, int) and not isinstance(v, bool) and v >= 1 for v in p.values())):
+            errors.append(f"{where}: progress باید شامل season و/یا episode (عدد صحیح ≥۱) باشد")
     imdb = (x.get("ids") or {}).get("imdb")
     if imdb is not None and not re.fullmatch(r"tt\d{7,}", imdb):
         errors.append(f"{where}: شناسه‌ی imdb نادرست است")
@@ -39,6 +58,11 @@ def check_ids(ids, required, where, seen, scope, errors):
     if missing:
         print(f"هشدار: {where}: بدون {', '.join(missing)}", file=sys.stderr)
     for source, value in ids.items():
+        if source not in KNOWN_IDS:
+            errors.append(f"{where}: کلید ناشناخته در ids ({source})")
+            continue
+        if source != "imdb" and not (isinstance(value, int) and not isinstance(value, bool) and value > 0):
+            errors.append(f"{where}: شناسه‌ی {source} باید عدد صحیح مثبت باشد")
         # tvdb/tmdb number movies and series separately, hence the scope
         key = (None if source in ANIME_IDS + ["imdb"] else scope, source, value)
         if key in seen:
@@ -71,6 +95,9 @@ def check(kind, items):
                 errors.append(f"{where}: seasons خالی است")
         check_ids(x.get("ids") or {}, required, where, seen, scope, errors)
 
+        if x.get("status") == "completed" and any(
+                s.get("status") in ("watching", "on_hold") for s in seasons or []):
+            errors.append(f"{where}: وضعیت کل completed است ولی فصلی در حال تماشا/متوقف است")
         for j, s in enumerate(seasons or []):
             w = f"{where} فصل {j + 1}"
             check_watch(s, w, errors)
@@ -131,9 +158,26 @@ def main():
     for kind in SECTIONS:
         data[kind] = json.loads((ROOT / f"{kind}.json").read_text(encoding="utf-8"))
         errors += check(kind, data[kind])
+    imdb_seen = {}
+    for kind in SECTIONS:
+        for x in data[kind]:
+            imdb = (x.get("ids") or {}).get("imdb")
+            if imdb and imdb_seen.setdefault(imdb, kind) != kind:
+                errors.append(f"{kind}.json ({x.get('title_en')}): شناسه‌ی imdb {imdb} در {imdb_seen[imdb]}.json هم هست")
     if errors:
         sys.exit("\n".join(errors))
+    if "--check" in sys.argv:
+        expected = render(data)
+        current = (ROOT / "README.md").read_text(encoding="utf-8") if (ROOT / "README.md").exists() else ""
+        if current != expected:
+            sys.exit("README.md با داده‌ها هماهنگ نیست؛ python3 build.py را اجرا کن.")
+        print("OK")
+        return
 
+    (ROOT / "README.md").write_text(render(data), encoding="utf-8")
+
+
+def render(data):
     out = ['<div dir="rtl">', "", "# فهرست دیده‌شده‌ها", "",
            " · ".join(f"{name}: {len(data[k])}" for k, name in SECTIONS.items())]
     for kind, name in SECTIONS.items():
@@ -145,8 +189,8 @@ def main():
                 "|---|---|---|---|---|---|---|---|---|"]
         for x in sorted(data[kind], key=lambda x: x["title_en"].casefold()):
             out += rows(kind, x)
-    out += ["", "</div>", ""]
-    (ROOT / "README.md").write_text("\n".join(out), encoding="utf-8")
+    out += ["", "منابع داده و محدودیت‌ها: [ATTRIBUTION.md](ATTRIBUTION.md)", "", "</div>", ""]
+    return "\n".join(out)
 
 
 if __name__ == "__main__":

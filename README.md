@@ -149,7 +149,7 @@
 | ↳ فصل 2: Re:ZERO Season 2 |  | 2020 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/39587) · [AniList](https://anilist.co/anime/108632) |  |
 | ↳ فصل 2: Re:ZERO Season 2 Part 2 |  | 2021 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/42203) · [AniList](https://anilist.co/anime/119661) |  |
 | ↳ فصل 3: Re:ZERO Season 3 |  | 2024 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/54857) · [AniList](https://anilist.co/anime/163134) |  |
-| ↳ فصل 4: Re:ZERO Season 4 |  | 2026 |  |  |  | در حال تماشا | [MAL](https://myanimelist.net/anime/61316) · [AniList](https://anilist.co/anime/189046) |  |
+| ↳ فصل 4: Re:ZERO Season 4 |  | 2026 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/61316) · [AniList](https://anilist.co/anime/189046) |  |
 | Slay the Gods (斩神之凡尘神域) |  | 2024 | CN | Action, Drama, Fantasy, Psychological, Suspense |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt32792277/) · [TVDB](https://thetvdb.com/dereferrer/series/451380) · [TMDB](https://www.themoviedb.org/tv/259231) |  |
 | ↳ فصل 1: Slay the Gods |  | 2024 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/59306) · [AniList](https://anilist.co/anime/168105) |  |
 | Solo Leveling (俺だけレベルアップな件) |  | 2024 | JP | Action, Adventure, Drama, Fantasy, Psychological |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt21209876/) · [TVDB](https://thetvdb.com/dereferrer/series/389597) · [TMDB](https://www.themoviedb.org/tv/127532) |  |
@@ -162,5 +162,7 @@
 | Vinland Saga (ヴィンランド・サガ) |  | 2019 | JP | Action, Adventure, Drama |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt10233448/) · [TVDB](https://thetvdb.com/dereferrer/series/359274) · [TMDB](https://www.themoviedb.org/tv/88803) |  |
 | ↳ فصل 1: Vinland Saga |  | 2019 |  |  |  | دیده‌شده | [MAL](https://myanimelist.net/anime/37521) · [AniList](https://anilist.co/anime/101348) |  |
 | Your Name. (君の名は。) |  | 2016 | JP | Comedy, Drama, Romance, Slice of Life, Supernatural |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt5311514/) · [TMDB](https://www.themoviedb.org/movie/372058) · [MAL](https://myanimelist.net/anime/32281) · [AniList](https://anilist.co/anime/21519) |  |
+
+منابع داده و محدودیت‌ها: [ATTRIBUTION.md](ATTRIBUTION.md)
 
 </div>
