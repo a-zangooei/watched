@@ -1,5 +1,6 @@
 [
   {
+    "id": "a0001",
     "title_original": "進撃の巨人",
     "title_en": "Attack on Titan",
     "title_fa": null,
@@ -183,6 +184,7 @@
     ]
   },
   {
+    "id": "a0002",
     "title_original": "DEATH NOTE",
     "title_en": "Death Note",
     "title_fa": null,
@@ -230,6 +232,7 @@
     ]
   },
   {
+    "id": "a0003",
     "title_original": "俺だけレベルアップな件",
     "title_en": "Solo Leveling",
     "title_fa": null,
@@ -289,6 +292,7 @@
     ]
   },
   {
+    "id": "a0004",
     "title_original": "Re:ゼロから始める異世界生活",
     "title_en": "Re:ZERO -Starting Life in Another World-",
     "title_fa": null,
@@ -398,6 +402,7 @@
     ]
   },
   {
+    "id": "a0005",
     "title_original": "葬送のフリーレン",
     "title_en": "Frieren: Beyond Journey's End",
     "title_fa": null,
@@ -458,6 +463,7 @@
     ]
   },
   {
+    "id": "a0006",
     "title_original": "MONSTER",
     "title_en": "Monster",
     "title_fa": null,
@@ -503,6 +509,7 @@
     ]
   },
   {
+    "id": "a0007",
     "title_original": "ヴィンランド・サガ",
     "title_en": "Vinland Saga",
     "title_fa": null,
@@ -545,6 +552,7 @@
     ]
   },
   {
+    "id": "a0008",
     "title_original": "诡秘之主",
     "title_en": "Lord of Mysteries",
     "title_fa": null,
@@ -593,6 +601,7 @@
     ]
   },
   {
+    "id": "a0009",
     "title_original": "鋼の錬金術師 FULLMETAL ALCHEMIST",
     "title_en": "Fullmetal Alchemist: Brotherhood",
     "title_fa": "کیمیاگر تمام‌فلزی: برادری",
@@ -641,6 +650,7 @@
     ]
   },
   {
+    "id": "a0010",
     "title_original": "約束のネバーランド",
     "title_en": "The Promised Neverland",
     "title_fa": "ناکجاآباد موعود",
@@ -707,6 +717,7 @@
     ]
   },
   {
+    "id": "a0011",
     "title_original": "斩神之凡尘神域",
     "title_en": "Slay the Gods",
     "title_fa": null,
@@ -751,6 +762,7 @@
     ]
   },
   {
+    "id": "a0012",
     "title_original": "鬼滅の刃",
     "title_en": "Demon Slayer: Kimetsu no Yaiba",
     "title_fa": "شیطان‌کش",
@@ -892,6 +904,7 @@
     ]
   },
   {
+    "id": "a0013",
     "title_original": "寄生獣 セイの格率",
     "title_en": "Parasyte: The Maxim",
     "title_fa": null,
@@ -940,6 +953,7 @@
     ]
   },
   {
+    "id": "a0014",
     "title_original": "君の名は。",
     "title_en": "Your Name.",
     "title_fa": null,
@@ -968,6 +982,7 @@
     }
   },
   {
+    "id": "a0015",
     "title_original": "聲の形",
     "title_en": "A Silent Voice",
     "title_fa": null,
@@ -995,6 +1010,7 @@
     }
   },
   {
+    "id": "a0016",
     "title_original": "もののけ姫",
     "title_en": "Princess Mononoke",
     "title_fa": "پرنسس مونونوکه",
@@ -1023,6 +1039,7 @@
     }
   },
   {
+    "id": "a0017",
     "title_original": "ハウルの動く城",
     "title_en": "Howl's Moving Castle",
     "title_fa": "قلعه متحرک هاول",
@@ -1051,6 +1068,7 @@
     }
   },
   {
+    "id": "a0018",
     "title_original": "天空の城ラピュタ",
     "title_en": "Castle in the Sky",
     "title_fa": "لاپوتا، قلعه‌ای در آسمان",
@@ -1081,6 +1099,7 @@
     }
   },
   {
+    "id": "a0019",
     "title_original": "千と千尋の神隠し",
     "title_en": "Spirited Away",
     "title_fa": "شهر اشباح",
@@ -1109,6 +1128,7 @@
     }
   },
   {
+    "id": "a0020",
     "title_original": "チェンソーマン",
     "title_en": "Chainsaw Man",
     "title_fa": "مرد اره‌ای",
@@ -1152,6 +1172,7 @@
     ]
   },
   {
+    "id": "a0021",
     "title_original": "サイバーパンク エッジランナーズ",
     "title_en": "Cyberpunk: Edgerunners",
     "title_fa": "سایبرپانک: اج رانرز",
@@ -1195,6 +1216,7 @@
     ]
   },
   {
+    "id": "a0022",
     "title_original": "僕だけがいない街",
     "title_en": "ERASED",
     "title_fa": null,
@@ -1239,6 +1261,7 @@
     ]
   },
   {
+    "id": "a0023",
     "title_original": "Dr.STONE",
     "title_en": "Dr. STONE",
     "title_fa": "دکتر استون",

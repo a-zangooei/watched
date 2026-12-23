@@ -62,7 +62,7 @@ class WikidataTests(unittest.TestCase):
         c = self.p.search("Interstellar")
         self.assertEqual((c[0].kind, c[0].year), ("movie", 2014))
         d = self.p.details(c[0])
-        self.assertEqual(d["ids"], {"imdb": "tt0816692", "tmdb": 157336})
+        self.assertEqual(d["ids"], {"wikidata": "Q13417189", "imdb": "tt0816692", "tmdb": 157336})
         self.assertEqual((d["country"], d["genres"], d["title_fa"]), (["US"], ["science fiction film"], "میان‌ستاره‌ای"))
 
     def test_find_by_imdb_and_enrich_never_overwrites(self):
@@ -70,6 +70,7 @@ class WikidataTests(unittest.TestCase):
         info = {"kind": "movie", "ids": {"imdb": "tt0816692", "tmdb": 1}, "title_fa": None}
         self.p.enrich(info)
         self.assertEqual(info["ids"]["tmdb"], 1)
+        self.assertEqual(info["ids"]["wikidata"], "Q13417189")
         self.assertEqual(info["title_fa"], "میان‌ستاره‌ای")
 
     def test_unverified_property_is_skipped(self):

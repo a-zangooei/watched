@@ -17,7 +17,7 @@ def build_parser():
         description="Look up movie/series/anime IDs and metadata by title or IMDb ID. "
                     "Run without arguments for the interactive menu.")
     ap.add_argument("query", nargs="?", help="title, IMDb ID (tt0816692), IMDb URL, or several IMDb IDs separated by commas")
-    ap.add_argument("--ids-file", metavar="FILE", help="batch: file with IMDb IDs (commas or one per line)")
+    ap.add_argument("--ids-file", metavar="FILE", help="batch: file with IMDb IDs (commas or one per line), or - for stdin")
     ap.add_argument("--type", choices=["auto", "movie", "series", "anime"], default="auto")
     ap.add_argument("--year", type=int, help="release year, helps to pick the right title")
     ap.add_argument("--pick", type=int, metavar="N", help="non-interactive: choose result number N")
@@ -44,7 +44,7 @@ def main(argv=None, ui=None):
     batch_text = args.query or ""
     if args.ids_file:
         try:
-            batch_text += "\n" + open(args.ids_file, encoding="utf-8").read()
+            batch_text += "\n" + (sys.stdin.read() if args.ids_file == "-" else open(args.ids_file, encoding="utf-8").read())
         except OSError as e:
             print(f"Error: cannot read {args.ids_file}: {e.strerror}", file=sys.stderr)
             return 2

@@ -1,5 +1,6 @@
 [
   {
+    "id": "s0001",
     "title_original": "Stranger Things",
     "title_en": "Stranger Things",
     "title_fa": null,
@@ -25,6 +26,7 @@
     "seasons": []
   },
   {
+    "id": "s0002",
     "title_original": "Pantheon",
     "title_en": "Pantheon",
     "title_fa": null,
@@ -50,6 +52,7 @@
     "seasons": []
   },
   {
+    "id": "s0003",
     "title_original": "今際の国のアリス",
     "title_en": "Alice in Borderland",
     "title_fa": "آلیس در سرزمین مرزی",
@@ -76,6 +79,7 @@
     "seasons": []
   },
   {
+    "id": "s0004",
     "title_original": "Lost in Space",
     "title_en": "Lost in Space",
     "title_fa": "گمشده در فضا",
@@ -102,6 +106,7 @@
     "seasons": []
   },
   {
+    "id": "s0005",
     "title_original": "참교육",
     "title_en": "Teach You a Lesson",
     "title_fa": null,
@@ -129,6 +134,7 @@
     "seasons": []
   },
   {
+    "id": "s0006",
     "title_original": "김부장",
     "title_en": "Agent Kim Reactivated",
     "title_fa": null,
@@ -154,6 +160,7 @@
     "seasons": []
   },
   {
+    "id": "s0007",
     "title_original": "약한영웅",
     "title_en": "Weak Hero",
     "title_fa": null,
@@ -179,6 +186,7 @@
     "seasons": []
   },
   {
+    "id": "s0008",
     "title_original": "동궁",
     "title_en": "The East Palace",
     "title_fa": null,
@@ -206,6 +214,7 @@
     "seasons": []
   },
   {
+    "id": "s0009",
     "title_original": "반짝이는 워터멜론",
     "title_en": "Twinkling Watermelon",
     "title_fa": null,
@@ -231,6 +240,7 @@
     "seasons": []
   },
   {
+    "id": "s0010",
     "title_original": "미남당 사건수첩",
     "title_en": "Café Minamdang",
     "title_fa": null,
@@ -256,6 +266,7 @@
     "seasons": []
   },
   {
+    "id": "s0011",
     "title_original": "지금 우리 학교는",
     "title_en": "All of Us Are Dead",
     "title_fa": null,
@@ -281,6 +292,7 @@
     "seasons": []
   },
   {
+    "id": "s0012",
     "title_original": "눈물의 여왕",
     "title_en": "Queen of Tears",
     "title_fa": null,
@@ -306,6 +318,7 @@
     "seasons": []
   },
   {
+    "id": "s0013",
     "title_original": "배드 앤 크레이지",
     "title_en": "Bad and Crazy",
     "title_fa": null,
@@ -332,6 +345,7 @@
     "seasons": []
   },
   {
+    "id": "s0014",
     "title_original": "빈센조",
     "title_en": "Vincenzo",
     "title_fa": "وینچنزو",
@@ -359,6 +373,7 @@
     "seasons": []
   },
   {
+    "id": "s0015",
     "title_original": "주몽",
     "title_en": "Jumong",
     "title_fa": "جومونگ",
@@ -384,6 +399,7 @@
     "seasons": []
   },
   {
+    "id": "s0016",
     "title_original": "구미호뎐 1938",
     "title_en": "Tale of the Nine Tailed 1938",
     "title_fa": "افسانه نه‌دم ۲ ۱۹۳۸",
@@ -409,6 +425,7 @@
     "seasons": []
   },
   {
+    "id": "s0017",
     "title_original": "Arcane",
     "title_en": "Arcane",
     "title_fa": "آرکین:  لیگ افسانه ها",
@@ -435,6 +452,7 @@
     "seasons": []
   },
   {
+    "id": "s0018",
     "title_original": "The Legend of Vox Machina",
     "title_en": "The Legend of Vox Machina",
     "title_fa": "افسانه‌ی وکس ماکینا",
@@ -461,6 +479,7 @@
     "seasons": []
   },
   {
+    "id": "s0019",
     "title_original": "The Lord of the Rings: The Rings of Power",
     "title_en": "The Lord of the Rings: The Rings of Power",
     "title_fa": "ارباب حلقه‌ها: حلقه‌های قدرت",
@@ -486,6 +505,7 @@
     "seasons": []
   },
   {
+    "id": "s0020",
     "title_original": "Sherlock",
     "title_en": "Sherlock",
     "title_fa": "شرلوک",
@@ -512,6 +532,7 @@
     "seasons": []
   },
   {
+    "id": "s0021",
     "title_original": "Stranger Things: Tales from '85",
     "title_en": "Stranger Things: Tales from '85",
     "title_fa": "اتفاقات عجیب: داستان‌هایی از سال ۱۹۸۵",
@@ -539,6 +560,7 @@
     "seasons": []
   },
   {
+    "id": "s0022",
     "title_original": "중증외상센터",
     "title_en": "The Trauma Code: Heroes on Call",
     "title_fa": "کد تروما: قهرمانان در آماده‌باش",
@@ -564,6 +586,7 @@
     "seasons": []
   },
   {
+    "id": "s0023",
     "title_original": "Wednesday",
     "title_en": "Wednesday",
     "title_fa": "ونزدی",
@@ -590,6 +613,7 @@
     "seasons": []
   },
   {
+    "id": "s0024",
     "title_original": "Avatar: The Last Airbender",
     "title_en": "Avatar: The Last Airbender",
     "title_fa": null,

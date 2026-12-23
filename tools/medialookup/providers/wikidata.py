@@ -123,7 +123,7 @@ class Wikidata(Provider):
         p = self.props()
         ent = self._entities([cand.id])[cand.id]
         kind = self._kind(ent) or cand.kind
-        ids = {}
+        ids = {"wikidata": cand.id}
         pairs = [("imdb", "imdb"), ("tmdb", "tmdb_tv" if kind == "series" else "tmdb_movie"),
                  ("tvdb", "tvdb_series" if kind == "series" else "tvdb_movie")]
         for out_key, name in pairs:
@@ -160,7 +160,7 @@ class Wikidata(Provider):
 
     def enrich(self, info):
         ids = info["ids"]
-        if "imdb" not in ids or all(k in ids for k in ("tmdb", "tvdb")):
+        if "imdb" not in ids or all(k in ids for k in ("tmdb", "tvdb", "wikidata")):
             return
         kind = "movie" if info["kind"] == "movie" else "series"
         found = [c for c in self.find_by_imdb(ids["imdb"]) if c.kind == kind]
@@ -169,7 +169,7 @@ class Wikidata(Provider):
         from ..model import fill_gaps
         other = self.details(found[0])
         fill_gaps(info, {k: v for k, v in other.items() if k != "title_fa"} | {"ids": {
-            k: v for k, v in other["ids"].items() if k in ("tmdb", "tvdb")}})
+            k: v for k, v in other["ids"].items() if k in ("tmdb", "tvdb", "wikidata")}})
         if not info.get("title_fa") and other.get("title_fa"):
             info["title_fa"] = other["title_fa"]
 

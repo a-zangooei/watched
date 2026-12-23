@@ -11,8 +11,9 @@ SECTIONS = {"movies": "فیلم‌ها", "series": "سریال‌ها", "anime":
 STATUS = {"completed": "دیده‌شده", "watching": "در حال تماشا",
           "on_hold": "متوقف", "dropped": "رهاشده"}
 SEASON_FORMATS = {"tv", "ova", "ona", "special", "movie"}
-MAIN_IDS = ["imdb", "tvdb", "tmdb"]
+MAIN_IDS = ["imdb", "tvdb", "tmdb", "wikidata"]
 ANIME_IDS = ["mal", "anilist"]
+PREFIX = {"movies": "m", "series": "s", "anime": "a"}  # internal id: prefix + 4 digits, e.g. m0001
 KNOWN_IDS = set(MAIN_IDS + ANIME_IDS)
 # one genre vocabulary per kind: movies/series = IMDb, anime = AniList
 IMDB_GENRES = {"Action", "Adventure", "Animation", "Biography", "Comedy", "Crime", "Documentary", "Drama", "Family",
@@ -68,20 +69,29 @@ def check_ids(ids, required, where, seen, scope, errors):
         if source not in KNOWN_IDS:
             errors.append(f"{where}: کلید ناشناخته در ids ({source})")
             continue
-        if source != "imdb" and not (isinstance(value, int) and not isinstance(value, bool) and value > 0):
+        if source == "wikidata":
+            if not (isinstance(value, str) and re.fullmatch(r"Q\d+", value)):
+                errors.append(f"{where}: شناسه‌ی wikidata باید مثل Q123 باشد")
+        elif source != "imdb" and not (isinstance(value, int) and not isinstance(value, bool) and value > 0):
             errors.append(f"{where}: شناسه‌ی {source} باید عدد صحیح مثبت باشد")
         # tvdb/tmdb number movies and series separately, hence the scope
-        key = (None if source in ANIME_IDS + ["imdb"] else scope, source, value)
+        key = (None if source in ANIME_IDS + ["imdb", "wikidata"] else scope, source, value)
         if key in seen:
             errors.append(f"{where}: مورد تکراری ({source} {value})")
         seen.add(key)
 
 
 def check(kind, items):
-    errors, seen = [], set()
+    errors, seen, seen_uids = [], set(), set()
     for i, x in enumerate(items):
         where = f"{kind}.json #{i + 1} ({x.get('title_en', '?')})"
         check_watch(x, where, errors)
+        uid = x.get("id")
+        if not (isinstance(uid, str) and re.fullmatch(PREFIX[kind] + r"\d{4,}", uid)):
+            errors.append(f"{where}: id داخلی باید مثل {PREFIX[kind]}0001 باشد")
+        elif uid in seen_uids:
+            errors.append(f"{where}: id داخلی تکراری ({uid})")
+        seen_uids.add(uid)
         if not x.get("title_original"):
             errors.append(f"{where}: title_original خالی است")
         country = x.get("country")
@@ -147,6 +157,7 @@ def links(ids, is_movie):
         "imdb": ("IMDb", "https://www.imdb.com/title/{}/"),
         "tvdb": ("TVDB", f"https://thetvdb.com/dereferrer/{kind}/{{}}"),
         "tmdb": ("TMDB", f"https://www.themoviedb.org/{'movie' if is_movie else 'tv'}/{{}}"),
+        "wikidata": ("Wikidata", "https://www.wikidata.org/wiki/{}"),
         "mal": ("MAL", "https://myanimelist.net/anime/{}"),
         "anilist": ("AniList", "https://anilist.co/anime/{}"),
     }
@@ -182,6 +193,21 @@ def rows(kind, x):
     return out
 
 
+def assign_ids(kind, items):
+    """Give every entry without an internal id the next free one (ids are never reused or changed)."""
+    used = [int(x["id"][1:]) for x in items if re.fullmatch(PREFIX[kind] + r"\d+", str(x.get("id")))]
+    n, changed = max(used, default=0), False
+    for i, x in enumerate(items):
+        if not x.get("id"):
+            n += 1
+            items[i] = {"id": f"{PREFIX[kind]}{n:04d}", **x}
+            changed = True
+        elif list(x)[0] != "id":
+            items[i] = {"id": x["id"], **{k: v for k, v in x.items() if k != "id"}}
+            changed = True
+    return changed
+
+
 def main():
     if "--ids" in sys.argv:  # IMDb ids of everything, for tools/lookup.py --ids-file
         for kind in SECTIONS:
@@ -192,6 +218,10 @@ def main():
     data, errors = {}, []
     for kind in SECTIONS:
         data[kind] = json.loads((ROOT / f"{kind}.json").read_text(encoding="utf-8"))
+        if "--check" not in sys.argv and assign_ids(kind, data[kind]):
+            (ROOT / f"{kind}.json").write_text(
+                json.dumps(data[kind], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            print(f"id داخلی به {kind}.json اضافه شد", file=sys.stderr)
         errors += check(kind, data[kind])
     imdb_seen = {}
     for kind in SECTIONS:

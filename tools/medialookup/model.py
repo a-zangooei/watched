@@ -38,7 +38,7 @@ def to_entry(info, user=None):
 
 
 def missing_ids(info):
-    wanted = ["imdb", "tvdb", "tmdb"]
+    wanted = ["imdb", "tvdb", "tmdb", "wikidata"]
     if info["kind"] == "anime":
         wanted += ["mal", "anilist"] if info.get("format") == "movie" else []
     missing = [k for k in wanted if k not in info["ids"]]

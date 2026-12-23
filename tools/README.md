@@ -67,3 +67,11 @@ A new provider is one file in `providers/` implementing `search`, `find_by_imdb`
 - AniList: no key; about 30 requests/minute at the moment (normally 90). The tool paces itself (about 2 s between requests) and waits on 429. A long season chain therefore takes a while. AniList terms forbid using the API as a backup or storage mirror and mass collection; use it per title, for personal use, and keep the repository private.
 - Wikidata: CC0, no key, about 4 requests/second. The tool checks the English label of each property id it uses (`providers/wikidata.py`, `PROPS`) and skips any that do not match; `--providers` > test shows which were skipped.
 - OMDb: CC BY-NC 4.0 with attribution, 1000 requests/day on the free tier. TMDB and TheTVDB require attribution. IMDb data: "Information courtesy of IMDb (https://www.imdb.com). Used with permission." Non-commercial use only.
+
+## Refreshing a whole list
+`build.py --ids` prints the IMDb id of every title in the list. Pipe it into a batch lookup to re-fetch everything with the current rules:
+```
+python3 build.py --ids | python3 tools/lookup.py --ids-file - --out refresh.json --split 8
+```
+This writes `refresh-1.json`, `refresh-2.json`, ... (8 entries each). The name `refresh` is only the output name. Send the files to whoever maintains the list.
+Entries carry `ids.wikidata` (QID) from the Wikidata provider; the internal `id` (`m0001`, `s0001`, `a0001`) is added by `build.py`, not by this tool.

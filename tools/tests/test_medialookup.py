@@ -153,7 +153,7 @@ class LookupTests(Base):
         entry, missing = make_entry(ctx, cands[0], {"my_rating": 9})
         self.assertEqual(entry["ids"], {"imdb": "tt0816692", "tvdb": 4242, "tmdb": 157336})
         self.assertEqual((entry["country"], entry["title_fa"], entry["my_rating"]), (["US", "GB"], "میان‌ستاره‌ای", 9))
-        self.assertEqual(missing, [])
+        self.assertEqual(missing, ["wikidata"])  # Wikidata is disabled in these tests
         self.assertNotIn("omdbapi.com", [c[0] for c in CALLS])  # nothing to fill, so OMDb is not called
 
     def test_imdb_lookup_uses_find(self):
@@ -184,7 +184,7 @@ class LookupTests(Base):
         entry, missing = make_entry(ctx, cands[0])
         self.assertEqual(entry["country"], ["US", "GB"])
         self.assertEqual(entry["genres"], ["Adventure", "Drama", "Sci-Fi"])
-        self.assertEqual(missing, ["tvdb", "tmdb"])
+        self.assertEqual(missing, ["tvdb", "tmdb", "wikidata"])
 
     def test_anime_from_tmdb_builds_seasons(self):
         ctx = Context(self.cfg, self.reg, self.ui(auto=True), seasons="all")
