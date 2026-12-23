@@ -79,5 +79,9 @@ Entries carry `ids.wikidata` (QID) from the Wikidata provider; the internal `id`
 ## Troubleshooting connections
 *Providers and API keys > Test connections* tests all ready providers at once (8 s limit each) and prints the time and the reason of a failure: DNS, timeout, refused, rejected key (401), access denied (403). A provider that fails is skipped during lookups. Timeouts are not retried. If a site is blocked in your country, use a VPN or set `HTTPS_PROXY` (for example `export HTTPS_PROXY=http://127.0.0.1:PORT`) before running the tool. Ctrl-C stops the tool cleanly.
 
-## Menu keys
-Type a number to choose, `b` to go back, `q` to quit from any menu or prompt. Colors appear only on a real terminal (set `NO_COLOR=1` to turn them off). Tables adapt to the screen width.
+## Menus and selecting
+On a real terminal the menus and result lists are full-screen pickers: **up/down** (or `j`/`k`) move, **space** ticks an item, `a` ticks all, `n` none, **Enter** confirms, `b` or Esc goes back, `q` quits. Pressing a menu number jumps straight to it.
+After a title search you can tick **several results** at once; they are all added (anime get their main seasons, personal fields stay empty). The same picker enables/disables providers and removes or exports several results.
+Without curses, in a pipe, or with `--plain` (or `MEDIALOOKUP_PLAIN=1`) the numbered prompts are used: type `1,3`, `2-4` or `all` for several; `b` = back, `q` = quit.
+Non-interactive: `--pick 1,3` chooses several results.
+Colors appear only on a real terminal (set `NO_COLOR=1` to turn them off). Tables adapt to the screen width.

@@ -20,7 +20,8 @@ def build_parser():
     ap.add_argument("--ids-file", metavar="FILE", help="batch: file with IMDb IDs (commas or one per line), or - for stdin")
     ap.add_argument("--type", choices=["auto", "movie", "series", "anime"], default="auto")
     ap.add_argument("--year", type=int, help="release year, helps to pick the right title")
-    ap.add_argument("--pick", type=int, metavar="N", help="non-interactive: choose result number N")
+    ap.add_argument("--pick", metavar="N[,N...]", help="non-interactive: choose result number N (several: 1,3)")
+    ap.add_argument("--plain", action="store_true", help="no full-screen pickers: numbered prompts only")
     ap.add_argument("--seasons", help="anime: main | all | 1,2,4 (default: ask, or main when non-interactive)")
     ap.add_argument("--copy", action="store_true", help="copy the JSON to the clipboard")
     ap.add_argument("--out", metavar="FILE", help="save the JSON to FILE")
@@ -61,7 +62,8 @@ def _main(argv=None, ui=None):
             return 2
     is_batch = len(split_imdb_ids(batch_text)) > 1 or bool(args.ids_file)
     one_shot = bool(args.query) or is_batch
-    ui = ui or UI(auto=one_shot and (args.pick is not None or not sys.stdin.isatty()), pick=args.pick)
+    pick = [int(x) for x in args.pick.replace(" ", ",").split(",") if x.isdigit()] if args.pick else None
+    ui = ui or UI(auto=one_shot and (bool(pick) or not sys.stdin.isatty()), pick=pick, plain=args.plain)
 
     if args.providers:
         providers_menu(ui, cfg, reg)
@@ -76,10 +78,9 @@ def _main(argv=None, ui=None):
         if not results:
             return 1
     else:
-        found = lookup(ui, ctx, args.query, args.type, args.year)
-        if not found:
+        results, failed = lookup(ui, ctx, args.query, args.type, args.year), []
+        if not results:
             return 1
-        results, failed = [found], []
     text = output.render(results, args.compact)
     if args.copy:
         ui.say("Copied to clipboard." if output.copy(text) else "No clipboard tool found.")

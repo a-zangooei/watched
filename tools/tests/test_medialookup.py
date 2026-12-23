@@ -169,6 +169,24 @@ class LookupTests(Base):
         self.assertEqual(results[0][1]["ids"]["tmdb"], 157336)
         self.assertFalse(ctx.ui.auto)  # restored
 
+    def test_multi_select_adds_several_without_personal_questions(self):
+        from medialookup.menus import lookup
+        ctx = Context(self.cfg, self.reg, self.ui(["1,2", "n"]))
+        found = lookup(ctx.ui, ctx, "Interstellar")
+        self.assertEqual([(k, e["title_en"]) for k, e in found],
+                         [("movie", "Interstellar"), ("series", "Attack on Titan")])
+
+    def test_cli_pick_several(self):
+        os.environ["MEDIALOOKUP_CONFIG"] = str(self.cfg.path)
+        self.cfg.save()
+        out_file = self.tmp / "multi.json"
+        try:
+            cli.main(["Interstellar", "--out", str(out_file), "--pick", "1,2"], ui=self.ui(auto=True, pick=[1, 2]))
+        finally:
+            del os.environ["MEDIALOOKUP_CONFIG"]
+        saved = json.loads(out_file.read_text(encoding="utf-8"))
+        self.assertEqual((len(saved.get("movies", [])), len(saved.get("series", [])) + len(saved.get("anime", []))), (1, 1))
+
     def test_disabled_provider_is_not_called(self):
         self.cfg.set_enabled("tmdb", False)
         ctx = Context(self.cfg, self.reg, self.ui(auto=True))

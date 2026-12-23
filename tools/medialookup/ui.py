@@ -12,14 +12,86 @@ class Quit(Exception):
     """The user typed q: leave the whole program."""
 
 
+class Selector:
+    """Cursor/selection logic of a list picker, independent of the screen (so it can be tested)."""
+
+    def __init__(self, labels, multi=False, checked=(), cursor=0, allow_empty=False):
+        self.labels, self.multi, self.allow_empty = list(labels), multi, allow_empty
+        self.checked = set(checked)
+        self.cursor = max(0, min(cursor, len(self.labels) - 1))
+        self.top = 0
+
+    def scroll(self, rows):
+        if self.cursor < self.top:
+            self.top = self.cursor
+        elif self.cursor >= self.top + rows:
+            self.top = self.cursor - rows + 1
+        return self.top
+
+    def key(self, name, rows=10):
+        """Apply a key name. Returns None, or 'done' / 'back' / 'quit'."""
+        n = len(self.labels)
+        moves = {"up": -1, "down": 1, "pgup": -rows, "pgdn": rows}
+        if name in moves:
+            self.cursor = max(0, min(n - 1, self.cursor + moves[name]))
+        elif name == "home":
+            self.cursor = 0
+        elif name == "end":
+            self.cursor = n - 1
+        elif name == "toggle":
+            if not self.multi:
+                return "done"
+            self.checked ^= {self.cursor}
+        elif name == "all" and self.multi:
+            self.checked = set(range(n))
+        elif name == "none" and self.multi:
+            self.checked = set()
+        elif name == "enter":
+            return "done"
+        elif name in ("back", "quit"):
+            return name
+        return None
+
+    def result(self):
+        if not self.multi:
+            return [self.cursor]
+        if not self.checked and not self.allow_empty:
+            return [self.cursor]  # Enter on a list with nothing ticked picks the highlighted item
+        return sorted(self.checked)
+
+
+def parse_selection(text, n):
+    """'1,3', '2-4', 'all' -> sorted 0-based indices; None when invalid; [] for 'none'."""
+    text = (text or "").strip().lower()
+    if text == "all":
+        return list(range(n))
+    if text == "none":
+        return []
+    out = set()
+    for part in text.replace(" ", ",").split(","):
+        if not part:
+            continue
+        a, _, b = part.partition("-")
+        if not (a.isdigit() and (not _ or b.isdigit())):
+            return None
+        lo, hi = int(a), int(b or a)
+        if not 1 <= lo <= hi <= n:
+            return None
+        out.update(range(lo - 1, hi))
+    return sorted(out) or None
+
+
 def _utf8():
     return (getattr(sys.stdout, "encoding", "") or "").lower().replace("-", "") == "utf8"
 
 
 class UI:
-    def __init__(self, input_fn=input, print_fn=print, secret_fn=getpass.getpass, auto=False, pick=None, color=None):
+    def __init__(self, input_fn=input, print_fn=print, secret_fn=getpass.getpass, auto=False, pick=None, color=None,
+                 plain=False):
         self._input, self._print, self._secret = input_fn, print_fn, secret_fn
-        self.auto, self.pick = auto, pick
+        self.auto = auto
+        self.pick = [pick] if isinstance(pick, int) else (list(pick) if pick else None)
+        self.plain = plain
         if color is None:  # colors only for the real terminal, never in pipes, tests or with NO_COLOR
             color = print_fn is print and sys.stdout.isatty() and not os.environ.get("NO_COLOR")
         self.color = bool(color)
@@ -80,6 +152,120 @@ class UI:
                 cells.append(self.style(cell, *st) if st else cell)
             self._print(" " + "  ".join(cells))
 
+    # ---- full-screen picker (arrow keys, space); numbered prompts are the fallback
+    def interactive(self):
+        if self.auto or self.plain or os.environ.get("MEDIALOOKUP_PLAIN"):
+            return False
+        if self._input is not input or self._print is not print:
+            return False
+        try:
+            import curses  # noqa: F401
+            return sys.stdin.isatty() and sys.stdout.isatty() and bool(os.environ.get("TERM"))
+        except ImportError:
+            return False
+
+    def _pick_screen(self, title, labels, multi=False, checked=(), cursor=0, allow_empty=False, jump=None):
+        """Returns ('done', [indices]) or ('back', None). Raises Quit on q."""
+        import curses
+        os.environ.setdefault("ESCDELAY", "25")
+        jump = jump or {}
+        names = {curses.KEY_UP: "up", curses.KEY_DOWN: "down", curses.KEY_PPAGE: "pgup", curses.KEY_NPAGE: "pgdn",
+                 curses.KEY_HOME: "home", curses.KEY_END: "end", curses.KEY_ENTER: "enter", 10: "enter", 13: "enter",
+                 27: "back", ord("k"): "up", ord("j"): "down", ord(" "): "toggle", ord("a"): "all",
+                 ord("n"): "none", ord("b"): "back", ord("q"): "quit", ord("g"): "home", ord("G"): "end"}
+        sel = Selector(labels, multi, checked, cursor, allow_empty)
+
+        def run(scr):
+            try:
+                curses.curs_set(0)
+            except curses.error:
+                pass
+            scr.keypad(True)
+            try:
+                curses.use_default_colors()
+                curses.init_pair(1, curses.COLOR_GREEN, -1)
+                curses.init_pair(2, curses.COLOR_CYAN, -1)
+            except curses.error:
+                pass
+            help_text = ("up/down move  space tick  a all  n none  enter OK  b back  q quit" if multi
+                         else "up/down move  enter choose  b back  q quit")
+
+            def put(y, text, attr=0):
+                h, w = scr.getmaxyx()
+                try:
+                    scr.addnstr(y, 0, text, max(0, w - 1), attr)
+                except curses.error:
+                    pass
+
+            while True:
+                scr.erase()
+                h, w = scr.getmaxyx()
+                rows = max(3, h - 4)
+                top = sel.scroll(rows)
+                put(0, title, curses.A_BOLD | curses.color_pair(2))
+                put(1, ("-" * (w - 1)), curses.A_DIM)
+                for row, i in enumerate(range(top, min(len(labels), top + rows))):
+                    mark = ("[x] " if i in sel.checked else "[ ] ") if multi else ""
+                    attr = curses.A_REVERSE if i == sel.cursor else (
+                        curses.color_pair(1) | curses.A_BOLD if i in sel.checked else 0)
+                    put(2 + row, f" {mark}{labels[i]}".ljust(w - 1), attr)
+                count = f"{sel.cursor + 1}/{len(labels)}" + (f"  ticked: {len(sel.checked)}" if multi else "")
+                put(h - 2, count, curses.A_DIM)
+                put(h - 1, help_text, curses.A_DIM)
+                scr.refresh()
+                ch = scr.getch()
+                if ch == curses.KEY_RESIZE:
+                    continue
+                if 0 <= ch < 256 and chr(ch) in jump and not multi:
+                    sel.cursor = jump[chr(ch)]
+                    return "done", sel.result()
+                name = names.get(ch)
+                action = sel.key(name, rows) if name else None
+                if action == "done":
+                    return "done", sel.result()
+                if action == "back":
+                    return "back", None
+                if action == "quit":
+                    raise Quit()
+
+        return curses.wrapper(run)
+
+    def choose_many(self, title, labels, checked=None, skip_label="Cancel", allow_empty=False):
+        """Pick several. Returns a list of 0-based indices, or None when cancelled."""
+        if not labels:
+            return None
+        if self.auto:
+            picks = self.pick or [1]
+            self.pick = None
+            out = sorted({max(0, min(p - 1, len(labels) - 1)) for p in picks})
+            if len(labels) > 1:
+                self._print(f"{title}: auto-selected {', '.join(repr(labels[i]) for i in out)}")
+            return out
+        if self.interactive():
+            how, res = self._pick_screen(title, labels, True, checked or (), 0, allow_empty)
+            if how == "back":
+                return None
+            self.say(self.style(title, "bold") + ": " + ", ".join(labels[i] for i in res))
+            return res
+        self._print("\n" + self.style(title, "bold"))
+        for i, label in enumerate(labels, 1):
+            tick = "[x]" if checked and i - 1 in checked else "[ ]"
+            self._print(f" {self.style(f'{i:>2}', 'bold', 'green')}  {tick} {label}")
+        self._print(f" {self.style(' 0', 'bold', 'yellow')}  {skip_label}")
+        self.hint("   e.g.  1,3   2-4   all   (b = back)")
+        default = "1" if not checked else ",".join(str(i + 1) for i in sorted(checked))
+        while True:
+            answer = self._read(f"Numbers [{default}]: ")
+            if answer is None:
+                return None
+            self._nav(answer)
+            if answer.lower() in ("0", "b"):
+                return None
+            picked = parse_selection(answer or default, len(labels))
+            if picked is not None and (picked or allow_empty):
+                return picked
+            self._print(self.style("Invalid selection. Use numbers like 1,3 or 2-4 or all.", "yellow"))
+
     # ---- input
     def _read(self, prompt):
         try:
@@ -122,6 +308,11 @@ class UI:
     def menu(self, title, items, crumb=""):
         """items: list of (key, label). Returns the chosen key; EOF and b return '0'; q quits."""
         keys = {k.lower(): k for k, _ in items}
+        if self.interactive():
+            how, res = self._pick_screen(title + (f"   {crumb}" if crumb else ""),
+                                         [f"{k}. {label}" for k, label in items],
+                                         jump={k.lower(): i for i, (k, _) in enumerate(items) if len(k) == 1})
+            return "0" if how == "back" and "0" in keys else (items[res[0]][0] if how == "done" else "0")
         self.heading(title, crumb)
         for key, label in items:
             shown = self.style(f"{key:>2}", "bold", "green" if key != "0" else "yellow")
@@ -143,12 +334,18 @@ class UI:
         if not labels:
             return None
         if self.auto or len(labels) == 1 and skip_label is None:
-            index = (self.pick - 1) if self.pick else (default - 1)
+            index = (self.pick[0] - 1) if self.pick else (default - 1)
             self.pick = None  # --pick only applies to the first choice (the result list)
             index = max(0, min(index, len(labels) - 1))
             if len(labels) > 1:
                 self._print(f"{title}: auto-selected '{labels[index]}'")
             return index
+        if self.interactive():
+            jump = {str(i + 1): i for i in range(len(labels))} if len(labels) < 10 else {}
+            how, res = self._pick_screen(title, labels, False, (), default - 1, jump=jump)
+            if how == "back":
+                return None if skip_label else default - 1
+            return res[0]
         self._print("\n" + self.style(title, "bold"))
         for i, label in enumerate(labels, 1):
             self._print(f" {self.style(f'{i:>2}', 'bold', 'green')}  {label}")

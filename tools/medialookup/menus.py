@@ -70,11 +70,14 @@ def providers_menu(ui, cfg, reg):
                 cfg.save()
                 ui.say(f"Removed stored key for {name}.")
         elif choice == "3":
-            name = _pick_provider(ui, cfg, reg, "Toggle which provider?")
-            if name:
-                cfg.set_enabled(name, not cfg.is_enabled(name))
+            names = list(cfg.priority)
+            on = ui.choose_many("Enabled providers (space ticks, Enter confirms)", names,
+                                checked=[i for i, n in enumerate(names) if cfg.is_enabled(n)], allow_empty=True)
+            if on is not None:
+                for i, n in enumerate(names):
+                    cfg.set_enabled(n, i in on)
                 cfg.save()
-                ui.say(f"{name} is now {'enabled' if cfg.is_enabled(name) else 'disabled'}.")
+                ui.say("Enabled: " + (", ".join(names[i] for i in on) or "none"))
         elif choice == "4":
             name = _pick_provider(ui, cfg, reg, "Move which provider?")
             if name:
@@ -146,8 +149,9 @@ RESULTS_MENU = [
     ("1", "Print JSON"),
     ("2", "Copy JSON to clipboard"),
     ("3", "Save JSON to a file"),
-    ("4", "Remove one result"),
-    ("5", "Clear all"),
+    ("4", "Choose some results, then print / copy / save them"),
+    ("5", "Remove results (choose several)"),
+    ("6", "Clear all"),
     ("0", "Back"),
 ]
 
@@ -168,22 +172,39 @@ def ask_user_fields(ui):
     return user
 
 
-def lookup(ui, ctx, query, kind="auto", year=None, results=None):
+def lookup(ui, ctx, query, kind="auto", year=None):
+    """Search and let the user tick one or several results. Returns a list of (kind, entry)."""
     cands = gather_candidates(ctx, query, kind, year)
     if not cands:
         ui.say("No results. Check the title, enabled providers and API keys.")
-        return None
-    i = ui.choose(f"Results for '{query}':", [c.label() for c in cands], skip_label="Cancel")
-    if i is None:
-        return None
-    user = {} if ui.auto else ask_user_fields(ui)
-    entry, missing = make_entry(ctx, cands[i], user)
-    if not entry:
-        return None
-    kind = ctx.last_kind or cands[i].kind
-    ui.say(f"\nFound: {entry['title_en']} ({entry['year']}) -> {kind}"
-           + (f"   [missing ids: {', '.join(missing)}]" if missing else ""))
-    return kind, entry
+        return []
+    picked = ui.choose_many(f"Results for '{query}'", [c.label() for c in cands], skip_label="Cancel")
+    if not picked:
+        return []
+    multi = len(picked) > 1
+    user = {} if ui.auto or multi else ask_user_fields(ui)
+    saved_seasons = ctx.seasons
+    if multi and ctx.seasons is None:
+        ctx.seasons = "main"
+        ui.say("Several titles chosen: anime get their main seasons, personal fields are left empty.")
+    found, seen = [], set()
+    try:
+        for i in picked:
+            entry, missing = make_entry(ctx, cands[i], user)
+            if not entry:
+                continue
+            imdb = entry["ids"].get("imdb")
+            if imdb and imdb in seen:
+                ui.say(f"Skipped duplicate: {entry['title_en']} ({imdb})")
+                continue
+            seen.add(imdb)
+            kind_found = ctx.last_kind or cands[i].kind
+            ui.say(f"\nFound: {entry['title_en']} ({entry['year']}) -> {kind_found}"
+                   + (f"   [missing: {', '.join(missing)}]" if missing else ""))
+            found.append((kind_found, entry))
+    finally:
+        ctx.seasons = saved_seasons
+    return found
 
 
 def batch_lookup(ui, ctx, text):
@@ -201,9 +222,9 @@ def batch_lookup(ui, ctx, text):
                 found = lookup(ui, ctx, imdb)
             except Exception as e:  # one bad id must not stop the batch
                 ui.warn(str(e))
-                found = None
+                found = []
             if found:
-                results.append(found)
+                results.extend(found)
             else:
                 failed.append(imdb)
     finally:
@@ -227,7 +248,7 @@ def results_menu(ui, results):
         choice = ui.menu(f"Results ({len(results)})", RESULTS_MENU, "main > results")
         if choice == "0":
             return
-        if not results and choice in "123":
+        if not results and choice in "12345":
             continue
         if choice == "1":
             ui.say(output.render(results))
@@ -240,11 +261,24 @@ def results_menu(ui, results):
             path = ui.ask("File name", output.default_filename())
             ui.say(f"Saved: {output.save(output.render(results), path)}")
         elif choice == "4" and results:
-            i = ui.choose("Remove which?", [f"{e['title_en']} ({e['year']})" for _, e in results], skip_label="Cancel")
-            if i is not None:
-                results.pop(i)
+            idx = ui.choose_many("Which results?", [f"{e['title_en']} ({e['year']})" for _, e in results])
+            if idx:
+                text = output.render([results[i] for i in idx])
+                act = ui.choose("What to do with them?", ["Print", "Copy to clipboard", "Save to a file"], skip_label="Cancel")
+                if act == 0:
+                    ui.say(text)
+                elif act == 1:
+                    ui.say("Copied to clipboard." if output.copy(text) else "No clipboard tool found.")
+                elif act == 2:
+                    ui.say(f"Saved: {output.save(text, ui.ask('File name', output.default_filename()))}")
+        elif choice == "5" and results:
+            idx = ui.choose_many("Remove which?", [f"{e['title_en']} ({e['year']})" for _, e in results])
+            if idx:
+                for i in reversed(idx):
+                    results.pop(i)
                 output.autosave(results)
-        elif choice == "5" and ui.confirm("Clear all results?", default=False):
+                ui.say(f"Removed {len(idx)}.")
+        elif choice == "6" and ui.confirm("Clear all results?", default=False):
             results.clear()
             output.autosave(results)
 
@@ -279,14 +313,14 @@ def main_menu(ui, cfg, reg):
                 found = lookup(ui, ctx, query, kind, year)
             except KeyboardInterrupt:
                 ui.warn("Cancelled.")
-                found = None
+                found = []
             except Exception as e:
                 ui.warn(str(e))
-                found = None
+                found = []
             if found:
-                results.append(found)
+                results.extend(found)
                 output.autosave(results)
-                ui.say(f"Added. {len(results)} result(s) in this session.")
+                ui.say(f"Added {len(found)}. {len(results)} result(s) in this session.")
         elif choice == "3":
             text = ui.ask("IMDb IDs (comma-separated)", "")
             if split_imdb_ids(text):
