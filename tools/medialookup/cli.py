@@ -7,7 +7,7 @@ from . import providers as prov
 from .config import Config, ConfigError
 from .menus import batch_lookup, lookup, main_menu, providers_menu
 from .resolve import Context
-from .ui import UI
+from .ui import UI, Quit
 from .util import split_imdb_ids
 
 
@@ -36,6 +36,9 @@ def build_parser():
 def main(argv=None, ui=None):
     try:
         return _main(argv, ui)
+    except Quit:
+        print("Bye.")
+        return 0
     except KeyboardInterrupt:
         print("\nInterrupted.", file=sys.stderr)
         return 130

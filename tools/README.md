@@ -79,3 +79,5 @@ Entries carry `ids.wikidata` (QID) from the Wikidata provider; the internal `id`
 ## Troubleshooting connections
 *Providers and API keys > Test connections* tests all ready providers at once (8 s limit each) and prints the time and the reason of a failure: DNS, timeout, refused, rejected key (401), access denied (403). A provider that fails is skipped during lookups. Timeouts are not retried. If a site is blocked in your country, use a VPN or set `HTTPS_PROXY` (for example `export HTTPS_PROXY=http://127.0.0.1:PORT`) before running the tool. Ctrl-C stops the tool cleanly.
 
+## Menu keys
+Type a number to choose, `b` to go back, `q` to quit from any menu or prompt. Colors appear only on a real terminal (set `NO_COLOR=1` to turn them off). Tables adapt to the screen width.

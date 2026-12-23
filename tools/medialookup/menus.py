@@ -17,16 +17,25 @@ PROVIDER_MENU = [
 
 
 def show_providers(ui, cfg, reg):
-    ui.say("\nProviders (priority order, first wins when data overlaps):")
+    ui.say("")
+    rows, styles = [], []
+    dot = "●" if ui.unicode else "*"
     for i, name in enumerate(cfg.priority, 1):
         p = reg[name]
         if p.needs_key:
             value, source = cfg.key(name, p.env_var)
-            key = f"key {mask(value)} ({source})" if value else "key not set"
+            key = f"{mask(value)} ({source})" if value else "not set"
         else:
-            key = "no key needed"
-        ui.say(f"  {i}. {name:<8} {p.status():<9} {key}")
-        ui.say(f"       {p.label}")
+            key = "not needed"
+        status = p.status()
+        color = {"ready": "green", "disabled": "dim", "no key": "red"}.get(status, "yellow")
+        rows.append([str(i), name, f"{dot} {status}", key])
+        styles.append([None, ("bold",), (color,), None])
+    ui.table(["#", "Provider", "Status", "API key"], rows, styles)
+    ui.say("")
+    ui.hint("What each one gives:")
+    for name in cfg.priority:
+        ui.wrap(f"{name}: {reg[name].label}", 3)
 
 
 def _pick_provider(ui, cfg, reg, title, only=None):
@@ -41,7 +50,7 @@ def _pick_provider(ui, cfg, reg, title, only=None):
 def providers_menu(ui, cfg, reg):
     while True:
         show_providers(ui, cfg, reg)
-        choice = ui.menu("Provider settings", PROVIDER_MENU)
+        choice = ui.menu("Providers and API keys", PROVIDER_MENU, "main > providers")
         if choice == "0":
             return
         if choice == "1":
@@ -205,16 +214,17 @@ def batch_lookup(ui, ctx, text):
 
 def show_results(ui, results):
     if not results:
-        ui.say("No results yet.")
+        ui.say("\nNo results yet.")
         return
-    for i, (kind, e) in enumerate(results, 1):
-        ui.say(f"  {i}. {e['title_en']} ({e['year']}) -> {kind}")
+    ui.say("")
+    ui.table(["#", "Type", "Title", "Year"],
+             [[str(i), kind, e["title_en"], str(e["year"] or "")] for i, (kind, e) in enumerate(results, 1)])
 
 
 def results_menu(ui, results):
     while True:
         show_results(ui, results)
-        choice = ui.menu("Results", RESULTS_MENU)
+        choice = ui.menu(f"Results ({len(results)})", RESULTS_MENU, "main > results")
         if choice == "0":
             return
         if not results and choice in "123":
@@ -248,7 +258,9 @@ def main_menu(ui, cfg, reg):
     while True:
         if not any(p.ready() for p in reg.values()):
             ui.warn("No provider is ready. Open 'Providers and API keys' first.")
-        choice = ui.menu(f"medialookup - {len(results)} result(s) in this session", MAIN_MENU)
+        status = "  ".join(f"{n} {'●' if ui.unicode else '*'}" if reg[n].ready() else f"{n} -" for n in cfg.priority)
+        ui.say("\n" + ui.style("Providers: ", "dim") + status)
+        choice = ui.menu(f"medialookup  ·  {len(results)} result(s) this session", MAIN_MENU)
         if choice == "0":
             if results:
                 ui.say("Tip: use Results > Copy or Save before leaving; the last session is also restorable.")
