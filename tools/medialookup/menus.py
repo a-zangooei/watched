@@ -77,19 +77,52 @@ def providers_menu(ui, cfg, reg):
                     cfg.set_priority(order)
                     cfg.save()
         elif choice == "5":
-            for name in cfg.priority:
-                p = reg[name]
-                if not p.ready():
-                    ui.say(f"  {name}: skipped ({p.status()})")
-                    continue
-                try:
-                    ui.say(f"  {name}: {p.test()}")
-                except Exception as e:
-                    ui.say(f"  {name}: FAILED - {e}")
+            test_connections(ui, cfg, reg)
         elif choice == "6":
             for name in cfg.priority:
                 p = reg[name]
                 ui.say(f"  {name}: {p.key_url or 'no key needed'}")
+
+
+def test_connections(ui, cfg, reg):
+    """Test all ready providers at once (max 8 s each) and report the time and the reason of a failure."""
+    import time
+    from concurrent.futures import ThreadPoolExecutor
+
+    from . import net
+
+    names = [n for n in cfg.priority if reg[n].ready()]
+    for n in cfg.priority:
+        if n not in names:
+            ui.say(f"  {n}: skipped ({reg[n].status()})")
+    if not names:
+        return
+    ui.say(f"Testing {len(names)} provider(s) at the same time, up to 8 seconds each (Ctrl-C cancels)...")
+
+    def run(name):
+        start = time.monotonic()
+        try:
+            return name, True, reg[name].test(), time.monotonic() - start
+        except Exception as e:
+            return name, False, str(e), time.monotonic() - start
+
+    net.QUICK["on"] = True
+    pool = ThreadPoolExecutor(max_workers=len(names))
+    try:
+        results = {r[0]: r for r in pool.map(run, names)}
+    except KeyboardInterrupt:
+        ui.say("Cancelled.")
+        pool.shutdown(wait=False, cancel_futures=True)
+        return
+    finally:
+        net.QUICK["on"] = False
+    pool.shutdown(wait=False)
+    for n in names:
+        _, ok, msg, secs = results[n]
+        ui.say(f"  {n}: {msg} ({secs:.1f}s)" if ok else f"  {n}: FAILED ({secs:.1f}s) - {msg}")
+    bad = [n for n in names if not results[n][1]]
+    if bad:
+        ui.say(f"{len(bad)} of {len(names)} failed. Providers that fail are skipped during lookups.")
 
 
 MAIN_MENU = [
@@ -232,6 +265,9 @@ def main_menu(ui, cfg, reg):
                 year = int(y) if y.isdigit() else None
             try:
                 found = lookup(ui, ctx, query, kind, year)
+            except KeyboardInterrupt:
+                ui.warn("Cancelled.")
+                found = None
             except Exception as e:
                 ui.warn(str(e))
                 found = None

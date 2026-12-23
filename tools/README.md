@@ -75,3 +75,7 @@ python3 build.py --ids | python3 tools/lookup.py --ids-file - --out refresh.json
 ```
 This writes `refresh-1.json`, `refresh-2.json`, ... (8 entries each). The name `refresh` is only the output name. Send the files to whoever maintains the list.
 Entries carry `ids.wikidata` (QID) from the Wikidata provider; the internal `id` (`m0001`, `s0001`, `a0001`) is added by `build.py`, not by this tool.
+
+## Troubleshooting connections
+*Providers and API keys > Test connections* tests all ready providers at once (8 s limit each) and prints the time and the reason of a failure: DNS, timeout, refused, rejected key (401), access denied (403). A provider that fails is skipped during lookups. Timeouts are not retried. If a site is blocked in your country, use a VPN or set `HTTPS_PROXY` (for example `export HTTPS_PROXY=http://127.0.0.1:PORT`) before running the tool. Ctrl-C stops the tool cleanly.
+

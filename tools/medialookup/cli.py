@@ -34,6 +34,14 @@ def build_parser():
 
 
 def main(argv=None, ui=None):
+    try:
+        return _main(argv, ui)
+    except KeyboardInterrupt:
+        print("\nInterrupted.", file=sys.stderr)
+        return 130
+
+
+def _main(argv=None, ui=None):
     args = build_parser().parse_args(argv)
     try:
         cfg = Config()
