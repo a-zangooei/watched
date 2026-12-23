@@ -519,5 +519,34 @@
       "tvdb": 397060,
       "tmdb": 119051
     }
+  },
+  {
+    "title_original": "Avatar: The Last Airbender",
+    "title_en": "Avatar: The Last Airbender",
+    "title_fa": null,
+    "year": 2005,
+    "country": [
+      "US"
+    ],
+    "genres": [
+      "Fantasy",
+      "Comedy",
+      "Animation",
+      "Adventure",
+      "Action",
+      "Martial Arts"
+    ],
+    "status": "watching",
+    "my_rating": null,
+    "watched_at": null,
+    "note": "",
+    "progress": {
+      "season": 1
+    },
+    "ids": {
+      "imdb": "tt0417299",
+      "tvdb": 74852,
+      "tmdb": 246
+    }
   }
 ]

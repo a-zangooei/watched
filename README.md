@@ -2,7 +2,7 @@
 
 # فهرست دیده‌شده‌ها
 
-فیلم‌ها: 53 · سریال‌ها: 23 · انیمه و دانگوا: 23
+فیلم‌ها: 53 · سریال‌ها: 24 · انیمه و دانگوا: 23
 
 ## فیلم‌ها
 
@@ -70,6 +70,7 @@
 | Alice in Borderland (今際の国のアリス) | آلیس در سرزمین مرزی | 2020 | JP | Mystery, Drama, Action & Adventure |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt10795658/) · [TVDB](https://thetvdb.com/dereferrer/series/376472) · [TMDB](https://www.themoviedb.org/tv/110316) |  |
 | All of Us Are Dead (지금 우리 학교는) |  | 2022 | KR | Action, Horror, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt14169960/) · [TMDB](https://www.themoviedb.org/tv/99966) |  |
 | Arcane | آرکین:  لیگ افسانه ها | 2021 | US | Animation, Action & Adventure, Sci-Fi & Fantasy |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt11126994/) · [TVDB](https://thetvdb.com/dereferrer/series/371028) · [TMDB](https://www.themoviedb.org/tv/94605) |  |
+| Avatar: The Last Airbender |  | 2005 | US | Fantasy, Comedy, Animation, Adventure, Action, Martial Arts |  | در حال تماشا (S1) | [IMDb](https://www.imdb.com/title/tt0417299/) · [TVDB](https://thetvdb.com/dereferrer/series/74852) · [TMDB](https://www.themoviedb.org/tv/246) |  |
 | Bad and Crazy (배드 앤 크레이지) |  | 2021 | KR | Action, Comedy, Crime, Thriller |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt15146202/) · [TMDB](https://www.themoviedb.org/tv/132979) |  |
 | Café Minamdang (미남당 사건수첩) |  | 2022 | KR | Comedy, Crime, Mystery |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt21049186/) · [TMDB](https://www.themoviedb.org/tv/138663) |  |
 | Jumong (주몽) | جومونگ | 2006 | KR | Action, Drama, History |  | دیده‌شده | [IMDb](https://www.imdb.com/title/tt0978061/) · [TMDB](https://www.themoviedb.org/tv/4734) |  |
