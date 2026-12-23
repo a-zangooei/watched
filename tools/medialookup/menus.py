@@ -138,7 +138,7 @@ def lookup(ui, ctx, query, kind="auto", year=None, results=None):
     entry, missing = make_entry(ctx, cands[i], user)
     if not entry:
         return None
-    kind = "anime" if "format" in entry else cands[i].kind
+    kind = ctx.last_kind or cands[i].kind
     ui.say(f"\nFound: {entry['title_en']} ({entry['year']}) -> {kind}"
            + (f"   [missing ids: {', '.join(missing)}]" if missing else ""))
     return kind, entry

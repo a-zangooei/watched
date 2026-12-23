@@ -12,10 +12,12 @@
       "Comedy",
       "Thriller"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt12593682",
       "tmdb": 718930
@@ -34,10 +36,12 @@
       "Drama",
       "Thriller"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt6751668",
       "tmdb": 496243
@@ -54,10 +58,12 @@
     "genres": [
       "Drama"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0111161",
       "tmdb": 278
@@ -77,10 +83,12 @@
       "Crime",
       "Drama"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0372784",
       "tmdb": 272
@@ -101,10 +109,12 @@
       "Drama",
       "Thriller"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0468569",
       "tmdb": 155
@@ -124,10 +134,12 @@
       "Crime",
       "Drama"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt1345836",
       "tmdb": 49026
@@ -147,10 +159,12 @@
       "Drama",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0120737",
       "tmdb": 120
@@ -170,10 +184,12 @@
       "Drama",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0167261",
       "tmdb": 121
@@ -193,10 +209,12 @@
       "Drama",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0167260",
       "tmdb": 122
@@ -216,10 +234,12 @@
       "Family",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0241527",
       "tmdb": 671
@@ -239,10 +259,12 @@
       "Family",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0295297",
       "tmdb": 672
@@ -262,10 +284,12 @@
       "Family",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0304141",
       "tmdb": 673
@@ -285,10 +309,12 @@
       "Family",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0330373",
       "tmdb": 674
@@ -308,10 +334,12 @@
       "Family",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0373889",
       "tmdb": 675
@@ -331,10 +359,12 @@
       "Family",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0417741",
       "tmdb": 767
@@ -354,10 +384,12 @@
       "Family",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0926084",
       "tmdb": 12444
@@ -377,10 +409,12 @@
       "Family",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt1201607",
       "tmdb": 12445
@@ -400,10 +434,12 @@
       "Family",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt3183660",
       "tmdb": 259316
@@ -423,10 +459,12 @@
       "Family",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt4123430",
       "tmdb": 338952
@@ -446,10 +484,12 @@
       "Family",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt4123432",
       "tmdb": 338953
@@ -469,10 +509,12 @@
       "Thriller",
       "Drama"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt7286456",
       "tmdb": 475557,
@@ -493,10 +535,12 @@
       "Family",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0903624",
       "tmdb": 49051
@@ -516,10 +560,12 @@
       "Family",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt1170358",
       "tmdb": 57158
@@ -539,10 +585,12 @@
       "Family",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt2310332",
       "tmdb": 122917
@@ -561,10 +609,12 @@
       "Horror",
       "Thriller"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt5700672",
       "tmdb": 396535
@@ -584,10 +634,12 @@
       "Sci-Fi",
       "Thriller"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt34385135",
       "tvdb": 374637,
@@ -606,10 +658,12 @@
       "Action",
       "Comedy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt7056732",
       "tvdb": 7557,
@@ -627,10 +681,12 @@
     "genres": [
       "Drama"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0050083",
       "tmdb": 389,
@@ -651,10 +707,12 @@
       "Fantasy",
       "Horror"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0327597",
       "tmdb": 14836,
@@ -675,10 +733,12 @@
       "Thriller",
       "Crime"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0407887",
       "tmdb": 1422,
@@ -699,10 +759,12 @@
       "Family",
       "Romance"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt15789038",
       "tmdb": 976573,
@@ -722,10 +784,12 @@
       "Crime",
       "Thriller"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt10208198",
       "tmdb": 581528,
@@ -746,10 +810,12 @@
       "Drama",
       "Adventure"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0172495",
       "tmdb": 98,
@@ -769,10 +835,12 @@
       "Drama",
       "Crime"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0120689",
       "tmdb": 497,
@@ -794,10 +862,12 @@
       "History",
       "War"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt2119532",
       "tmdb": 324786,
@@ -818,10 +888,12 @@
       "Action",
       "Comedy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0425112",
       "tmdb": 4638,
@@ -843,10 +915,12 @@
       "Thriller",
       "War"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt2084970",
       "tmdb": 205596,
@@ -867,10 +941,12 @@
       "Drama",
       "Science Fiction"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0816692",
       "tmdb": 157336,
@@ -889,10 +965,12 @@
       "Comedy",
       "Action"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt26940324",
       "tmdb": 1094138,
@@ -912,10 +990,12 @@
       "Drama",
       "Action"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0110413",
       "tmdb": 101,
@@ -936,10 +1016,12 @@
       "Adventure",
       "Science Fiction"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt1392190",
       "tmdb": 76341,
@@ -960,10 +1042,12 @@
       "Mystery",
       "Science Fiction"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0482571",
       "tmdb": 1124,
@@ -983,10 +1067,12 @@
       "Drama",
       "History"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0120815",
       "tmdb": 857,
@@ -1006,10 +1092,12 @@
       "History",
       "War"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0108052",
       "tmdb": 424,
@@ -1029,10 +1117,12 @@
       "Mystery",
       "Thriller"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0114369",
       "tmdb": 807,
@@ -1053,10 +1143,12 @@
       "Mystery",
       "Family"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt32565993",
       "tmdb": 1301421,
@@ -1076,10 +1168,12 @@
       "Action",
       "Adventure"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt22084616",
       "tmdb": 969681,
@@ -1101,10 +1195,12 @@
       "Family",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0133240",
       "tmdb": 9016,
@@ -1123,10 +1219,12 @@
       "Comedy",
       "Drama"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0120382",
       "tmdb": 37165,
@@ -1146,10 +1244,12 @@
       "Adventure",
       "Fantasy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0803096",
       "tmdb": 68735,
@@ -1169,10 +1269,12 @@
       "Horror",
       "Science Fiction"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt0816711",
       "tmdb": 72190,
@@ -1195,10 +1297,12 @@
       "Mystery",
       "Family"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt26443597",
       "tmdb": 1084242,
@@ -1219,10 +1323,12 @@
       "Family",
       "Comedy"
     ],
+    "format": "movie",
     "status": "completed",
     "my_rating": null,
     "watched_at": null,
     "note": "",
+    "progress": null,
     "ids": {
       "imdb": "tt2948356",
       "tmdb": 269149,

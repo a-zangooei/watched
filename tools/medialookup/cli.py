@@ -1,5 +1,6 @@
 import argparse
 import sys
+from pathlib import Path
 
 from . import __version__, output
 from . import providers as prov
@@ -23,6 +24,9 @@ def build_parser():
     ap.add_argument("--seasons", help="anime: main | all | 1,2,4 (default: ask, or main when non-interactive)")
     ap.add_argument("--copy", action="store_true", help="copy the JSON to the clipboard")
     ap.add_argument("--out", metavar="FILE", help="save the JSON to FILE")
+    ap.add_argument("--genres", choices=["omdb", "tmdb", "any"],
+                    help="genre source for movies/series (anime always uses AniList). Default: omdb (IMDb genres)")
+    ap.add_argument("--split", type=int, metavar="N", help="with --out: write N entries per file (FILE-1.json, FILE-2.json...)")
     ap.add_argument("--compact", action="store_true", help="single-line JSON")
     ap.add_argument("--providers", action="store_true", help="open provider and API key settings")
     ap.add_argument("--version", action="version", version=f"medialookup {__version__}")
@@ -55,7 +59,7 @@ def main(argv=None, ui=None):
         main_menu(ui, cfg, reg)
         return 0
 
-    ctx = Context(cfg, reg, ui, seasons=args.seasons)
+    ctx = Context(cfg, reg, ui, seasons=args.seasons, genres=args.genres)
     if is_batch:
         results, failed = batch_lookup(ui, ctx, batch_text)
         if not results:
@@ -68,7 +72,13 @@ def main(argv=None, ui=None):
     text = output.render(results, args.compact)
     if args.copy:
         ui.say("Copied to clipboard." if output.copy(text) else "No clipboard tool found.")
-    if args.out:
+    if args.out and args.split and args.split > 0 and len(results) > args.split:
+        base = Path(args.out)
+        for n, i in enumerate(range(0, len(results), args.split), 1):
+            part = output.render(results[i:i + args.split], args.compact)
+            name = base.stem + "-" + str(n) + (base.suffix or ".json")
+            ui.say("Saved: " + str(output.save(part, str(base.with_name(name)))))
+    elif args.out:
         ui.say(f"Saved: {output.save(text, args.out)}")
     if not (args.copy or args.out):
         ui.say(text)

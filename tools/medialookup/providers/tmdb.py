@@ -73,12 +73,22 @@ class Tmdb(Provider):
             original, en = d.get("original_name"), d.get("name")
             year = year_of(d.get("first_air_date"))
             countries = list(d.get("origin_country") or [])
+        seasons = []
+        if media == "tv":
+            for s in d.get("seasons") or []:
+                if (s.get("season_number") or 0) >= 1:  # season 0 = specials
+                    seasons.append({"number": s["season_number"], "format": "tv",
+                                    "title_en": s.get("name") or f"Season {s['season_number']}",
+                                    "year": year_of(s.get("air_date")), "status": "completed",
+                                    "my_rating": None, "watched_at": None, "note": "", "progress": None,
+                                    "ids": {"tmdb": s["id"]} if s.get("id") else {}})
         ids = {"imdb": d.get("imdb_id") or ext.get("imdb_id"), "tvdb": ext.get("tvdb_id"), "tmdb": d.get("id")}
         genres = d.get("genres") or []
         return {"kind": cand.kind, "title_original": original, "title_en": en or original,
                 "title_fa": fa, "year": year, "country": countries,
                 "genres": [g["name"] for g in genres],
                 "ids": {k: v for k, v in ids.items() if v},
+                "_seasons": seasons, "_genre_source": "tmdb",
                 "_animation": any(g.get("id") == 16 for g in genres),
                 "_language": d.get("original_language")}
 

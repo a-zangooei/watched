@@ -14,6 +14,13 @@ SEASON_FORMATS = {"tv", "ova", "ona", "special", "movie"}
 MAIN_IDS = ["imdb", "tvdb", "tmdb"]
 ANIME_IDS = ["mal", "anilist"]
 KNOWN_IDS = set(MAIN_IDS + ANIME_IDS)
+# one genre vocabulary per kind: movies/series = IMDb, anime = AniList
+IMDB_GENRES = {"Action", "Adventure", "Animation", "Biography", "Comedy", "Crime", "Documentary", "Drama", "Family",
+               "Fantasy", "Film-Noir", "Game-Show", "History", "Horror", "Music", "Musical", "Mystery", "News",
+               "Reality-TV", "Romance", "Sci-Fi", "Short", "Sport", "Talk-Show", "Thriller", "War", "Western"}
+ANILIST_GENRES = {"Action", "Adventure", "Comedy", "Drama", "Ecchi", "Fantasy", "Hentai", "Horror", "Mahou Shoujo",
+                  "Mecha", "Music", "Mystery", "Psychological", "Romance", "Sci-Fi", "Slice of Life", "Sports",
+                  "Supernatural", "Thriller"}
 
 
 def valid_date(text):
@@ -27,11 +34,11 @@ def valid_date(text):
     return True
 
 
-def check_watch(x, where, errors):
+def check_watch(x, where, errors, season=False):
     """Fields shared by entries and anime seasons."""
     if not x.get("title_en"):
         errors.append(f"{where}: title_en خالی است")
-    if not isinstance(x.get("year"), int):
+    if not isinstance(x.get("year"), int) and not (season and x.get("year") is None):
         errors.append(f"{where}: year باید عدد باشد")
     if x.get("status") not in STATUS:
         errors.append(f"{where}: status نامعتبر")
@@ -85,14 +92,28 @@ def check(kind, items):
             errors.append(f"{where}: genres خالی است")
 
         required, scope, seasons = list(MAIN_IDS), kind, x.get("seasons")
-        if kind == "anime":
-            scope = x.get("format")
-            if scope == "movie":
-                required += ANIME_IDS
-            elif scope != "series":
-                errors.append(f"{where}: format باید movie یا series باشد")
-            elif not seasons:
+        fmt = x.get("format")
+        allowed = {"movies": {"movie"}, "series": {"series"}, "anime": {"movie", "series"}}[kind]
+        if fmt not in allowed:
+            errors.append(f"{where}: format باید یکی از {', '.join(sorted(allowed))} باشد")
+        if "progress" not in x:
+            errors.append(f"{where}: کلید progress لازم است (null یا مقدار)")
+        vocab = ANILIST_GENRES if kind == "anime" else IMDB_GENRES
+        bad = [g for g in x.get("genres") or [] if g not in vocab]
+        if bad:
+            print(f"هشدار: {where}: ژانر خارج از فهرست {'AniList' if kind == 'anime' else 'IMDb'}: {', '.join(bad)}",
+                  file=sys.stderr)
+        if fmt == "movie" and "seasons" in x:
+            errors.append(f"{where}: فیلم نباید seasons داشته باشد")
+        if fmt == "series" and not isinstance(seasons, list):
+            errors.append(f"{where}: seasons باید فهرست باشد")
+        elif fmt == "series" and not seasons:
+            if kind == "anime":
                 errors.append(f"{where}: seasons خالی است")
+            else:
+                print(f"هشدار: {where}: بدون فصل", file=sys.stderr)
+        if kind == "anime" and fmt == "movie":
+            required += ANIME_IDS
         check_ids(x.get("ids") or {}, required, where, seen, scope, errors)
 
         if x.get("status") == "completed" and any(
@@ -100,11 +121,19 @@ def check(kind, items):
             errors.append(f"{where}: وضعیت کل completed است ولی فصلی در حال تماشا/متوقف است")
         for j, s in enumerate(seasons or []):
             w = f"{where} فصل {j + 1}"
-            check_watch(s, w, errors)
+            check_watch(s, w, errors, season=True)
             if s.get("format") not in SEASON_FORMATS:
                 errors.append(f"{w}: format نامعتبر")
-            season_scope = "movie" if s.get("format") == "movie" else "series"
-            check_ids(s.get("ids") or {}, ANIME_IDS, w, seen, season_scope, errors)
+            n = s.get("number")
+            if n is not None and not (isinstance(n, int) and not isinstance(n, bool) and n >= 1):
+                errors.append(f"{w}: number باید عدد صحیح ≥۱ یا null باشد")
+            if "progress" not in s:
+                errors.append(f"{w}: کلید progress لازم است")
+            if kind == "anime":
+                season_scope = "movie" if s.get("format") == "movie" else "series"
+                check_ids(s.get("ids") or {}, ANIME_IDS, w, seen, season_scope, errors)
+            else:
+                check_ids(s.get("ids") or {}, [], w, seen, "tv-season", errors)
     return errors
 
 
@@ -154,6 +183,12 @@ def rows(kind, x):
 
 
 def main():
+    if "--ids" in sys.argv:  # IMDb ids of everything, for tools/lookup.py --ids-file
+        for kind in SECTIONS:
+            for x in json.loads((ROOT / f"{kind}.json").read_text(encoding="utf-8")):
+                if (x.get("ids") or {}).get("imdb"):
+                    print(x["ids"]["imdb"])
+        return
     data, errors = {}, []
     for kind in SECTIONS:
         data[kind] = json.loads((ROOT / f"{kind}.json").read_text(encoding="utf-8"))

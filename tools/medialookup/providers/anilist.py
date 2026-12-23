@@ -107,4 +107,4 @@ def season_from_media(media, number):
     fmt = FORMAT_MAP[media["format"]]
     return {"number": number if fmt in ("tv", "ona") else None, "format": fmt,
             "title_en": title_of(media, "en"), "year": (media.get("startDate") or {}).get("year"),
-            "status": "completed", "my_rating": None, "watched_at": None, "note": "", "ids": ids}
+            "status": "completed", "my_rating": None, "watched_at": None, "note": "", "progress": None, "ids": ids}

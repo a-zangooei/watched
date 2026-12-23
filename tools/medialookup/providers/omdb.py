@@ -58,7 +58,11 @@ class Omdb(Provider):
         title = d.get("Title")
         return {"kind": cand.kind, "title_original": title, "title_en": title, "title_fa": None,
                 "year": year_of(d.get("Year")), "country": countries, "genres": self._split(d.get("Genre")),
-                "ids": {"imdb": d.get("imdbID") or cand.id}}
+                "ids": {"imdb": d.get("imdbID") or cand.id}, "_genre_source": "omdb"}
+
+    def genres_for(self, imdb_id):
+        """IMDb genres of one title (the single source for movie/series genres)."""
+        return self._split(self._get(i=imdb_id).get("Genre"))
 
     def enrich(self, info):
         imdb = info["ids"].get("imdb")

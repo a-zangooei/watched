@@ -14,6 +14,9 @@ python3 tools/lookup.py "Frieren" --type anime --seasons all --out frieren.json
 python3 tools/lookup.py --providers          # manage providers and API keys
 ```
 Batch mode asks no questions: it takes the first match for each ID and, for anime, the main seasons (override with `--seasons`). Failed IDs are listed at the end and the exit code is 3. In the menu use *Batch*.
+Genres: movies and series get **IMDb genres via OMDb** (needs an OMDb key); anime get **AniList genres**. Sources are never mixed: if the source cannot answer, genres stay empty and are listed as missing. `--genres tmdb|any` overrides this.
+Series (non-anime) come with their TMDB seasons; every entry has `format` and `progress`, series have `seasons`.
+`--split N` with `--out` writes N entries per file (`batch-1.json`, `batch-2.json`) so each file is small enough to send.
 Non-interactive flags: `--pick N` (choose result N), `--seasons main|all|1,2,4`, `--compact`.
 Clipboard needs `termux-api` in Termux (`pkg install termux-api`), or `wl-copy`/`xclip`/`pbcopy` elsewhere.
 

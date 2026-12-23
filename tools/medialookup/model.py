@@ -13,7 +13,7 @@ def fill_gaps(info, other):
             info[key] = list(other[key])
     for k, v in (other.get("ids") or {}).items():
         info["ids"].setdefault(k, v)
-    for key in ("_animation", "_language"):
+    for key in ("_animation", "_language", "_seasons"):
         if key not in info and key in other:
             info[key] = other[key]
 
@@ -28,13 +28,12 @@ def to_entry(info, user=None):
         "country": list(info.get("country") or []),
         "genres": list(info.get("genres") or []),
     }
-    if info["kind"] == "anime":
-        entry["format"] = info["format"]
-    entry.update({"status": "completed", "my_rating": None, "watched_at": None, "note": ""})
+    entry["format"] = info["format"] if info["kind"] == "anime" else info["kind"]  # movie | series
+    entry.update({"status": "completed", "my_rating": None, "watched_at": None, "note": "", "progress": None})
     entry.update({k: v for k, v in (user or {}).items() if v not in (None, "")})
     entry["ids"] = ids
-    if info["kind"] == "anime" and info["format"] == "series":
-        entry["seasons"] = info["seasons"]
+    if entry["format"] == "series":
+        entry["seasons"] = info.get("seasons") or info.get("_seasons") or []
     return entry
 
 
@@ -42,4 +41,9 @@ def missing_ids(info):
     wanted = ["imdb", "tvdb", "tmdb"]
     if info["kind"] == "anime":
         wanted += ["mal", "anilist"] if info.get("format") == "movie" else []
-    return [k for k in wanted if k not in info["ids"]]
+    missing = [k for k in wanted if k not in info["ids"]]
+    if not info.get("genres"):
+        missing.append("genres")
+    if info.get("format", info["kind"]) == "series" and not (info.get("seasons") or info.get("_seasons")):
+        missing.append("seasons")
+    return missing

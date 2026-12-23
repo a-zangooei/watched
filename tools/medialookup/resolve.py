@@ -6,8 +6,9 @@ from .util import extract_imdb_id
 
 
 class Context:
-    def __init__(self, cfg, registry, ui, seasons=None):
-        self.cfg, self.reg, self.ui, self.seasons = cfg, registry, ui, seasons
+    def __init__(self, cfg, registry, ui, seasons=None, genres=None):
+        self.cfg, self.reg, self.ui, self.seasons, self.genres = cfg, registry, ui, seasons, genres
+        self.last_kind = None
 
     def ready(self, capability):
         return prov.ordered(self.cfg, self.reg, capability)
@@ -138,6 +139,39 @@ def upgrade_to_anime(ctx, info):
     return finish_anime(ctx, al_info, info) if al_info else None
 
 
+GENRE_SOURCES = ("omdb", "tmdb", "any")
+
+
+def genre_policy(ctx):
+    return ctx.genres or ctx.cfg.option("genres", "source") or "omdb"
+
+
+def apply_genre_policy(ctx, info):
+    """One genre source per kind: anime -> AniList, movie/series -> IMDb (OMDb) by default.
+    Never mixes sources: if the chosen source cannot answer, genres stay empty and are reported."""
+    policy = genre_policy(ctx)
+    if info["kind"] == "anime" or policy == "any":
+        return
+    if policy == "omdb":
+        omdb, imdb = ctx.reg["omdb"], info["ids"].get("imdb")
+        if not omdb.ready():
+            ctx.ui.warn("IMDb genres need an OMDb key (Providers > OMDb). Genres left empty.")
+            info["genres"] = []
+        elif imdb:
+            info["genres"] = _safely(ctx, omdb, lambda: omdb.genres_for(imdb), []) or []
+        else:
+            info["genres"] = []
+    elif policy == "tmdb" and info.get("_genre_source") != "tmdb":
+        tmdb = ctx.reg["tmdb"]
+        tid = info["ids"].get("tmdb")
+        if tmdb.ready() and tid:
+            from .providers.base import Candidate
+            fresh = _safely(ctx, tmdb, lambda: tmdb.details(Candidate("tmdb", str(tid), info["kind"], "")))
+            info["genres"] = (fresh or {}).get("genres", [])
+        else:
+            info["genres"] = []
+
+
 def build_info(ctx, cand):
     provider = ctx.reg[cand.provider]
     info = _safely(ctx, provider, lambda: provider.details(cand))
@@ -151,6 +185,7 @@ def build_info(ctx, cand):
     if not info:
         return None
     enrich(ctx, info)
+    apply_genre_policy(ctx, info)
     return info
 
 
@@ -158,4 +193,5 @@ def make_entry(ctx, cand, user=None):
     info = build_info(ctx, cand)
     if not info:
         return None, []
+    ctx.last_kind = info["kind"]
     return to_entry(info, user), missing_ids(info)
